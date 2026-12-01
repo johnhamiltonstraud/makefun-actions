@@ -1,0 +1,266 @@
+# make.fun Donut Duel build — one wallet per run, GitHub-hosted runner.
+# Adapted from news23-build.yml (same pipeline: archive decrypt, kit init,
+# 3-lane build Codex/Xingchi -> OpenCode/HMS -> OpenCode/DotAi, bundle,
+# check, submit, results branch). Text entry (entry.txt, 1-1000 chars):
+# a donut recipe for 1 kg high-protein flour, parameters come from the
+# donut-duel-variations.tsv row (variant id + 15 fields). Repo is PUBLIC:
+# runs draw from the free public-repo Actions minutes, no billing.
+# Secrets required (never committed, never echoed):
+#   XINGCHI_API_KEY    — base Xingchi key for Codex model gpt-6.1-sol
+#   XINGCHI_API_KEY_1..20 — one different Xingchi key per slot; slot from
+#     wallet number (N-1)%21, slot 0 = base (1 key per lane at 20-way
+#     parallelism + 1 spare).
+#   HMS_API_KEY_1..43 — 100milionseek.top keys for the OpenCode lane
+#     (model deepseek-v4.1-flash-free). Lane 2: used only when the Codex
+#     lane fails; rotated by wallet number, next key on 429/5xx.
+#   DOTAI_API_KEY (+ _GEORGE/_JESS/_MUSE5/_FIERSA/_SWEETY/_FREDY/_NUR/
+#     _DINI/_ESTES) — samp.team keys for the OpenCode fallback lane
+#     (model minimax-m3.1-flash first). Lane 3: used only when every HMS
+#     key fails. Same /v1/responses limitation as HMS — OpenCode only.
+#   ARCHIVE_PASSPHRASE — passphrase for credentials.tar.gz.gpg
+# No secret is ever echoed, printed, or uploaded as an artifact.
+# Bounty: Donut Duel: The 1 kg High-Protein Recipe, slug
+# u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731, $2
+# winner-take-all, closes 1 Dec 2026 21:00 WIB (14:00 UTC). Gate: entry.txt
+# UTF-8, 1-1000 chars, 1 kg high-protein flour + yeast/sugar/eggs/milk/
+# butter/salt, knead/proof/fry steps + times/temps, TWO toppings, THREE tips.
+name: makefun-donut-build
+
+on:
+  workflow_dispatch:
+    inputs:
+      wallet:
+        description: "Wallet number, e.g. 2860"
+        required: true
+        default: "2860"
+      wallet_address:
+        description: "Solana wallet address (public)"
+        required: true
+        default: "EdMWRFUUTs3zRd5NdkngyVme1chA4rdWbScWqvMLiimK"
+      referral:
+        description: "Referral code used at register (empty if account already registered)"
+        required: false
+        default: ""
+      variant:
+        description: "Variation id from donut-duel-variations.tsv, e.g. V0188"
+        required: true
+        default: "V0188"
+      topping1:
+        description: "First topping/glaze"
+        required: true
+        default: "strawberry jam"
+      topping2:
+        description: "Second topping/glaze"
+        required: true
+        default: "blueberry jam"
+      yeast_g:
+        description: "Yeast in grams"
+        required: true
+        default: "12"
+      sugar_g:
+        description: "Sugar in grams"
+        required: true
+        default: "100"
+      eggs:
+        description: "Eggs (count)"
+        required: true
+        default: "2"
+      milk_ml:
+        description: "Milk in ml"
+        required: true
+        default: "500"
+      butter_g:
+        description: "Butter in grams"
+        required: true
+        default: "80"
+      salt_g:
+        description: "Salt in grams"
+        required: true
+        default: "18"
+      proof1_min:
+        description: "First proof in minutes"
+        required: true
+        default: "60"
+      proof2_min:
+        description: "Second proof in minutes"
+        required: true
+        default: "40"
+      fry_temp_c:
+        description: "Frying temperature in Celsius"
+        required: true
+        default: "170"
+      fry_secs:
+        description: "Frying time in seconds per side"
+        required: true
+        default: "75"
+      tip1:
+        description: "Fail-proof tip 1"
+        required: true
+        default: "Roll dough 1.5 cm thick for a light crumb; thicker dough fries raw in the middle."
+      tip2:
+        description: "Fail-proof tip 2"
+        required: true
+        default: "Rest the dough 20 minutes after mixing before kneading — strong flour hydrates slowly."
+      tip3:
+        description: "Fail-proof tip 3"
+        required: true
+        default: "Drain fried donuts on a rack, not paper — paper traps steam and makes them soggy."
+      title:
+        description: "Submission title"
+        required: false
+        default: "Donut Duel V0188 — strawberry jam + blueberry jam, 1 kg high-protein flour"
+      hms_slot:
+        description: "HMS (100milionseek.top) key slot 1-43 for lane 2; empty = derive from wallet number"
+        required: false
+        default: ""
+
+permissions:
+  contents: write # push result JSON to the `results` branch
+  actions: read
+
+# One wallet = one lane. Never cancel a running build/submit.
+concurrency:
+  group: donut-wallet-${{ inputs.wallet }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180 # three lanes worst case: Codex 60 + OpenCode/HMS 40 + OpenCode/DotAi 40
+    env:
+      WALLET_N: ${{ inputs.wallet }}
+      WALLET_ADDR: ${{ inputs.wallet_address }}
+      REFERRAL: ${{ inputs.referral }}
+      COMP: u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731
+      TITLE: ${{ inputs.title }}
+      VARIANT: ${{ inputs.variant }}
+      TOPPING1: ${{ inputs.topping1 }}
+      TOPPING2: ${{ inputs.topping2 }}
+      YEAST_G: ${{ inputs.yeast_g }}
+      SUGAR_G: ${{ inputs.sugar_g }}
+      EGGS: ${{ inputs.eggs }}
+      MILK_ML: ${{ inputs.milk_ml }}
+      BUTTER_G: ${{ inputs.butter_g }}
+      SALT_G: ${{ inputs.salt_g }}
+      PROOF1_MIN: ${{ inputs.proof1_min }}
+      PROOF2_MIN: ${{ inputs.proof2_min }}
+      FRY_TEMP_C: ${{ inputs.fry_temp_c }}
+      FRY_SECS: ${{ inputs.fry_secs }}
+      TIP1: ${{ inputs.tip1 }}
+      TIP2: ${{ inputs.tip2 }}
+      TIP3: ${{ inputs.tip3 }}
+      HMS_SLOT: ${{ inputs.hms_slot }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build one entry
+        env:
+          XINGCHI_API_KEY: ${{ secrets.XINGCHI_API_KEY }}
+          XINGCHI_API_KEY_1: ${{ secrets.XINGCHI_API_KEY_1 }}
+          XINGCHI_API_KEY_2: ${{ secrets.XINGCHI_API_KEY_2 }}
+          XINGCHI_API_KEY_3: ${{ secrets.XINGCHI_API_KEY_3 }}
+          XINGCHI_API_KEY_4: ${{ secrets.XINGCHI_API_KEY_4 }}
+          XINGCHI_API_KEY_5: ${{ secrets.XINGCHI_API_KEY_5 }}
+          XINGCHI_API_KEY_6: ${{ secrets.XINGCHI_API_KEY_6 }}
+          XINGCHI_API_KEY_7: ${{ secrets.XINGCHI_API_KEY_7 }}
+          XINGCHI_API_KEY_8: ${{ secrets.XINGCHI_API_KEY_8 }}
+          XINGCHI_API_KEY_9: ${{ secrets.XINGCHI_API_KEY_9 }}
+          XINGCHI_API_KEY_10: ${{ secrets.XINGCHI_API_KEY_10 }}
+          XINGCHI_API_KEY_11: ${{ secrets.XINGCHI_API_KEY_11 }}
+          XINGCHI_API_KEY_12: ${{ secrets.XINGCHI_API_KEY_12 }}
+          XINGCHI_API_KEY_13: ${{ secrets.XINGCHI_API_KEY_13 }}
+          XINGCHI_API_KEY_14: ${{ secrets.XINGCHI_API_KEY_14 }}
+          XINGCHI_API_KEY_15: ${{ secrets.XINGCHI_API_KEY_15 }}
+          XINGCHI_API_KEY_16: ${{ secrets.XINGCHI_API_KEY_16 }}
+          XINGCHI_API_KEY_17: ${{ secrets.XINGCHI_API_KEY_17 }}
+          XINGCHI_API_KEY_18: ${{ secrets.XINGCHI_API_KEY_18 }}
+          XINGCHI_API_KEY_19: ${{ secrets.XINGCHI_API_KEY_19 }}
+          XINGCHI_API_KEY_20: ${{ secrets.XINGCHI_API_KEY_20 }}
+          HMS_API_KEY_1: ${{ secrets.HMS_API_KEY_1 }}
+          HMS_API_KEY_2: ${{ secrets.HMS_API_KEY_2 }}
+          HMS_API_KEY_3: ${{ secrets.HMS_API_KEY_3 }}
+          HMS_API_KEY_4: ${{ secrets.HMS_API_KEY_4 }}
+          HMS_API_KEY_5: ${{ secrets.HMS_API_KEY_5 }}
+          HMS_API_KEY_6: ${{ secrets.HMS_API_KEY_6 }}
+          HMS_API_KEY_7: ${{ secrets.HMS_API_KEY_7 }}
+          HMS_API_KEY_8: ${{ secrets.HMS_API_KEY_8 }}
+          HMS_API_KEY_9: ${{ secrets.HMS_API_KEY_9 }}
+          HMS_API_KEY_10: ${{ secrets.HMS_API_KEY_10 }}
+          HMS_API_KEY_11: ${{ secrets.HMS_API_KEY_11 }}
+          HMS_API_KEY_12: ${{ secrets.HMS_API_KEY_12 }}
+          HMS_API_KEY_13: ${{ secrets.HMS_API_KEY_13 }}
+          HMS_API_KEY_14: ${{ secrets.HMS_API_KEY_14 }}
+          HMS_API_KEY_15: ${{ secrets.HMS_API_KEY_15 }}
+          HMS_API_KEY_16: ${{ secrets.HMS_API_KEY_16 }}
+          HMS_API_KEY_17: ${{ secrets.HMS_API_KEY_17 }}
+          HMS_API_KEY_18: ${{ secrets.HMS_API_KEY_18 }}
+          HMS_API_KEY_19: ${{ secrets.HMS_API_KEY_19 }}
+          HMS_API_KEY_20: ${{ secrets.HMS_API_KEY_20 }}
+          HMS_API_KEY_21: ${{ secrets.HMS_API_KEY_21 }}
+          HMS_API_KEY_22: ${{ secrets.HMS_API_KEY_22 }}
+          HMS_API_KEY_23: ${{ secrets.HMS_API_KEY_23 }}
+          HMS_API_KEY_24: ${{ secrets.HMS_API_KEY_24 }}
+          HMS_API_KEY_25: ${{ secrets.HMS_API_KEY_25 }}
+          HMS_API_KEY_26: ${{ secrets.HMS_API_KEY_26 }}
+          HMS_API_KEY_27: ${{ secrets.HMS_API_KEY_27 }}
+          HMS_API_KEY_28: ${{ secrets.HMS_API_KEY_28 }}
+          HMS_API_KEY_29: ${{ secrets.HMS_API_KEY_29 }}
+          HMS_API_KEY_30: ${{ secrets.HMS_API_KEY_30 }}
+          HMS_API_KEY_31: ${{ secrets.HMS_API_KEY_31 }}
+          HMS_API_KEY_32: ${{ secrets.HMS_API_KEY_32 }}
+          HMS_API_KEY_33: ${{ secrets.HMS_API_KEY_33 }}
+          HMS_API_KEY_34: ${{ secrets.HMS_API_KEY_34 }}
+          HMS_API_KEY_35: ${{ secrets.HMS_API_KEY_35 }}
+          HMS_API_KEY_36: ${{ secrets.HMS_API_KEY_36 }}
+          HMS_API_KEY_37: ${{ secrets.HMS_API_KEY_37 }}
+          HMS_API_KEY_38: ${{ secrets.HMS_API_KEY_38 }}
+          HMS_API_KEY_39: ${{ secrets.HMS_API_KEY_39 }}
+          HMS_API_KEY_40: ${{ secrets.HMS_API_KEY_40 }}
+          HMS_API_KEY_41: ${{ secrets.HMS_API_KEY_41 }}
+          HMS_API_KEY_42: ${{ secrets.HMS_API_KEY_42 }}
+          HMS_API_KEY_43: ${{ secrets.HMS_API_KEY_43 }}
+          DOTAI_API_KEY: ${{ secrets.DOTAI_API_KEY }}
+          DOTAI_API_KEY_GEORGE: ${{ secrets.DOTAI_API_KEY_GEORGE }}
+          DOTAI_API_KEY_JESS: ${{ secrets.DOTAI_API_KEY_JESS }}
+          DOTAI_API_KEY_MUSE5: ${{ secrets.DOTAI_API_KEY_MUSE5 }}
+          DOTAI_API_KEY_FIERSA: ${{ secrets.DOTAI_API_KEY_FIERSA }}
+          DOTAI_API_KEY_SWEETY: ${{ secrets.DOTAI_API_KEY_SWEETY }}
+          DOTAI_API_KEY_FREDY: ${{ secrets.DOTAI_API_KEY_FREDY }}
+          DOTAI_API_KEY_NUR: ${{ secrets.DOTAI_API_KEY_NUR }}
+          DOTAI_API_KEY_DINI: ${{ secrets.DOTAI_API_KEY_DINI }}
+          DOTAI_API_KEY_ESTES: ${{ secrets.DOTAI_API_KEY_ESTES }}
+          ARCHIVE_PASSPHRASE: ${{ secrets.ARCHIVE_PASSPHRASE }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/run-donut.sh
+
+      - name: Upload build artifacts (success or failure)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wallet-${{ inputs.wallet }}-donut
+          path: |
+            work/result*.json
+            work/submit-w${{ inputs.wallet }}-donut.out
+            work/submit-w${{ inputs.wallet }}-donut.err
+            work/finish-w${{ inputs.wallet }}-donut.log
+            work/build.log
+            work/codex-run.log
+            work/opencode-run.log
+            work/init-w${{ inputs.wallet }}.log
+            work/register-w${{ inputs.wallet }}.out
+            work/register-w${{ inputs.wallet }}.err
+            work/prompt-w${{ inputs.wallet }}-donut.txt
+            work/push-results.out
+            work/codex-npm/wallet-${{ inputs.wallet }}-donut-duel/
+            work/bundle-donut-w${{ inputs.wallet }}.tar.gz
+            work/validated-entry.txt
+          if-no-files-found: warn
+          retention-days: 7
