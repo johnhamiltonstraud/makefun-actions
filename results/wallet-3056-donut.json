@@ -1,0 +1,20 @@
+{
+  "wallet": 3056,
+  "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NTN23-V6DGR-548XQ-G7AD4",
+  "submission_id": "01a23126-da2d-7703-b842-aeb162640660",
+  "title": "Donut Duel V0606 \u2014 crushed peanuts + brown butter glaze, 1 kg high-protein flour",
+  "payout_wallet": "7RMwP59b6VUBNJFXdXXVm8d117qjBhrXtFntRoo6dzXk",
+  "server_time": "2026-12-01T10:29:19.519Z",
+  "repo": "bundle:0d36821d4e628c26f9b10624ad9765c0be1e6e41",
+  "commit": "dfd5862836225e42266fd7feae20771628fc1808",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
+}
