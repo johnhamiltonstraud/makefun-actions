@@ -1,10 +1,20 @@
 {
   "wallet": 635,
   "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w635-donut.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-01T07:29:05Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MJFGW-5A0SG-WCK7B-G4E0J",
+  "submission_id": "01a23086-bbf2-767b-ac96-2fd7a9c00a64",
+  "title": "Donut Duel V0422 \u2014 salted caramel drizzle + Oreo crumbs, 1 kg high-protein flour",
+  "payout_wallet": "GMDZcPkJ4BHctCe3wvSipDx6jLnoNfRUBBqz9HcoD4W9",
+  "server_time": "2026-12-01T07:34:26.013Z",
+  "repo": "bundle:286394091aaa40b640163c0f8946f2025c078b96",
+  "commit": "2ba3f929355c4fcc5f8a3393f76b0eba910bbb88",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
 }
