@@ -1,10 +1,20 @@
 {
   "wallet": 3066,
   "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w3066-donut.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-01T10:52:10Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MG96W-B6B7T-1JY4V-TNCSF",
+  "submission_id": "01a2314a-893a-7214-bd2c-cd93e9014a96",
+  "title": "Donut Duel V0614 \u2014 tiramisu glaze + toasted coconut, 1 kg high-protein flour",
+  "payout_wallet": "95iwCLHRCvqwciW15dJY5vzHbHFEGxCXX52teSKnfhuX",
+  "server_time": "2026-12-01T11:08:18.100Z",
+  "repo": "bundle:53e5be42d2749d39d6ddd6bfd715e26612e9a84b",
+  "commit": "1d1a371a4c69bc91dea4fda8bb58d4fe363280a8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
 }
