@@ -1,0 +1,10 @@
+{
+  "wallet": 635,
+  "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "submit",
+  "error": "finish step failed (see finish-w635-donut.log artifact)",
+  "lanes_tried": "codex",
+  "at": "2026-12-01T07:29:05Z"
+}
