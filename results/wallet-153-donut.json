@@ -1,0 +1,20 @@
+{
+  "wallet": 153,
+  "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KGHQ9-AAF8T-98VPX-MN20R",
+  "submission_id": "01a23047-ddd6-76b8-8c05-456016f6eb67",
+  "title": "Donut Duel V0352 \u2014 chocolate ganache + Oreo crumbs, 1 kg high-protein flour",
+  "payout_wallet": "CsPFcs4PQVviLe4mym7hyVM7L8jjkXaxS21ySbCC9pL1",
+  "server_time": "2026-12-01T06:25:45.935Z",
+  "repo": "bundle:2e90b80a8995ed808a17f66a904e9e3545a47e69",
+  "commit": "06bbe32948b92111e1907ba5baec9535ed6219b1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
+}
