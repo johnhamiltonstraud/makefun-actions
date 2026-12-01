@@ -1,0 +1,20 @@
+{
+  "wallet": 141,
+  "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F1HNQ-3CYEF-VWM8A-89GJX",
+  "submission_id": "01a23039-3f6f-76e3-a7a3-1676472aedaa",
+  "title": "Donut Duel V0340 \u2014 matcha glaze + rainbow sprinkles, 1 kg high-protein flour",
+  "payout_wallet": "FnjUCgT4ftHNCpwDHhYCYqz2BezTTx8AGLKsktD6MdWh",
+  "server_time": "2026-12-01T06:09:47.876Z",
+  "repo": "bundle:ea51d1b64f069c688b6f16d0069a8a81f800eb4b",
+  "commit": "d4531522dd2641a05460570985d094e844a8ea33",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
+}
