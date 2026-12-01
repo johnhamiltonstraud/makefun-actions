@@ -1,10 +1,20 @@
 {
   "wallet": 3078,
   "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w3078-donut.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-01T11:15:03Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DSFX7-HPN2W-0DKRC-0R2R3",
+  "submission_id": "01a2315a-9902-707b-8bff-19e85f78c327",
+  "title": "Donut Duel V0660 \u2014 cinnamon sugar + Nutella spread, 1 kg high-protein flour",
+  "payout_wallet": "HhSQm1GCVPntkGReaXnCn4XiG7uWUmjtiPgN54RSGLx9",
+  "server_time": "2026-12-01T11:25:50.712Z",
+  "repo": "bundle:62d445c2c3ca86fd516389166b32b8912cd8c109",
+  "commit": "174dd9ab4f8bd009f9716ceb198073d20982130d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
 }
