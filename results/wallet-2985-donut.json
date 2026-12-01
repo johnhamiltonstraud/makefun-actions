@@ -1,10 +1,20 @@
 {
   "wallet": 2985,
   "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w2985-donut.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-01T08:13:53Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NXP3T-43V41-ANERS-AX0A0",
+  "submission_id": "01a23125-5aa2-7009-afbb-2536cc808231",
+  "title": "Donut Duel V0603 \u2014 chocolate ganache + powdered sugar, 1 kg high-protein flour",
+  "payout_wallet": "8taahmGjEWD67HEbe3ou66JALgTsaxndpEbvmHc7UHYY",
+  "server_time": "2026-12-01T10:27:41.341Z",
+  "repo": "bundle:ed0960b5af86100cacd62b09a5b761c23ff71796",
+  "commit": "eefd15074ce680c3fa9a7b7f734495f709bfbf8d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
 }
