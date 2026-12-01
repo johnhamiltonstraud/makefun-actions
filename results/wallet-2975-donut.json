@@ -1,0 +1,20 @@
+{
+  "wallet": 2975,
+  "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YDK6Z-XSWG1-C8PN2-M5470",
+  "submission_id": "01a2309c-8fb5-73f5-a293-ccccd643e9ce",
+  "title": "Donut Duel V0443 \u2014 honey glaze + blueberry jam, 1 kg high-protein flour",
+  "payout_wallet": "6UFCwHg6VArhoDU8jc6ytEmPuzn6HavbRNNK1EMHEVvU",
+  "server_time": "2026-12-01T07:58:16.496Z",
+  "repo": "bundle:7a1ac36ba57dda2ead75e3b41d28e732f3e55922",
+  "commit": "98b7cd05ac97df1796064d0f1bbbc3355f714f7c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
+}
