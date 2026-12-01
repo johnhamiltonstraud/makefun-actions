@@ -1,0 +1,20 @@
+{
+  "wallet": 3089,
+  "competition": "u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V0920-8JYRB-039QS-VXT0X",
+  "submission_id": "01a23160-d519-7314-a2e7-bfc7120144d8",
+  "title": "Donut Duel V0670 \u2014 tiramisu glaze + brown butter glaze, 1 kg high-protein flour",
+  "payout_wallet": "GkdkkY6KFUvweKPt5RqDjHhMAjUqv9Taya6tE7Eejg4b",
+  "server_time": "2026-12-01T11:32:39.312Z",
+  "repo": "bundle:22319b67826b65d7dd5652d54d352d5857773d27",
+  "commit": "c462edecd89b1a1ae02131853ba0e9bf83213d5b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "fresh-download"
+  }
+}
