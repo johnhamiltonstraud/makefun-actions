@@ -1,0 +1,21 @@
+{
+  "wallet": 13825,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JQ6ZJ-0NPBQ-V3E9F-T57QT",
+  "submission_id": "01a24735-c891-71eb-ba34-3c6b22bef33a",
+  "title": "Candid Lever",
+  "payout_wallet": "GqUyG2tgDYHWpX6trmw9SjfgmhMYpdYPxMDKA7d3WJHK",
+  "server_time": "2026-12-05T17:17:16.808Z",
+  "repo": "bundle:90e351593db1402cd87e72f079aaa96bb292b0f5",
+  "commit": "50ce9c9abf38a012a8547307d6f04015dc97d432",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
