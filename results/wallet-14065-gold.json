@@ -1,0 +1,21 @@
+{
+  "wallet": 14065,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-13BBT-QWHGQ-A3RVC-GYKD5",
+  "submission_id": "01a24825-780b-725c-8a0d-b1bf0b779ab9",
+  "title": "Cosmic Matrix",
+  "payout_wallet": "A7JTY876KxUNHYJSg9nyf2B6pJxGE1zRrBPHSJhKCz3Z",
+  "server_time": "2026-12-05T21:39:04.830Z",
+  "repo": "bundle:3c8b82d70d77cb79c466b926a6974fd64a0e7f61",
+  "commit": "7b3e4cbbc5572c8f78c1d43f897a656ddbe99da7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
