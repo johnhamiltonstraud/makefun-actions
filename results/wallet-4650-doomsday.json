@@ -1,0 +1,21 @@
+{
+  "wallet": 4650,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YWCTP-GQENQ-06HQM-459CA",
+  "submission_id": "01a2460b-897d-7420-b0b2-aba97ca584f3",
+  "title": "Oceanic Plasma",
+  "payout_wallet": "FNJURRSZzBNhn2XgwELAJKaesd5ek5Ff85poD1Ycq2gB",
+  "server_time": "2026-12-05T11:51:30.933Z",
+  "repo": "bundle:00a3eb788a278930b86cdefa163db5188b1d9f93",
+  "commit": "b8c77636dcb3df919943ba4e404f95e37894304f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
