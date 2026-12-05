@@ -1,0 +1,21 @@
+{
+  "wallet": 13708,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P335N-M7NEN-21CHM-DB6K7",
+  "submission_id": "01a24787-eedb-7193-a67f-f1f5acbc37fe",
+  "title": "Cardinal Parallax",
+  "payout_wallet": "YC18JBXJ3UZmC3Sx7cXxn7tiWDSRvhrH9E9CgHq3UMN",
+  "server_time": "2026-12-05T18:47:00.562Z",
+  "repo": "bundle:a55808b79505f20a835354396e6b7f0d5a776006",
+  "commit": "5e921b7b1d065a868c5f74f90cc3edaa944102a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
