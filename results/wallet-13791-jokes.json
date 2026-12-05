@@ -1,0 +1,21 @@
+{
+  "wallet": 13791,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H8F08-30SQK-61J4K-FXV81",
+  "submission_id": "01a2473c-f10d-73a5-99bf-28d92ae4980f",
+  "title": "Mindful Pixel",
+  "payout_wallet": "3XT35hRpXnrSUQVMoxRvuUR956Kpgx8CNAaakwiCqRn7",
+  "server_time": "2026-12-05T17:25:05.925Z",
+  "repo": "bundle:783dba5fade46ecbfab9f3eefdda33472c6708a0",
+  "commit": "8494bc078c9cb52c64ee83d38a4d97023965ae7d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
