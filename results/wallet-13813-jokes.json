@@ -1,0 +1,21 @@
+{
+  "wallet": 13813,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q86SV-CMHFG-SZ6J0-W6VAT",
+  "submission_id": "01a24726-a2b1-7054-9c4f-f5aed925cd1d",
+  "title": "Latent Sphere",
+  "payout_wallet": "5fxcAUj9VEShNuqoRBNJyJHPMyFaHsBZCh9vRP3ih3hP",
+  "server_time": "2026-12-05T17:00:44.075Z",
+  "repo": "bundle:ee8db830d312d7fbe88454f1f25f49f52e470e07",
+  "commit": "93efd65d3fe965237fad9e3355d230526e80e5b9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
