@@ -1,0 +1,21 @@
+{
+  "wallet": 13645,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EFHB4-7HX12-07DK4-DWMHP",
+  "submission_id": "01a247ae-0dbb-71ed-b3e4-0c875e9f15ab",
+  "title": "Ideal Pixel",
+  "payout_wallet": "29c7VuVS2e3i4fR4RQ9GUzAWTAUMt2WSHMzzmKyAcwFY",
+  "server_time": "2026-12-05T19:28:38.836Z",
+  "repo": "bundle:78f622d0e474a196f7cde03828265a79aac796c6",
+  "commit": "18df8dfee87caa9e462a9f5181e22023446cdadf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
