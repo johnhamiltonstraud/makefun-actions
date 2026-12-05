@@ -1,0 +1,21 @@
+{
+  "wallet": 13703,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RZWTV-XQRV8-J3Z90-BVHKM",
+  "submission_id": "01a24795-3fa8-7670-85c2-01027536d369",
+  "title": "Modern Matrix",
+  "payout_wallet": "2DjywFyK1iuw5BR4sAm11gVqKXVZFMaXopf3BuoLY9GD",
+  "server_time": "2026-12-05T19:01:33.215Z",
+  "repo": "bundle:4d9200ee99908bf6dde1ee63b16f6e456f733dbb",
+  "commit": "cc9066786090d77a9350c934e902d53a2e7a8218",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
