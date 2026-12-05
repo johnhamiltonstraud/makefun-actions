@@ -1,0 +1,21 @@
+{
+  "wallet": 13593,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T71V0-KVZS5-3H64B-68NJ0",
+  "submission_id": "01a247d4-ebf9-7313-9b8c-e32ce74f821c",
+  "title": "Ideal Pendulum",
+  "payout_wallet": "2BhJj9j3zZU9s29xhjxmSiMQi3FLh2MKPpnS6tC2Ngxf",
+  "server_time": "2026-12-05T20:11:06.093Z",
+  "repo": "bundle:90a186d34065967d2115c8af1073f47299d11674",
+  "commit": "63b1c456663821f3dc206682ddf66e1ccd8d45ac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
