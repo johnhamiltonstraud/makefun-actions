@@ -1,0 +1,21 @@
+{
+  "wallet": 14074,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FM2G8-09QMA-R8VWE-37EHY",
+  "submission_id": "01a24829-2274-7716-bf50-4baaf1e751ef",
+  "title": "Incisive Pixel",
+  "payout_wallet": "BHNWTi7thh81h4Ub5P6NvPNZYjABvR4A5UJFsjv76Zov",
+  "server_time": "2026-12-05T21:43:05.064Z",
+  "repo": "bundle:70d070a73d8545a3bca10c989477daa05ade0e83",
+  "commit": "892e85ef16f6f9b9263f827efaa6e751fd2cee1d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
