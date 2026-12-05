@@ -1,0 +1,21 @@
+{
+  "wallet": 13580,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2D5SX-4WCG3-GY33H-4EV37",
+  "submission_id": "01a247d9-257a-703f-8065-6b34f56f3639",
+  "title": "Frank Sextant",
+  "payout_wallet": "3k6QhLqu2esGH2dKwZBaTq2YDDgHHzxemzijsJUns5gU",
+  "server_time": "2026-12-05T20:15:42.963Z",
+  "repo": "bundle:08ba81fdd95b85fc5fdfeac8a2816309ba777e2c",
+  "commit": "231097215b8cbfb25a8996d873bea43d2a4206a9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
