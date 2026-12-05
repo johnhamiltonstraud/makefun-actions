@@ -1,0 +1,21 @@
+{
+  "wallet": 13950,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GWSB7-0KB19-B51PC-FPNGY",
+  "submission_id": "01a244f7-647d-7554-9e0b-3a42607d13fa",
+  "title": "Marine Aurora",
+  "payout_wallet": "3GRsPVKkXr3z7SUKbDmgFpGhdUJD79NRS9tBfMSV4cPP",
+  "server_time": "2026-12-05T06:49:53.517Z",
+  "repo": "bundle:359fa84d7ac8bcea87ee1eaf5df704f691aa7b8e",
+  "commit": "26ac5f9506199814d592677f80d145a1adff8eff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
