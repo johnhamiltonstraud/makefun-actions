@@ -1,0 +1,21 @@
+{
+  "wallet": 13863,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5KKTK-M8JFK-9M00F-11DG1",
+  "submission_id": "01a24710-3b6f-70f2-807a-9e1075f1420a",
+  "title": "Neutral Radius",
+  "payout_wallet": "8qfBvudot7AaRiFyz6fqY6N7rNQjCzzkyxQtvFMCVarH",
+  "server_time": "2026-12-05T16:36:15.847Z",
+  "repo": "bundle:ac2901ccecd3d271c5ae57a0bf8509c7367299bc",
+  "commit": "3549ef7c8b88f3ba3b64777557e7fc3ccbecbea7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
