@@ -1,0 +1,21 @@
+{
+  "wallet": 14070,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RGT5A-9MJ7R-X3847-MJN4R",
+  "submission_id": "01a2482a-4774-7157-b320-647474bde971",
+  "title": "Elegant Lens",
+  "payout_wallet": "7mHvZhHEwVE31W99E8vEeXekhsD2VZB8GNf5jnjwWdk2",
+  "server_time": "2026-12-05T21:44:20.074Z",
+  "repo": "bundle:0413e0aca5bb027eba5d4815b1e3b4f46e185b2c",
+  "commit": "482d70225e166a5fb2f83ae52b0a6a51b5d97b6c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
