@@ -1,0 +1,21 @@
+{
+  "wallet": 13852,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AXTVW-JR2RP-HDRKG-KWVCY",
+  "submission_id": "01a2471a-d7bd-753f-b75c-e3f340d4de77",
+  "title": "Grand Foundry",
+  "payout_wallet": "5JUfDtjevSfjTd3gsMRTBRtNynHmqFQHhvp88pafs7g8",
+  "server_time": "2026-12-05T16:47:51.223Z",
+  "repo": "bundle:fdb07ac8c0f52d384ff2a8852c316de6e858e9fc",
+  "commit": "63de9855b34f58e4792b6a38bd0f8b0475c74454",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
