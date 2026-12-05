@@ -1,0 +1,21 @@
+{
+  "wallet": 13957,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B6XGW-60TJY-P3SSK-CYKW0",
+  "submission_id": "01a24513-5eb5-771a-a247-2f17f9aa2de1",
+  "title": "Deft Horizon",
+  "payout_wallet": "5bn4rJo8zNdtddP7WFpJue85CuGc1yEMcPaJtMpxXJ61",
+  "server_time": "2026-12-05T07:20:27.054Z",
+  "repo": "bundle:73967c62c22710eccb7570123713a6fbd465a3e7",
+  "commit": "3006ab211da707a157c5622f9f5a20c571ae142e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
