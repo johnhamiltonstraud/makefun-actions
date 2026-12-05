@@ -1,0 +1,21 @@
+{
+  "wallet": 13520,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M0SBC-FK5WR-DEAJT-BYEBE",
+  "submission_id": "01a247fd-786c-77d6-b088-e31ee42d855a",
+  "title": "Oceanic Lantern",
+  "payout_wallet": "CKLuKje5ipnXA3q3rV5ZDoyCHTuZVcXGH3QVzxVLxWYG",
+  "server_time": "2026-12-05T20:55:23.494Z",
+  "repo": "bundle:23753b54bb9974d64d177e7702cb2b034c360681",
+  "commit": "b5b05f815e63ed872590d80267098c18f3a9ad2b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
