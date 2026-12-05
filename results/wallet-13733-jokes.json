@@ -1,0 +1,21 @@
+{
+  "wallet": 13733,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z39J6-6M8PJ-NQ9MA-ZPBDP",
+  "submission_id": "01a24772-fff3-7044-ad85-e7213325e453",
+  "title": "Fervent Photon",
+  "payout_wallet": "37yVi89pRYNsKHgxw2cByVSMdLD35oHjFisNWdRfub5r",
+  "server_time": "2026-12-05T18:24:08.683Z",
+  "repo": "bundle:87105f1bbdfe05260487a03d01b99c0c1990c0b2",
+  "commit": "a5d62d71313e1c27ee7316ebc74eeae64111ecdd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
