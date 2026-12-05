@@ -1,0 +1,21 @@
+{
+  "wallet": 13952,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VVRCM-2ENTF-0BJ42-GEMZK",
+  "submission_id": "01a24516-7848-71b5-97dd-7ddd6ab2de2b",
+  "title": "Exact Helix",
+  "payout_wallet": "4MNsttQtVoCLjojpqWh81F6rMdbk3HneQy6MeU76GmQA",
+  "server_time": "2026-12-05T07:23:50.210Z",
+  "repo": "bundle:a6ecdc60aa782fad1c0ba014ca78c15bb44ed09f",
+  "commit": "b15af671f23e48931c68764eb4aa092d34d538df",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
