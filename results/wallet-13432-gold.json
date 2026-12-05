@@ -1,0 +1,21 @@
+{
+  "wallet": 13432,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-49TDR-DEBKY-66Z2T-KZ3QE",
+  "submission_id": "01a24883-e08e-73bc-94e5-36d704cadfe2",
+  "title": "Merry Flux",
+  "payout_wallet": "AwLoJk5hMHZtdTyiFNkTjo3V3ytsAUaxjDfJ5o36gMu7",
+  "server_time": "2026-12-05T23:22:11.975Z",
+  "repo": "bundle:a526a63a298dad2a1579348492b622f559984708",
+  "commit": "766fc3753ef4830f6e22b10cd39a1f6e9a1af4d6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
