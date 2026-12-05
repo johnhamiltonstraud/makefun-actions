@@ -1,0 +1,21 @@
+{
+  "wallet": 13413,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EGJWM-P325N-N547A-X5VBZ",
+  "submission_id": "01a24877-c834-75e2-85e6-ca12e4c10a7e",
+  "title": "Plain Lattice",
+  "payout_wallet": "AiSS2x2WLv7EXEKq7r6H8VjXsJSwwn1FUzWjT69tC6JE",
+  "server_time": "2026-12-05T23:08:59.308Z",
+  "repo": "bundle:8068389dcf7f0d3eb1f7caa5704a9972515a4f7c",
+  "commit": "de8ea89ad7740054c618a244b2834e00e35ed4e5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
