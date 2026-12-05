@@ -1,0 +1,21 @@
+{
+  "wallet": 13735,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KP20N-59ZKD-7P8GJ-R8TJ6",
+  "submission_id": "01a2476a-9e26-71b9-85d2-8f6a66a81880",
+  "title": "Open Sphere",
+  "payout_wallet": "9BAYpQCqwooSTGah78HpBREFZTUsYiYEJAtBNR16Mbd1",
+  "server_time": "2026-12-05T18:14:59.359Z",
+  "repo": "bundle:e4734a94e4aed296d748a9850b563f3fc85a61ba",
+  "commit": "75f426837e2057d45cf05f7ff6c0a446829fb21a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
