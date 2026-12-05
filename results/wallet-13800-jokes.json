@@ -1,0 +1,21 @@
+{
+  "wallet": 13800,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VEK9C-FGNMT-9K9XG-DVNGF",
+  "submission_id": "01a24727-cfe9-7564-83b3-8563f850e9d8",
+  "title": "Incisive Lever",
+  "payout_wallet": "8qX3UTZnMmiKx6AQWf3KFjRV6aRgEUs3X9P8vw8pNifv",
+  "server_time": "2026-12-05T17:02:01.187Z",
+  "repo": "bundle:fc8d73d478dc5331eaa9af1dab8733497accc562",
+  "commit": "22a39cf1e0569cab81d3ef18a9dad1ee1c8b1d39",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
