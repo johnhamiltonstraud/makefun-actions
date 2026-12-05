@@ -1,0 +1,21 @@
+{
+  "wallet": 8334,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3AG1N-P81C6-5W3ES-885Y5",
+  "submission_id": "01a24687-7ea9-770e-a277-196cb46d3820",
+  "title": "Proper Lattice",
+  "payout_wallet": "BhHxAyRauaKN1aqDi5pAmNvdnHn3e9xbXWwDD54EmFgM",
+  "server_time": "2026-12-05T14:06:54.595Z",
+  "repo": "bundle:5ddc2c4e844e84beed22d0b5884baa0bf48a28d2",
+  "commit": "c639715ed3b99777e65b8ceed43bbf9f616b9169",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
