@@ -1,0 +1,21 @@
+{
+  "wallet": 13812,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2KBKP-XKA2B-DZG6J-ZYM26",
+  "submission_id": "01a24735-52a8-7454-9eda-f50b266c8f03",
+  "title": "Fleet Atlas",
+  "payout_wallet": "543RE61QVb37v8rHdWKRu5s6c2RPxMYBnp8qc1irW4kx",
+  "server_time": "2026-12-05T17:16:46.622Z",
+  "repo": "bundle:ac58d9a238491caf15a3ca13994134c42822240f",
+  "commit": "ccfa0a1a5e505c22a7c4ec0e831a878666642a48",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
