@@ -1,0 +1,21 @@
+{
+  "wallet": 13854,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BWHC2-93P58-417PA-CR0FC",
+  "submission_id": "01a24712-b84a-7456-ad27-290712b13c67",
+  "title": "Austere Proton",
+  "payout_wallet": "CSPjiroKj7nVj8xzDqREvjRi2rAeoXi8qWL9pRxTC4Y3",
+  "server_time": "2026-12-05T16:38:58.878Z",
+  "repo": "bundle:54bede984cc236d4850f3864eb63bc6845a76d06",
+  "commit": "d06a27b7eafef4a0c89368350c4f775f14ca95d4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
