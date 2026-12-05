@@ -1,0 +1,21 @@
+{
+  "wallet": 13641,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FC110-AV8WQ-0586F-JPK62",
+  "submission_id": "01a247b4-65b0-77c0-aa5f-f96b61e40364",
+  "title": "Limber Ion",
+  "payout_wallet": "5yutKvWw3eRNXrBiZ9yhEBJDtboUMhviXxKFivrcNqDF",
+  "server_time": "2026-12-05T19:35:34.569Z",
+  "repo": "bundle:fb66ad98c9e67053384eeaf51d03ecd57cf58f12",
+  "commit": "987fc71f72cf875d7db053e70b03984e0c2d9c0a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
