@@ -1,0 +1,21 @@
+{
+  "wallet": 13457,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HCQHA-D2593-1RK65-VQZ7V",
+  "submission_id": "01a24867-4bd6-7271-a704-c94b580dd56b",
+  "title": "Incisive Ion",
+  "payout_wallet": "E35Us513wfUf7hFDziuyen3YC1AzNq9uGFaNREkegkz8",
+  "server_time": "2026-12-05T22:50:58.890Z",
+  "repo": "bundle:80000c13d0c19481ad679204a55d9ad6670033f3",
+  "commit": "1a99c1bfd3bd2922dfe9dfa64167e8eb80403cac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
