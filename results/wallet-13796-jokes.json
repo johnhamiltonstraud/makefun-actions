@@ -1,0 +1,21 @@
+{
+  "wallet": 13796,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X8VJW-D3QNF-0TJWV-AFSS8",
+  "submission_id": "01a24737-0967-77e9-8ac8-5d61937c3ac8",
+  "title": "Cardinal Crystal",
+  "payout_wallet": "7C4uVPCkqn4VL24FmCKXXBQf4ZvtXWQrzJDkJGbycaEt",
+  "server_time": "2026-12-05T17:18:38.940Z",
+  "repo": "bundle:0f66b609f6379dd5d36e61b1bcb9fd8698ab09a4",
+  "commit": "815ec37c7cc97c3fb688c42c2ca4363a5c686773",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
