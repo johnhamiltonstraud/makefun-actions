@@ -1,0 +1,21 @@
+{
+  "wallet": 13486,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7M1H7-HN4FK-0ATG6-SD73D",
+  "submission_id": "01a24859-8719-70b9-91e5-667f91c8d394",
+  "title": "Native Horizon",
+  "payout_wallet": "HpKu4VhoXh59PDy62es3TqfSMTkWhUQ9oPy6EsvNXHuj",
+  "server_time": "2026-12-05T22:35:56.564Z",
+  "repo": "bundle:8ce7ce5c747c9e710c06261c7b0f32bbdc29e79d",
+  "commit": "caeefc355f3a1c635d60447022ef57a5696ecaa0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
