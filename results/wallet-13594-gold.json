@@ -1,0 +1,21 @@
+{
+  "wallet": 13594,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SWTMJ-3D3JY-GRRM4-9EGMT",
+  "submission_id": "01a247d1-80bf-701f-8171-9de7393b5c32",
+  "title": "Pure Kernel",
+  "payout_wallet": "EuNnPdVgR6QPttV6A4ACjWYZzshMN1Vh6uW3Zz9Xb4Gq",
+  "server_time": "2026-12-05T20:07:22.040Z",
+  "repo": "bundle:b63135141f1928ae5e906f52b0e9d455545adddc",
+  "commit": "0a4d7b0cd7949896b1e5e72217ffe669a219a0c3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
