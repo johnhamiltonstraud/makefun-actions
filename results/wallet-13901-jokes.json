@@ -1,0 +1,21 @@
+{
+  "wallet": 13901,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SH70R-4VTT1-KNFZ4-HYAY0",
+  "submission_id": "01a2470c-6702-73e1-88db-8f5fb0dbe4db",
+  "title": "Agile Obelisk",
+  "payout_wallet": "2XRpABLPdbDVxwhuyhhd9Rh6QxJnnzMECwkQFcXYdFxj",
+  "server_time": "2026-12-05T16:32:04.854Z",
+  "repo": "bundle:a8e1d0c43310ae7e07910a0213ff0e1ef7a4e495",
+  "commit": "6e3331665fbb3cee11f091314dade84c637142ac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
