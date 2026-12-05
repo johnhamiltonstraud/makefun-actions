@@ -1,0 +1,21 @@
+{
+  "wallet": 13960,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EHT2R-R9GSB-30BPS-ZZGMC",
+  "submission_id": "01a24500-389f-70e5-8f29-3a5eb6097dd9",
+  "title": "Blithe Resonator",
+  "payout_wallet": "HKZXURfDmHBVkbSpg5agwiVCRVeKGLvi5qBoC3pTM81T",
+  "server_time": "2026-12-05T06:59:32.122Z",
+  "repo": "bundle:f56021ffd9bf470e1b3f50d4da3e6f68d1e32b0f",
+  "commit": "d9a7f9f06662ad5e7acb077fd637ceca1fc296d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
