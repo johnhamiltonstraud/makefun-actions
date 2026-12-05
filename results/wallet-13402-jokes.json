@@ -1,0 +1,21 @@
+{
+  "wallet": 13402,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HCJQ5-RHKBD-XKM20-RY7ZM",
+  "submission_id": "01a24882-cfe1-711f-85fd-ce7a264efb00",
+  "title": "Austere Node",
+  "payout_wallet": "u9ZJkGxGdoWfJD77CLMrr9Dm6SBKKx78H8QrQJGZHJy",
+  "server_time": "2026-12-05T23:21:02.167Z",
+  "repo": "bundle:1798efe060832f1094167dcea769c96aae8e82b3",
+  "commit": "dfcfcad1cbdc7bd45dde3120fe2abf7e82e17dc8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
