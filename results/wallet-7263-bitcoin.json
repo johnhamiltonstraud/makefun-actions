@@ -1,0 +1,21 @@
+{
+  "wallet": 7263,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KDB21-F5BX4-TY7MF-QA3P4",
+  "submission_id": "01a245d7-9729-716c-b35f-aec0b28192dd",
+  "title": "Poised Aurora",
+  "payout_wallet": "TxEM3LGhad4aVQpsWArKrWjmc5G64SZwrVbPc2TXRpF",
+  "server_time": "2026-12-05T10:54:46.564Z",
+  "repo": "bundle:5df5dfa27608787a0815b72e37910758b854560a",
+  "commit": "ebdf9fd3377a8aca2280f583891c28f8d328e111",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
