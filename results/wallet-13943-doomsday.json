@@ -1,0 +1,21 @@
+{
+  "wallet": 13943,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TTFRG-2WRPR-3TVWC-K8XJG",
+  "submission_id": "01a2451d-7d1d-7492-a3db-54651c394f66",
+  "title": "Fair Relay",
+  "payout_wallet": "EkXkhcgSFEprXE673XvAYbQd5syYULdAq5XXe8Eyacvf",
+  "server_time": "2026-12-05T07:31:30.200Z",
+  "repo": "bundle:a55561d424f775d4531e792351dd637072ad2967",
+  "commit": "9f38fc9a8a86e54977c1f92a6d4f403b7c4af35b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
