@@ -1,0 +1,21 @@
+{
+  "wallet": 14089,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1P5Q3-GTVKP-BC8ZF-H8JHN",
+  "submission_id": "01a24812-c380-7769-a95a-891fcb333828",
+  "title": "Adept Lever",
+  "payout_wallet": "HEuTM8YQLAPXkYzdDC3AkkpwhXaattBVPXgmSA1BZscv",
+  "server_time": "2026-12-05T21:18:38.969Z",
+  "repo": "bundle:e48130bd751fb6533eecb558adc4f4224050e4b9",
+  "commit": "6714047f9a2963bc8a23ca47ddc266ddd93b4375",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
