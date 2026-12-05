@@ -1,0 +1,21 @@
+{
+  "wallet": 13755,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D7JMX-S6X6A-251SJ-SXBYY",
+  "submission_id": "01a24764-ea27-765c-bc5c-a34559b718b0",
+  "title": "Acute Foundry",
+  "payout_wallet": "GcQq9so4dAD1CuxbLVEQu2mWiXue9kRke4p8hpXGb83W",
+  "server_time": "2026-12-05T18:08:45.600Z",
+  "repo": "bundle:52c3f90ee973627e22ef18ab278c3d4c326ad403",
+  "commit": "8f17c25bc653f78b5f2902d940e32599ea6ade0a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
