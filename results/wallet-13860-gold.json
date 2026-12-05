@@ -1,0 +1,21 @@
+{
+  "wallet": 13860,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-94FEV-841DX-AMJ2A-ABZVW",
+  "submission_id": "01a24718-20db-77ed-a47d-4c555fb2d8d1",
+  "title": "Polar Filament",
+  "payout_wallet": "3LyeF6arLXcHaBWMo9ZdbrJ6jHdgtLAYnKNNH7WPofUp",
+  "server_time": "2026-12-05T16:44:53.317Z",
+  "repo": "bundle:d6202ba59d94e3f01706d5401c22e7957150b716",
+  "commit": "85e55b3f5a40a3713a7685572bfb93853077a627",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
