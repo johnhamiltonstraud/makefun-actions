@@ -1,0 +1,21 @@
+{
+  "wallet": 13947,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SQT5Z-Z8FJX-0TC93-JF306",
+  "submission_id": "01a24519-3988-77ed-a852-b21d5616f543",
+  "title": "Precise Quill",
+  "payout_wallet": "9sNLnecYd6rhEWynJ82qjcHMACcqqMVtinZWJb5j8Gkd",
+  "server_time": "2026-12-05T07:26:50.737Z",
+  "repo": "bundle:2134f8ebec5b7ad7451f33e95ee079b79d4995c9",
+  "commit": "d389932c6f41b37c3fdd04950a68021e0725075d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
