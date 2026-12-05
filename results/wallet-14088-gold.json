@@ -1,0 +1,21 @@
+{
+  "wallet": 14088,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZKG42-W5MVZ-E6CHK-D46AC",
+  "submission_id": "01a24811-581a-7455-a6ab-5341c4a826f5",
+  "title": "Blithe Horizon",
+  "payout_wallet": "98fKi5fLRMvkD8PERErJznUE1BLHhzB6f29knXK1vWKQ",
+  "server_time": "2026-12-05T21:17:05.933Z",
+  "repo": "bundle:ace71d91882b96895c58228d61c6f2fccc86b768",
+  "commit": "7d6f6a85ebb22f55788d58833d787703962ae5f5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
