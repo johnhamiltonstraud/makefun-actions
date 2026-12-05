@@ -1,0 +1,21 @@
+{
+  "wallet": 14005,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HDXT3-S4A05-P2TNT-Q6SGQ",
+  "submission_id": "01a2475c-407a-779d-a63d-6a729b445166",
+  "title": "Frank Axis",
+  "payout_wallet": "GA5FfyUVunCAqFB2UM36amowFgGW8Y2gxv8tapstHdSm",
+  "server_time": "2026-12-05T17:59:17.876Z",
+  "repo": "bundle:5e741032d1ad221eaed33c9fc1bb96c1f6479376",
+  "commit": "744602ab4f4c5e5bff3b0af3c4e78ea506fbc4db",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
