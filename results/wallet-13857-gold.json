@@ -1,0 +1,21 @@
+{
+  "wallet": 13857,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SZ8FB-0ACQ7-RW3QZ-5JFCZ",
+  "submission_id": "01a24716-5052-715f-b1d3-d87a473b51eb",
+  "title": "Incisive Mosaic",
+  "payout_wallet": "BuRVKfu4SSnp9F7R7FUT5W7nsCZw3KyTbZfMf45dewGp",
+  "server_time": "2026-12-05T16:42:54.411Z",
+  "repo": "bundle:add44eecfe251099af6b95efe532b04b7feb0526",
+  "commit": "5bf6746d27c46c952773dbdb104f73ecce35b5cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
