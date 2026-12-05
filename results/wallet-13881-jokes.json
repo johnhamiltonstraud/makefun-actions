@@ -1,0 +1,21 @@
+{
+  "wallet": 13881,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PY0WB-VC5JZ-93608-PYTJN",
+  "submission_id": "01a24717-a179-7439-a727-b5f96d7d5d2e",
+  "title": "Latent Filament",
+  "payout_wallet": "6AAQ3PTNvq85QjR79Ny8AWgwpiYXTaDgikHrYG38khKF",
+  "server_time": "2026-12-05T16:44:20.547Z",
+  "repo": "bundle:93770a2fe41e423dc533d96c451ae9f6a92d9f28",
+  "commit": "9298ce9f5ec9e415414b6aa730c0ec3319929e7c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
