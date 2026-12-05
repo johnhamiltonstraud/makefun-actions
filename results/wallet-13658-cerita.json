@@ -1,0 +1,21 @@
+{
+  "wallet": 13658,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WKEVC-HMY1W-G9616-8EQS8",
+  "submission_id": "01a24685-9a5b-702c-a44d-54b3d1eacec7",
+  "title": "Neat Signal",
+  "payout_wallet": "B94byT6azZBs87Yg6nhRffU9VirpRVzdoLKAsqjTpVs3",
+  "server_time": "2026-12-05T14:04:50.645Z",
+  "repo": "bundle:22f976a3da43a373e8ce81c6d2ad2d52ca1405b0",
+  "commit": "fbf198868a5ed38f6279bef5b7832caca7241943",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
