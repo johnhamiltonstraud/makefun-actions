@@ -1,0 +1,21 @@
+{
+  "wallet": 13577,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W3XX0-R7779-WCVX3-Q269G",
+  "submission_id": "01a247d6-4336-768d-afde-ac77b176fdcd",
+  "title": "Ardent Resonator",
+  "payout_wallet": "EShZ6WgGGxKgTmExb3iccoWKjchWQmc6peRoHrTQ8Nu4",
+  "server_time": "2026-12-05T20:12:33.969Z",
+  "repo": "bundle:140cf4ff9d5da10a19da40e0a5a905289cac0162",
+  "commit": "399d8288bdf0276b60eb38da6fcbb0d965446aef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
