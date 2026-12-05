@@ -1,0 +1,21 @@
+{
+  "wallet": 7669,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GCH6E-YYGD5-0H372-XEBP4",
+  "submission_id": "01a245d6-a368-75f9-8c75-1de036e0ffcf",
+  "title": "Fair Obelisk",
+  "payout_wallet": "Es8qMr8yBWDcEiiV3LJDNaKxSG2vE8kqRcoMy7JPw31t",
+  "server_time": "2026-12-05T10:53:44.163Z",
+  "repo": "bundle:08fe793201952debbff306f103bc78f298530c8b",
+  "commit": "2da8ace6abe13f161b287fefe40cf3f36e63ab9b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
