@@ -1,0 +1,21 @@
+{
+  "wallet": 13532,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MZ849-RSVP0-E9J60-BG773",
+  "submission_id": "01a247f1-d976-74b0-ba49-280c7dec7fb3",
+  "title": "Poised Meridian",
+  "payout_wallet": "7p8CxDNJDiwECZsgxTW3AgdBFx3AVsdChGyLHonmopqd",
+  "server_time": "2026-12-05T20:42:41.899Z",
+  "repo": "bundle:e6aca645e7a3892f2ba8c4ea466f2109ac7769c1",
+  "commit": "3023b5c0db1e68af5f33d94d4e9e7b078c4ae2d3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
