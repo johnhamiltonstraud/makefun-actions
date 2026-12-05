@@ -1,0 +1,21 @@
+{
+  "wallet": 13803,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R40EM-TM9H8-N6REM-Y5GAY",
+  "submission_id": "01a24727-069b-710a-8906-aa9e04b03c42",
+  "title": "Proper Oscillator",
+  "payout_wallet": "5CtQXVSJBtBPcBTziEZMB4q3aht1acNCRux2baK6bH5V",
+  "server_time": "2026-12-05T17:01:09.653Z",
+  "repo": "bundle:a1f85f9bd6acf0d2674e51ca43680a5966c63352",
+  "commit": "b8363c353ca2f3b2553530dd305aefe01386fd6d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
