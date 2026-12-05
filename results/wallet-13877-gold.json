@@ -1,0 +1,21 @@
+{
+  "wallet": 13877,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-55329-6AD5N-YHFYT-R8WSZ",
+  "submission_id": "01a24726-02cc-72c9-b13a-c510a1f5f3b7",
+  "title": "Kind Orbit",
+  "payout_wallet": "yuTe75Y648Yw39SR85wf544kLvk6vnsYuJGY357WVzB",
+  "server_time": "2026-12-05T17:00:03.134Z",
+  "repo": "bundle:b258b7c769fc000b55f5ed665dfcb7d07ffdfbee",
+  "commit": "c372fe818e67a2da906030ffd97098ed08362fde",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
