@@ -1,0 +1,21 @@
+{
+  "wallet": 7808,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N6V7T-4YRM4-TS2GH-FN9HQ",
+  "submission_id": "01a2467c-ee0f-71ca-a3f6-2c5657eef31d",
+  "title": "Austere Lever",
+  "payout_wallet": "GdYH1QxhiQwK44me4XYk4orYBwhzQFMp4VwoNoabKHkk",
+  "server_time": "2026-12-05T13:55:22.244Z",
+  "repo": "bundle:200f7883873ff294715b1b139b3547d82daeb4de",
+  "commit": "8ff4e3fd8270b14462270f57178308fa9f1005b7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
