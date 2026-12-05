@@ -1,0 +1,21 @@
+{
+  "wallet": 7332,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M1ZQV-TVRC8-SQ1RP-HXY2R",
+  "submission_id": "01a24607-100c-72fc-a489-0bfd3f4ddab9",
+  "title": "Onward Foundry",
+  "payout_wallet": "Gb3kYKGKtWFQAEPLfCnVXCVjFUsVonRF1X2F13W14nmb",
+  "server_time": "2026-12-05T11:46:37.699Z",
+  "repo": "bundle:7a04355c95268dbc0ca9e1174e5fa50f933dc211",
+  "commit": "17d67cd7ae8a858c017a4926e5c06011798784c1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
