@@ -1,0 +1,21 @@
+{
+  "wallet": 11870,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y6QWJ-9PJJV-9BQ8H-7509H",
+  "submission_id": "01a245ef-bcba-7319-ac9c-e2ab8fe30799",
+  "title": "Marine Corona",
+  "payout_wallet": "3yqWZFXmc7hFGmGdhYhSm6N6Kg69pKgDXdJdeqUWmyaU",
+  "server_time": "2026-12-05T11:21:09.044Z",
+  "repo": "bundle:c0656490b4bf7ad62db242d09dca654739876015",
+  "commit": "f64e4d71b08a7101ec9c95a6dd9e16b424c7a7c6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
