@@ -1,0 +1,21 @@
+{
+  "wallet": 13500,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KNH82-PSW39-F0402-VKJ28",
+  "submission_id": "01a24801-dc71-7537-a444-28c23ad8ff1d",
+  "title": "Immense Meridian",
+  "payout_wallet": "7jSXxTTaaNcUZyjjtwvweD4uff8PdF61ZzwCpUqP27BM",
+  "server_time": "2026-12-05T21:00:11.239Z",
+  "repo": "bundle:ed626bb182459336db60857d99a061064cc70695",
+  "commit": "ac93907059c195cd323c895e0c7da8726959a12f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
