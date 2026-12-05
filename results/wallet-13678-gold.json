@@ -1,0 +1,21 @@
+{
+  "wallet": 13678,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BWQN8-T150Z-XTASJ-W552V",
+  "submission_id": "01a247a5-8b69-7503-86a6-7b3c0363aa3d",
+  "title": "Mindful Flux",
+  "payout_wallet": "EH7YygnykUWbRXMMkRYJzzv7gYH5bHy1Gb7Jr3SZ9Lri",
+  "server_time": "2026-12-05T19:19:21.187Z",
+  "repo": "bundle:ddbb36d9f7e02e4431c47bbf7c5bac75d29573a4",
+  "commit": "af93e1bd9937d7754562398869d157acd44b309b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
