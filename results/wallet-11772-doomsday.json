@@ -1,0 +1,21 @@
+{
+  "wallet": 11772,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3KY0R-9G0JW-X8DPR-K7CHX",
+  "submission_id": "01a2468a-50f7-72ab-9b92-f7968c1b5c3f",
+  "title": "Patient Atlas",
+  "payout_wallet": "BpjNor3EpgfEjf7t2qemYEfwvNR4fiKWi6u5LrbJD5JA",
+  "server_time": "2026-12-05T14:09:59.538Z",
+  "repo": "bundle:e5a67657c48ac5b170780fbd8ca42a621a4f920d",
+  "commit": "567b801881611eccbd9d2462fba3e3734fc38c3b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
