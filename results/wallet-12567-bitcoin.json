@@ -1,0 +1,21 @@
+{
+  "wallet": 12567,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DA540-Y26NF-WVHWM-A17AQ",
+  "submission_id": "01a24680-66ce-7183-b2e9-23f9005f8ab6",
+  "title": "Neutral Plasma",
+  "payout_wallet": "9iQJmYsvbskV6DrEcF1Zhqtp6QZa3ff9sjff59z8LnLS",
+  "server_time": "2026-12-05T13:59:09.763Z",
+  "repo": "bundle:685df2574d67d67b912f8ccb60dcb02fadfce0fe",
+  "commit": "c9ac52d76b966fddc6ef9ac9de5e8ba5176df0a1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
