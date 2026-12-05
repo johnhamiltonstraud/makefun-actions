@@ -1,0 +1,21 @@
+{
+  "wallet": 6314,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9RFGA-AQA3R-GG4SV-M3C3X",
+  "submission_id": "01a24684-c2cb-749f-a6f8-c1babad488ab",
+  "title": "Cogent Zenith",
+  "payout_wallet": "oZZJWXiJnWduHo8LoQXfrG9MUqnfPsZLDV6m6xHdvED",
+  "server_time": "2026-12-05T14:03:55.462Z",
+  "repo": "bundle:de49d5580c181facd14697d81de0707a26854b7a",
+  "commit": "e027dbdaadbafcc1fa6a05e9fed3f3a773e9815a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
