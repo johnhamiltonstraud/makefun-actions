@@ -1,0 +1,21 @@
+{
+  "wallet": 14041,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FW8XW-CCCNE-VN57Y-1ENWA",
+  "submission_id": "01a24842-8b41-736c-9716-c5a0a596d977",
+  "title": "Adept Pendulum",
+  "payout_wallet": "9gUXg71hNRbMZjwMcpbMFVgjM6deJqtJgcRMdqgRJJxv",
+  "server_time": "2026-12-05T22:10:50.294Z",
+  "repo": "bundle:331045dff8248e2710f3ed3dcd7fba99c02af698",
+  "commit": "3b20da81d9939674af390bba2cbd5859e74d8e3c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
