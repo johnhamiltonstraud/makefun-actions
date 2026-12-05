@@ -1,0 +1,21 @@
+{
+  "wallet": 13621,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5EVG4-VS80F-8V2TT-155SR",
+  "submission_id": "01a247bc-67d4-7375-bec2-b0f264c8a415",
+  "title": "Placid Signal",
+  "payout_wallet": "DmeDYnsHih8EQcWvPmDmKKDHeJWgU7iTgP1HEjM8vChK",
+  "server_time": "2026-12-05T19:44:19.406Z",
+  "repo": "bundle:9531072636dc1cae66e0407d4fa119ee90e9a636",
+  "commit": "7742394bcf93767fb65551b710e869f452569c4a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
