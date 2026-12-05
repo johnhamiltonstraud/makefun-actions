@@ -1,0 +1,21 @@
+{
+  "wallet": 13443,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H5QDF-ZW97H-GWP8Y-8R73M",
+  "submission_id": "01a24879-6f5a-7533-8943-6b0bc823a5cb",
+  "title": "Frank Oscillator",
+  "payout_wallet": "8NygP7QrDW5fNUj4AiaUS19Wm8zEyQ6KMnfo9eYs8D57",
+  "server_time": "2026-12-05T23:10:47.633Z",
+  "repo": "bundle:e8ca7b72ebd97b7d0afa60d35bf828b164a6717c",
+  "commit": "7944774d7fc156bdb22dc885d798c28c4ea4fb79",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
