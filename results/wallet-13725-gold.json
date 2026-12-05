@@ -1,0 +1,21 @@
+{
+  "wallet": 13725,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RWGNE-650F4-SMWZP-XSV5C",
+  "submission_id": "01a24779-1a1d-7083-ac5a-ad9a3226ca68",
+  "title": "Ideal Equinox",
+  "payout_wallet": "HzAsfm28Xc4GMBoWnrjyDRgoez2oCHUa5AaFHgUAr8kX",
+  "server_time": "2026-12-05T18:30:48.589Z",
+  "repo": "bundle:0dd82641defdc62a7dacdcb873abf31f142a87eb",
+  "commit": "502f914e9883db69f57a6fa65cb2531448f11165",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
