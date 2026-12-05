@@ -1,0 +1,21 @@
+{
+  "wallet": 13478,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YQ9JG-0SSJE-GMEG4-ZGR0F",
+  "submission_id": "01a24864-0e8c-7607-ae8e-12e6eccbf8cd",
+  "title": "Deft Meridian",
+  "payout_wallet": "EZ55W2rj7Xyv3Sx4miiEbK1JRX4rF3G7xgKmZRsg2v4C",
+  "server_time": "2026-12-05T22:47:26.592Z",
+  "repo": "bundle:65a69f6c49c15300c7c1a09491f95e2bd9b8ceb5",
+  "commit": "2896e0b32973f3f77a4155b3c85e4fc2574166e8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
