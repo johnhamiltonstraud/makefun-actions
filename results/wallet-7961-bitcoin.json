@@ -1,0 +1,21 @@
+{
+  "wallet": 7961,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VM6CD-E02EF-APG5D-9NKTE",
+  "submission_id": "01a245d4-9907-745e-98d1-ce83912302e7",
+  "title": "Neutral Nucleus",
+  "payout_wallet": "4ASYKc3NeNdSSn88tadupGuJd6V7CbNSNjpb64D7rPzw",
+  "server_time": "2026-12-05T10:51:30.432Z",
+  "repo": "bundle:1b53ede590962b5900dd202f0b66a2cdaa146330",
+  "commit": "b8c437246dcdfd111e400806952b3af893d7fe83",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
