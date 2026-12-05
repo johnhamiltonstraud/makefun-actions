@@ -1,0 +1,21 @@
+{
+  "wallet": 14010,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H8PMY-6BX8Z-X251S-7S91V",
+  "submission_id": "01a24605-3df0-7557-8642-c8340d8a60c6",
+  "title": "Elegant Node",
+  "payout_wallet": "5dthLSj3HWiAPFzfNWin9NY1TqVwo6oxWNo3X1QHAJv6",
+  "server_time": "2026-12-05T11:44:38.377Z",
+  "repo": "bundle:1ae0f0422e59cd70e8c3baeac91a8ae8fd731a0a",
+  "commit": "df492cad40023b707fc2eedded8dd19818ea8ac5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
