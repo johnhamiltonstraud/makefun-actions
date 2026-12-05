@@ -1,0 +1,21 @@
+{
+  "wallet": 6015,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XD13K-KY7R1-G5VMT-W5CEP",
+  "submission_id": "01a245d6-1216-752d-a9c1-62c977a2bd80",
+  "title": "Firm Filament",
+  "payout_wallet": "8LBgR2MhByWthwshrxr1chNiRS5xpzma6TDyiXthSspr",
+  "server_time": "2026-12-05T10:53:06.960Z",
+  "repo": "bundle:e1ec4b2982187257b6fd50c0298dc3563a5711ce",
+  "commit": "f672f1fe2529c84eb4f62a19356c5094bb806e2e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
