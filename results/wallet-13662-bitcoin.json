@@ -1,0 +1,21 @@
+{
+  "wallet": 13662,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RQ4YD-3XBBW-HH1WX-NN37E",
+  "submission_id": "01a2467e-98de-71b6-b93a-34062dcd52d7",
+  "title": "Lucid Plinth",
+  "payout_wallet": "6wsMKK98fH2zBKf9hHHnSUKFBzHuc7vWryJBnqbLrpQs",
+  "server_time": "2026-12-05T13:57:11.513Z",
+  "repo": "bundle:822334f8ab8b58cd8c9365105a93523ac0f658ed",
+  "commit": "4fa0641d1566e3b1c7ed2fb08ee9510aa0ad9e4e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
