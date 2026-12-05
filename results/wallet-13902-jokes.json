@@ -1,0 +1,21 @@
+{
+  "wallet": 13902,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AWPSK-QAPV6-6QE8Z-TH2NC",
+  "submission_id": "01a24709-2679-72e8-9915-864539d38e2a",
+  "title": "Prime Sphere",
+  "payout_wallet": "4VXzJiHpZDYyunZavc53yanuvGgsntJrAmPicifY11wN",
+  "server_time": "2026-12-05T16:28:31.722Z",
+  "repo": "bundle:e9c2463bdd4bd94ab269eff270adab6fb77558a1",
+  "commit": "0e2b0c08237b308625a670faee22a80fc5f85d06",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
