@@ -1,0 +1,21 @@
+{
+  "wallet": 13952,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-073ZG-BQ6MB-ND8YH-E3EE2",
+  "submission_id": "01a244fc-d65b-7486-838f-d71db0264b84",
+  "title": "Boreal Lantern",
+  "payout_wallet": "4MNsttQtVoCLjojpqWh81F6rMdbk3HneQy6MeU76GmQA",
+  "server_time": "2026-12-05T06:55:50.358Z",
+  "repo": "bundle:9dec9efc5d6f53d6e0823f7782313d97f476d798",
+  "commit": "527830399e35743b41e6e83e7b50dd9e3baab3da",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
