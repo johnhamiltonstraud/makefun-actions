@@ -1,0 +1,21 @@
+{
+  "wallet": 13634,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VYV32-4MG7N-MNC36-Q75RD",
+  "submission_id": "01a247b8-e451-76e0-9928-a0df07f67990",
+  "title": "Oceanic Magnet",
+  "payout_wallet": "Hf6mC8x4G8pbeRjjYn4AiaGYi3TvSpQfs8gtR8YwVD5F",
+  "server_time": "2026-12-05T19:40:29.131Z",
+  "repo": "bundle:b3ac2d200f1589935910b3fdda53bf748d4b590a",
+  "commit": "44a334d7b57b791d04c8d584b43fb18539f14203",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
