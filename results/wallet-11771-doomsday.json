@@ -1,0 +1,21 @@
+{
+  "wallet": 11771,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YV0BJ-ZSZ33-HVP3F-9VHS7",
+  "submission_id": "01a2468b-ce4d-761d-a5fd-76e1fc8fa0bb",
+  "title": "Azure Corona",
+  "payout_wallet": "GMuTCA5ky1YuaakhVAjLrSuvw1hMkuDxrzAjQpazraNH",
+  "server_time": "2026-12-05T14:11:37.159Z",
+  "repo": "bundle:6f93215ebcb3c4b42900b978000019c271e7239d",
+  "commit": "79c2b78e275d2788685aa7b2019ceaea5c2d0d4f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
