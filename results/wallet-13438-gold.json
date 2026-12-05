@@ -1,0 +1,21 @@
+{
+  "wallet": 13438,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-112S5-CM7DK-9T4YF-2JR23",
+  "submission_id": "01a2487f-4fc0-7436-bc1b-220831965019",
+  "title": "Cosmic Delta",
+  "payout_wallet": "3zBHP5hrDMahrr1Anv1nvGfQBbuVwNwFHZRt3A4HeyZH",
+  "server_time": "2026-12-05T23:17:12.619Z",
+  "repo": "bundle:07dbfbddf5e690bd6a537d507bd5277f3836a272",
+  "commit": "22b3733d9d10daa1ace61f389657868e4143f0a5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
