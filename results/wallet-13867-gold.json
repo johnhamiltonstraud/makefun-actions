@@ -1,0 +1,21 @@
+{
+  "wallet": 13867,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WXE9K-VN07H-ZTRD2-J7NEM",
+  "submission_id": "01a24718-7eb3-7616-abab-49e99fb7c94c",
+  "title": "Modern Locus",
+  "payout_wallet": "4HX47FyLmzjvW66ZwU3mCkRnr1ZhP1ZjWSa9J9ZGppQM",
+  "server_time": "2026-12-05T16:45:17.354Z",
+  "repo": "bundle:b67a75015c8d0ea113ce0f63dd69d8e1742a1f9b",
+  "commit": "67d7b748d0af97572491539721c8c0b60649b5bc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
