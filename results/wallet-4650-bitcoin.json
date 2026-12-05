@@ -1,0 +1,21 @@
+{
+  "wallet": 4650,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WY5CQ-2X6KA-61HCJ-SYS8V",
+  "submission_id": "01a245d7-76ed-7377-8440-d1c96e8621c1",
+  "title": "Poised Ion",
+  "payout_wallet": "FNJURRSZzBNhn2XgwELAJKaesd5ek5Ff85poD1Ycq2gB",
+  "server_time": "2026-12-05T10:54:38.310Z",
+  "repo": "bundle:24664acc471b9c525674a7694df5086117722c77",
+  "commit": "b1a692dadbcb77b43f2c5e8133f13761688d0c90",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
