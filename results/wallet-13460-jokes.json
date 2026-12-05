@@ -1,0 +1,21 @@
+{
+  "wallet": 13460,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EGGQ4-0B6BD-8HVY7-D44YD",
+  "submission_id": "01a24862-2559-7236-980f-6dc5520b631d",
+  "title": "Ardent Crystal",
+  "payout_wallet": "BQKhCLmN7bq6oPCJnJ7f96uwdfuW3FZ7N3NsxuTQRRt6",
+  "server_time": "2026-12-05T22:45:21.354Z",
+  "repo": "bundle:c31eb3f1d239c170434162267c97ad9e1595e108",
+  "commit": "7a26728f4b9bd021d5fe5162f23d0b45f7c5dd30",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
