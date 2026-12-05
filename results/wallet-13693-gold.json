@@ -1,0 +1,21 @@
+{
+  "wallet": 13693,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9Z2K9-YH73P-YHAG3-Y6M11",
+  "submission_id": "01a2479b-cb62-73b0-ac15-3600f8444877",
+  "title": "Merry Locus",
+  "payout_wallet": "5oYeX8GwCoAUsRJDoiKVLYhWWfr9MdoWjZHcBUfcpAP1",
+  "server_time": "2026-12-05T19:08:42.200Z",
+  "repo": "bundle:c6d0f4b84cb026ff3f814fcca0da3fe43386b086",
+  "commit": "d0c0315d2d3454b08966da3cfba00923c99a5f05",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
