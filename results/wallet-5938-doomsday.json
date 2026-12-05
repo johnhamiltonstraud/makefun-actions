@@ -1,0 +1,21 @@
+{
+  "wallet": 5938,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7CTRH-47K8P-JA0CR-ERA1H",
+  "submission_id": "01a24607-ecff-71c8-80d9-bead1f2e6194",
+  "title": "Hale Sphere",
+  "payout_wallet": "3hxGDFXtngTshNtTvGpHc6NP3erBfVFnPuGmZAFHNZhV",
+  "server_time": "2026-12-05T11:47:34.264Z",
+  "repo": "bundle:8bfa178e1eeea276d5732815a99dee0213389a47",
+  "commit": "9d89844d70e05a0a3465541e77c2d164adb7c3b4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
