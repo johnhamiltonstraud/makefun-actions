@@ -1,0 +1,21 @@
+{
+  "wallet": 13955,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NZCF7-NYQY9-970TE-SSXSD",
+  "submission_id": "01a24512-399e-70ee-9fba-5e679be1306f",
+  "title": "Incisive Forge",
+  "payout_wallet": "6GX6VQuccSrAdKo82FJjT8tg1AqMc9D4CfYdZAj6sxmj",
+  "server_time": "2026-12-05T07:19:12.024Z",
+  "repo": "bundle:b00aa78c2d6ed49be68cdd91528890d67b833fac",
+  "commit": "888638fe5923b80254ffffdb4aa2800c6b5fcaee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
