@@ -1,0 +1,21 @@
+{
+  "wallet": 13702,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K473N-8G79P-B672A-SCMBE",
+  "submission_id": "01a24794-da88-73d7-ae14-83cb3e6dde6a",
+  "title": "Deft Axis",
+  "payout_wallet": "3CAdxbTFQRvavXqLBANeyWF35KhTtNszTvTWcXGzGb3F",
+  "server_time": "2026-12-05T19:01:07.329Z",
+  "repo": "bundle:c9dec6c653c9c02bf2bd3b73832ae1c909fba7d4",
+  "commit": "29128918a6a3805ab06f54700033240e627e6d1b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
