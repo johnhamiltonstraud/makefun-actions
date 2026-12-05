@@ -1,0 +1,21 @@
+{
+  "wallet": 13607,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0M6D9-3SBGR-141WJ-VVDKR",
+  "submission_id": "01a247cc-9a7b-7001-a162-12d78ce2cd47",
+  "title": "Polar Oscillator",
+  "payout_wallet": "J6M4NmniJA76LYKCpLV35dG8bKtrwWPrRbs71JxHqHnd",
+  "server_time": "2026-12-05T20:02:00.947Z",
+  "repo": "bundle:abc04fea1f8c2a1e31289732e96b86de633aab54",
+  "commit": "b6f8ae2aff8429af025d92d1b7c57b48ab8e94bf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
