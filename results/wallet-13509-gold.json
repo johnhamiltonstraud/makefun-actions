@@ -1,0 +1,21 @@
+{
+  "wallet": 13509,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MG0E7-DERBG-8XKZW-S2KRH",
+  "submission_id": "01a247f8-c55f-7139-aab9-99e2c3e8ff9d",
+  "title": "Austere Nucleus",
+  "payout_wallet": "57bYJ3vJeZ33ss7zpiQfZ4PMtsqNU93dYAuEN4EaynX7",
+  "server_time": "2026-12-05T20:50:15.512Z",
+  "repo": "bundle:a04691143a5984742f456d4227fb5bf53504f077",
+  "commit": "7bdbe482b106cf3a47b086f57e59a5602014a678",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
