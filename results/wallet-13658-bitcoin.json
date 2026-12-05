@@ -1,0 +1,21 @@
+{
+  "wallet": 13658,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z65K4-FSQ89-NZXPS-FBNYE",
+  "submission_id": "01a2467e-4cbf-7722-bc46-a3ea2afe943f",
+  "title": "Patient Forge",
+  "payout_wallet": "B94byT6azZBs87Yg6nhRffU9VirpRVzdoLKAsqjTpVs3",
+  "server_time": "2026-12-05T13:56:52.026Z",
+  "repo": "bundle:e8694e87519eb30666f5fe7d505d0229a0ee00b0",
+  "commit": "0118595f70ef85a7e51ccbf7428f732ff5b57c5e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
