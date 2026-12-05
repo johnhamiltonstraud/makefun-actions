@@ -1,0 +1,21 @@
+{
+  "wallet": 13848,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QM5XB-RA8GZ-R14SW-22E1Y",
+  "submission_id": "01a2471c-949a-7522-8c09-2babafc6d84e",
+  "title": "Mindful Crystal",
+  "payout_wallet": "3uKyzoRP62rNwSkKL2y7VXVD7gKz443KcufKnZkwcQUx",
+  "server_time": "2026-12-05T16:49:45.107Z",
+  "repo": "bundle:51a8a021266e64edd7893f0d32f811194814aeb5",
+  "commit": "c15bb5e679adace8b2545d390433bf4958fadc44",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
