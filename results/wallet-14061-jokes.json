@@ -1,0 +1,21 @@
+{
+  "wallet": 14061,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J1QYZ-1A4MK-27Q8G-KJRQ2",
+  "submission_id": "01a248a3-60a1-7695-86b6-93c01ce3a1f0",
+  "title": "Cogent Radius",
+  "payout_wallet": "6qHn9NdRzF3B8NWnXbmfARmGZayLcNGSoKwczLQcvxdp",
+  "server_time": "2026-12-05T23:56:36.371Z",
+  "repo": "bundle:0e9375e894e67301583bab3199c79858cc3c6052",
+  "commit": "e1d6d9f5a1d847f64368fa0f827e110e5ed8a2d8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
