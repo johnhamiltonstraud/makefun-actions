@@ -1,0 +1,21 @@
+{
+  "wallet": 11311,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-973M9-1KQ4E-7FY5G-BHF02",
+  "submission_id": "01a245f0-13b5-7100-a8d4-5c98e2f0b49b",
+  "title": "Ideal Aurora",
+  "payout_wallet": "H2jECn4qRtxdV11AXSRrUtGuBuQ6hhfSgjfuoqzp4Jsk",
+  "server_time": "2026-12-05T11:21:31.312Z",
+  "repo": "bundle:7ee0568b32dd97737548d0ac3e6e9c54a60043d9",
+  "commit": "a9f9073301d2c84bc814ac53e513fcebb701b6a4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
