@@ -1,0 +1,21 @@
+{
+  "wallet": 13951,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RB5JS-5HFVG-2ZMDH-60Y3D",
+  "submission_id": "01a244fd-71d1-7632-9093-e1b47cd7ee1b",
+  "title": "Elegant Mosaic",
+  "payout_wallet": "F6hwY72us59Q1D4hmoAKq93TRPQgtHkMYZTGH4UMbAdF",
+  "server_time": "2026-12-05T06:56:30.155Z",
+  "repo": "bundle:6b2df02b78bd3ef6f5644f238264dea8a0158cff",
+  "commit": "03e44d2416848c6160e069560608745bcc2e4ae7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
