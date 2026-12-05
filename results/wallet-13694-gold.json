@@ -1,0 +1,21 @@
+{
+  "wallet": 13694,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XSWAJ-MR6Q2-7PQXH-X1JB4",
+  "submission_id": "01a2479b-f445-77d9-8fa6-a602c1dd5b6c",
+  "title": "Cogent Lens",
+  "payout_wallet": "4nn29cnPCN2MAXxVavfeBwZQ672tTQhTwKDRPtRgHpfD",
+  "server_time": "2026-12-05T19:08:52.671Z",
+  "repo": "bundle:6b74ac7d1e9c5a833c359791a73317e379a37236",
+  "commit": "4aa4a00fea91fb861a6e29166572c20d73ed8e89",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
