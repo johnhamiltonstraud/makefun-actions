@@ -1,0 +1,21 @@
+{
+  "wallet": 13689,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4PH5F-XD3QW-VXNS4-HMH7P",
+  "submission_id": "01a2479f-f9ab-7178-9c88-dce5c3b24a8b",
+  "title": "Marine Node",
+  "payout_wallet": "4JsurFqY1pEcRQFLd1CsFWavTModsg35mApKPRXyTAaj",
+  "server_time": "2026-12-05T19:13:16.198Z",
+  "repo": "bundle:4b197251c6545eaacad1870a78fe4299a1368848",
+  "commit": "44b7db2948c2845fc286e62d9b17ccd6aa705d34",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
