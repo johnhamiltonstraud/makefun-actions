@@ -1,0 +1,21 @@
+{
+  "wallet": 11311,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AVFJX-BP9JS-5X5VR-7BQSR",
+  "submission_id": "01a245cf-0312-76c3-86d9-f670ef37584c",
+  "title": "Patient Sextant",
+  "payout_wallet": "H2jECn4qRtxdV11AXSRrUtGuBuQ6hhfSgjfuoqzp4Jsk",
+  "server_time": "2026-12-05T10:45:24.223Z",
+  "repo": "bundle:bc4f97dcdd35d0a0bec04d446fcfffe915fe4f05",
+  "commit": "e8bfda35feb6d92d34249dfd385025a2ba5d24ff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
