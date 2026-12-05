@@ -1,0 +1,21 @@
+{
+  "wallet": 13488,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-812QR-E5M88-ABDXT-62VBY",
+  "submission_id": "01a24859-5742-72b8-8dc3-d9bbd26878f0",
+  "title": "Poised Matrix",
+  "payout_wallet": "FcAdCVRcFf8jHCChehnmxoTN7mm5hf9ws3ffyVMGNP7z",
+  "server_time": "2026-12-05T22:35:44.312Z",
+  "repo": "bundle:b76c1437a9838cc093858876b1d86b000c9d352a",
+  "commit": "b9f3354828ff55896ef9a69f3baaeebe80a363a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
