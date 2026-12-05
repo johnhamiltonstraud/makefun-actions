@@ -1,0 +1,21 @@
+{
+  "wallet": 13477,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N14GZ-PPRT3-0Z2WP-ADHVD",
+  "submission_id": "01a24864-9f12-7647-beae-5b74a74e38d2",
+  "title": "Exact Plasma",
+  "payout_wallet": "87bgzhCykLuTtCqqDMN3cwx7sHNbyjr44CZaS9jGrzgj",
+  "server_time": "2026-12-05T22:48:03.593Z",
+  "repo": "bundle:820a21a0d3f9b9f3763b594370fc75b14dd6b70e",
+  "commit": "fc3e1238c1e9c9993bd03d9408e1f6dfa16f74ef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
