@@ -1,0 +1,21 @@
+{
+  "wallet": 13589,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8K690-YEJ8C-ASYT8-MT9PN",
+  "submission_id": "01a247d5-4513-732c-81a9-2ef4bf64fab5",
+  "title": "Onward Equinox",
+  "payout_wallet": "BzU1bkV7HcMz8xmWGgfwNqoEC6QS2vcGvESWse4iBDCF",
+  "server_time": "2026-12-05T20:11:28.907Z",
+  "repo": "bundle:20ec2429a7f0cc7832da3309737688688877c8c9",
+  "commit": "69ffd81b947f06c7c00cf8defa97c30ce3d79c5e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
