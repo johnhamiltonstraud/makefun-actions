@@ -1,0 +1,21 @@
+{
+  "wallet": 13513,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F4DGJ-FG9R8-SH01W-1N9Y6",
+  "submission_id": "01a24805-6cc3-71e5-96df-90f40030e83a",
+  "title": "Luminous Magnet",
+  "payout_wallet": "CGTKS74Cy4TWGDRW1PCzypVfpLcjTrDA7g5yEh9qoxrB",
+  "server_time": "2026-12-05T21:04:04.795Z",
+  "repo": "bundle:5159f801eaae2a110586eaa8a57a52c230681760",
+  "commit": "1bfcec3c5d468a0cfd92f3ba7dbfbe56c1d362d9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
