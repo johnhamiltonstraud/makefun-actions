@@ -1,0 +1,21 @@
+{
+  "wallet": 13434,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B9XH4-NFQPV-GDH18-F62HB",
+  "submission_id": "01a2487e-d4c4-724c-a4a5-3e573a334819",
+  "title": "Cosmic Plasma",
+  "payout_wallet": "4y9pEQPLXjtSiLoy3b8s1j4dCS3Ccxg1UEag6ku7GxjP",
+  "server_time": "2026-12-05T23:16:41.273Z",
+  "repo": "bundle:fe8beb60e038e77aff91d1837cac0b7256dba554",
+  "commit": "239e7b30e619d0f59a8450350050d6a3d0e0a828",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
