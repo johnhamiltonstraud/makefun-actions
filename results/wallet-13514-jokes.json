@@ -1,0 +1,21 @@
+{
+  "wallet": 13514,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SNTYK-P1YEG-69CZP-7GA0R",
+  "submission_id": "01a24802-9ca3-7578-bb08-c62391db38ad",
+  "title": "Ardent Axis",
+  "payout_wallet": "Ap79hdQt6oXmE9SGkC5XpAAgobvab3rHMGigaXYtgjUM",
+  "server_time": "2026-12-05T21:01:00.443Z",
+  "repo": "bundle:8a16b928192edb419eccc014e82192d3873f4731",
+  "commit": "f8351f0e13feede7397f39929e1854e08d1f1d62",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
