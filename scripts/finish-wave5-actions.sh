@@ -114,7 +114,7 @@ CHECK_EC=$?
 SUMMARY="$(grep -E '^[0-9]+ passed, [0-9]+ failed, [0-9]+ skipped' "$CHECKOUT" | tail -1 || true)"
 PASSED="$(echo "$SUMMARY" | sed -E 's/^([0-9]+) passed.*/\1/')"
 FAILED_N="$(echo "$SUMMARY" | sed -E 's/^[0-9]+ passed, ([0-9]+) failed.*/\1/')"
-FAIL_NAMES="$(grep -E '^fail[[:space:]]' "$CHECKOUT" | awk '{print $2}' | sort -u | tr '\n' ' ' || true)"
+FAIL_NAMES="$(grep -iE '^fail[[:space:]]' "$CHECKOUT" | awk '{print $2}' | sort -u | tr '\n' ' ' || true)"
 say "check exit=$CHECK_EC summary: ${SUMMARY:-none} fail_names: ${FAIL_NAMES:-none}"
 if [ "$CHECK_EC" -eq 0 ]; then
   say "check OK (exit 0)"
