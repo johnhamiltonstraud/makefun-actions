@@ -1,0 +1,21 @@
+{
+  "wallet": 13718,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D9SWR-TGQQG-A3KVM-PCMYS",
+  "submission_id": "01a2467e-5ba9-7187-aa71-cb76dccbd1d1",
+  "title": "Elegant Echo",
+  "payout_wallet": "8jJd7htA48BjuaPdEsFNVNZHk3UHfScxtkgDXNpMJ8yQ",
+  "server_time": "2026-12-05T13:56:55.841Z",
+  "repo": "bundle:7bb097a795d64b9512a5f1e0d972535363f65e3c",
+  "commit": "26447d222de3dc69046d8b939c507d2e5852013b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
