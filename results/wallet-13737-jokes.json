@@ -1,0 +1,21 @@
+{
+  "wallet": 13737,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5RGVC-EQT47-4V9RS-NVKZM",
+  "submission_id": "01a24774-0d2a-734a-912e-a8e22056d347",
+  "title": "Pure Magnet",
+  "payout_wallet": "m4CkbYYmUJpJVPxYWUj4wMEB6gvzFm64AzNosAvyHmp",
+  "server_time": "2026-12-05T18:25:17.604Z",
+  "repo": "bundle:6946727bdfc40fc2a772b15b382a87ccd637f96f",
+  "commit": "6575871de765a8284db8a7a29adc751022bb4052",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
