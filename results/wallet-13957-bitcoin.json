@@ -1,0 +1,21 @@
+{
+  "wallet": 13957,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T9CZ3-354FW-RFTN8-8CEFQ",
+  "submission_id": "01a24505-169c-7491-a7c6-ef84d9294465",
+  "title": "Hale Lens",
+  "payout_wallet": "5bn4rJo8zNdtddP7WFpJue85CuGc1yEMcPaJtMpxXJ61",
+  "server_time": "2026-12-05T07:04:51.094Z",
+  "repo": "bundle:1d645da2e4152d2feae8226d89f5eb09a37c1adb",
+  "commit": "df18d0fad45eb31f1e04738926770c4c44dc569a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
