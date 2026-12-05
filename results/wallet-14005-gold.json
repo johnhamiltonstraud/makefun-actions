@@ -1,0 +1,21 @@
+{
+  "wallet": 14005,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5WTMN-MAWBR-5JBZN-74AE9",
+  "submission_id": "01a24739-1e94-7428-b362-5c28cd4e7591",
+  "title": "Austere Horizon",
+  "payout_wallet": "GA5FfyUVunCAqFB2UM36amowFgGW8Y2gxv8tapstHdSm",
+  "server_time": "2026-12-05T17:20:55.438Z",
+  "repo": "bundle:fe8ebadf927891e717945bb861fabd7e0f4455c0",
+  "commit": "7bc64131fd0f3d713d4adb463b7a4805ea0ead78",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
