@@ -1,0 +1,21 @@
+{
+  "wallet": 13761,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GSJXT-FZ8BB-8AGVW-KHQ36",
+  "submission_id": "01a2475e-1e54-72d5-8a3b-22d884d4e090",
+  "title": "Elegant Pulse",
+  "payout_wallet": "2XumqRJaky7bKoixBzycXWNCZKs828PNR4X2wSJVrYGr",
+  "server_time": "2026-12-05T18:01:20.102Z",
+  "repo": "bundle:39567f2233374a0bedfab7b44210942db987618f",
+  "commit": "9ac9a49a9669db860f7470607c3ec3beedbe2bbb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
