@@ -2,10 +2,20 @@
   "wallet": 13640,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13640-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T19:37:32Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SGFP9-DW4F9-EXMQ4-7FZ31",
+  "submission_id": "01a247b8-8e32-762c-a89c-57c2ca1691b4",
+  "title": "Ample Axis",
+  "payout_wallet": "55Q4r842f8F7rz8NBBwa4e7XaRETP5sRu9J1x7pkdfiR",
+  "server_time": "2026-12-05T19:40:07.082Z",
+  "repo": "bundle:3dfd6f0b7368d769e656641cfc4597094ebfadd7",
+  "commit": "11c438b5afbf01e216da790a081ba6ff8a36dc6a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
