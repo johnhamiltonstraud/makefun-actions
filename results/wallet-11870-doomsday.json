@@ -1,0 +1,21 @@
+{
+  "wallet": 11870,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F6P12-RWKPZ-822X5-0YMCG",
+  "submission_id": "01a24605-82c7-756a-9fe9-44589cb1d762",
+  "title": "Patient Pendulum",
+  "payout_wallet": "3yqWZFXmc7hFGmGdhYhSm6N6Kg69pKgDXdJdeqUWmyaU",
+  "server_time": "2026-12-05T11:44:55.989Z",
+  "repo": "bundle:01ab5a7a92f7eaf32b6785fee82496dac16e90af",
+  "commit": "94d364b20926538083f516a6b5dbc62a266ea3eb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
