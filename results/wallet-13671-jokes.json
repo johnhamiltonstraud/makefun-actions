@@ -1,0 +1,21 @@
+{
+  "wallet": 13671,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HQHJ2-H8MWZ-39VBB-B98K0",
+  "submission_id": "01a2479f-5e73-7324-84e8-a2f227dcecd5",
+  "title": "Agile Plasma",
+  "payout_wallet": "7JtSVjFkKEzLVq9EV7u84W5j1N1jbVCkQHEL73vCxj8g",
+  "server_time": "2026-12-05T19:12:36.461Z",
+  "repo": "bundle:45c1d452e2c54fbb7875920ad6a77f90f948d2f0",
+  "commit": "1369b46c526fbf166873d2d638fd2469f35895a5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
