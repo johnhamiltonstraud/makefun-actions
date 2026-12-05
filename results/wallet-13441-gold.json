@@ -1,0 +1,21 @@
+{
+  "wallet": 13441,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RE6PS-BD0MX-8FJDJ-3RB5C",
+  "submission_id": "01a24879-2ac7-767a-9838-ed112a2c75f8",
+  "title": "Mild Horizon",
+  "payout_wallet": "DXgZENK6HfqwHRqW9Hgxc2apw4VYsR6QaV8ryu3BBrf9",
+  "server_time": "2026-12-05T23:10:30.076Z",
+  "repo": "bundle:767fae434c084c9874d91049f11c9b202805c611",
+  "commit": "a6a15a2be90ad5727145f95122858ad5f610ac26",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
