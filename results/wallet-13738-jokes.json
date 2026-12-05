@@ -1,0 +1,21 @@
+{
+  "wallet": 13738,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P96G3-W6BC8-T87SS-AQ3FP",
+  "submission_id": "01a24773-807f-7614-ad0e-cdaf7a067f3c",
+  "title": "Poised Flux",
+  "payout_wallet": "B4kM4xNiQrZfWTSTVnNmKM4Q5nFAdLtdKvyVgzSMEXoh",
+  "server_time": "2026-12-05T18:24:41.592Z",
+  "repo": "bundle:9c21efe997435820b6b8b50b199315c57c478719",
+  "commit": "ca06400b2cff305c538bd0f68a68d6d6854a0cc2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
