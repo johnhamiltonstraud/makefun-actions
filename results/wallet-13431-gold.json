@@ -1,0 +1,21 @@
+{
+  "wallet": 13431,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YEE98-0PWWB-2SK0K-4NYBA",
+  "submission_id": "01a24884-f54d-72d8-adf0-85fc55cc8791",
+  "title": "Fluent Horizon",
+  "payout_wallet": "C17mZKD56WuYvdGoCKuewaqgtCPD3fUoHXufowpPVCax",
+  "server_time": "2026-12-05T23:23:22.824Z",
+  "repo": "bundle:3cfaa738ee603016e9df9e7697d7f1cb32138c64",
+  "commit": "7b4912f0dd086ab605444b70a8950012bf6122cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
