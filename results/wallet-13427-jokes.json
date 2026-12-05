@@ -1,0 +1,21 @@
+{
+  "wallet": 13427,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QVRTX-45CZ7-NZWDW-Z8WVV",
+  "submission_id": "01a24878-3f3e-77b5-9309-6339a10fe541",
+  "title": "Luminous Orbit",
+  "payout_wallet": "9BC8xJo3hsEkLKFnHd5wB58itNYytvmijnskBvs9PSYq",
+  "server_time": "2026-12-05T23:09:29.771Z",
+  "repo": "bundle:448cca47a5958c6d869360a7067eaa8c48b5935b",
+  "commit": "52901f26595267f3aaeaeb486ba22fd9968b8f5d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
