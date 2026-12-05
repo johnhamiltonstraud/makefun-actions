@@ -1,0 +1,21 @@
+{
+  "wallet": 13950,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HPYQH-FYX2K-1FEKZ-PYR8X",
+  "submission_id": "01a24514-31aa-712e-b12a-7fa491d275fd",
+  "title": "Agile Node",
+  "payout_wallet": "3GRsPVKkXr3z7SUKbDmgFpGhdUJD79NRS9tBfMSV4cPP",
+  "server_time": "2026-12-05T07:21:21.062Z",
+  "repo": "bundle:ffae8a16ab0a5d7a12639fe0e399b7e5e8f5c179",
+  "commit": "427765a63464639a30430cc6f8eb3e955c51d141",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
