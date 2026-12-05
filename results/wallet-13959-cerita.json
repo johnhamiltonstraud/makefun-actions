@@ -1,0 +1,21 @@
+{
+  "wallet": 13959,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-60ZAJ-TZYMK-WK0ZA-RDP90",
+  "submission_id": "01a24515-179a-74e3-a12b-eba93f0e6a86",
+  "title": "Cogent Lens",
+  "payout_wallet": "AWpbpYzjL36wXEhP9FAeFBXb8c3zPfAk2AaAmAeHYEdB",
+  "server_time": "2026-12-05T07:22:19.926Z",
+  "repo": "bundle:1d687f7e88748cefb3214ad670880830717711eb",
+  "commit": "11a52ebce048479867773745f51a2cda0d51390f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
