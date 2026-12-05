@@ -1,0 +1,21 @@
+{
+  "wallet": 13574,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-62N6Z-VG609-A3XDG-8G4XB",
+  "submission_id": "01a247d6-8440-75d8-9200-7f7242419a51",
+  "title": "Marine Flux",
+  "payout_wallet": "47z9LVqiNHEtFYRmGMS2wq42WfRdDrmndtFKGGfUBS33",
+  "server_time": "2026-12-05T20:12:50.619Z",
+  "repo": "bundle:9ec313be7d8313334dc3ce35dbb9d4099d6658c8",
+  "commit": "1b22ec48802abdf64188ef5078c4cb7b090bf3c6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
