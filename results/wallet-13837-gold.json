@@ -1,0 +1,21 @@
+{
+  "wallet": 13837,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2K1Q3-53H21-N6R1Q-KFB66",
+  "submission_id": "01a2471e-cd68-7365-99f7-1c7de1e9fc5a",
+  "title": "Incisive Magnet",
+  "payout_wallet": "6uhYHvywDzBcAAowDBEPr4bi8PWYvCH2Ha5w5su248bu",
+  "server_time": "2026-12-05T16:52:10.711Z",
+  "repo": "bundle:42e1b343f2c0b7e5035ebefcc9c66463753239e0",
+  "commit": "33606bb1fcab0a0d6ae4ee35fcd9721a797c2757",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
