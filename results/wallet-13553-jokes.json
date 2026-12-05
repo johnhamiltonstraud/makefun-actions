@@ -1,0 +1,21 @@
+{
+  "wallet": 13553,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SWKH3-R8EWE-NJK3C-KMR7H",
+  "submission_id": "01a247e9-1328-77c5-9d07-e242c9c67c2c",
+  "title": "Polar Orbit",
+  "payout_wallet": "FoDXK3U7zsAytYrgtnCQMhhhpEeBTbpUmh1TxTmecVfV",
+  "server_time": "2026-12-05T20:33:06.847Z",
+  "repo": "bundle:df149c7c432319184b12248bef9367e3c0c4e77f",
+  "commit": "7f1ba817b9f3f24a1b9333eaee5bdeae7a6f52bb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
