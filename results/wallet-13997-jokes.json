@@ -1,0 +1,21 @@
+{
+  "wallet": 13997,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZZATC-G03GA-QVA4F-4EDXK",
+  "submission_id": "01a24761-3804-77f0-9a47-f628f77af369",
+  "title": "Clear Crystal",
+  "payout_wallet": "6GzSYPv5FrQJQ2RXeuWPBiFzQ2RMjfZft4rScGky1XfG",
+  "server_time": "2026-12-05T18:04:43.384Z",
+  "repo": "bundle:ca518563c6bdad4888b63e8a6789d6188d4a3066",
+  "commit": "537b557dc131536719f22f778d06e51ceab0e451",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
