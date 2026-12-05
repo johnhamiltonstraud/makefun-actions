@@ -1,0 +1,21 @@
+{
+  "wallet": 12564,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J0VC7-6RB8Z-9J6RP-7JCZX",
+  "submission_id": "01a2467f-659c-73bd-aa54-2ea28d32d737",
+  "title": "Placid Filament",
+  "payout_wallet": "4fWxwibWAjqrFY8sB7rX4dQnkNGqcRzyT4MMSbcwuLVm",
+  "server_time": "2026-12-05T13:58:03.919Z",
+  "repo": "bundle:7507989c486ac7dc75414a818594ce56a4ea988c",
+  "commit": "34bcbdb6dbe9dbf4a479349315e40b1d6861a5ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
