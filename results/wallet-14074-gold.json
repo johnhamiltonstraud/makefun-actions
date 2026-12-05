@@ -1,0 +1,21 @@
+{
+  "wallet": 14074,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AC91H-SGR9C-XP166-G4QFZ",
+  "submission_id": "01a2481c-732d-76a6-a3c7-42af41948ab1",
+  "title": "Constant Glyph",
+  "payout_wallet": "BHNWTi7thh81h4Ub5P6NvPNZYjABvR4A5UJFsjv76Zov",
+  "server_time": "2026-12-05T21:29:13.768Z",
+  "repo": "bundle:5b9e41eacdef5c02a82276660ac6a8631493b822",
+  "commit": "5f114c6f1720c370f1b7ed22ab6135c316f584ce",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
