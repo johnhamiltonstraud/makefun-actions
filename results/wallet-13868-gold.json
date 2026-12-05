@@ -1,0 +1,21 @@
+{
+  "wallet": 13868,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GCHZB-H79DV-NH9SY-P4AP0",
+  "submission_id": "01a24718-af89-7663-8337-eb5eb69a01b9",
+  "title": "Elegant Forge",
+  "payout_wallet": "9DXBYNYrqjFJ3uDC4QU4Ba34oupPRPDRCE43THf2RUYT",
+  "server_time": "2026-12-05T16:45:29.854Z",
+  "repo": "bundle:41a0312ec9a096d79539ffeed6dd57c32d1ce8ec",
+  "commit": "8976188330f99797ccf6ab3efea211bccf5d581b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
