@@ -1,0 +1,21 @@
+{
+  "wallet": 3732,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JS3P7-EBDC3-9ZA1F-TX3X1",
+  "submission_id": "01a2468b-22ca-73a4-9d4d-a3f85411e26c",
+  "title": "Oceanic Zenith",
+  "payout_wallet": "2M7fDwZkrvSRq2mDudYkNgNiSfmmmef2r4VmRqkC9HWD",
+  "server_time": "2026-12-05T14:10:53.253Z",
+  "repo": "bundle:5faffc5622229232738dd1cab8968218289348ee",
+  "commit": "0f4852703369aecf885559297b8d81b03ee632b1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
