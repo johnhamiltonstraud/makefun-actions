@@ -1,0 +1,21 @@
+{
+  "wallet": 13397,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W1SC4-KC541-MYE3V-70BAF",
+  "submission_id": "01a24888-1afe-7236-b567-bbdb8f924d5f",
+  "title": "Azure Nucleus",
+  "payout_wallet": "8jiYhE1goVvo732yPwTfAuu1SAJP2v8XMhLwLW9FS3VD",
+  "server_time": "2026-12-05T23:26:49.081Z",
+  "repo": "bundle:734a74da09705f46b543ec3e1a99f34e430ab119",
+  "commit": "38ec5663ec169e86e80dac028625d4808c2b5d02",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
