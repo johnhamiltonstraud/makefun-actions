@@ -2,10 +2,20 @@
   "wallet": 13946,
   "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
   "bounty": "bitcoin",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13946-bitcoin.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T06:19:35Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HVZ20-7GV94-8V25C-H3FFE",
+  "submission_id": "01a244e7-a195-750e-8ee2-353dc9ba3edf",
+  "title": "Marine Parallax",
+  "payout_wallet": "FLqbA4Z8FxQbFL3msuvRPxGsPqeGeLA6aJ4K6bJdrS6Y",
+  "server_time": "2026-12-05T06:32:40.593Z",
+  "repo": "bundle:56792d87240e930b49ac87c4d4352094c521c069",
+  "commit": "67ffd60a1187d3e7375f6ab8fa69d8692bf19db5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
 }
