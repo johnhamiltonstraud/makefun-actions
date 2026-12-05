@@ -1,0 +1,21 @@
+{
+  "wallet": 13455,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X78NK-JWK9Z-QA1AQ-DP08W",
+  "submission_id": "01a24867-2141-71a6-953e-85ce1a0b997b",
+  "title": "Onward Lemma",
+  "payout_wallet": "CQoZ5nf1hcjfidEfNGTbG9LSP953mhGooDd8m6wEtEKz",
+  "server_time": "2026-12-05T22:50:47.754Z",
+  "repo": "bundle:2fa9e017d116c5996db651d143377efdf9f1147b",
+  "commit": "8ee7d68673174cc1fe60325586af71491be1e984",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
