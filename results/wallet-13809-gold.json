@@ -1,0 +1,21 @@
+{
+  "wallet": 13809,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HTXQE-2BY7Q-TEKZE-8WRVR",
+  "submission_id": "01a24733-d8fc-71be-869b-7a45918847ce",
+  "title": "Adept Relay",
+  "payout_wallet": "CudW9AiBtCNWttojse1EG25msqJC3RpGLf8Zf1Hv68rF",
+  "server_time": "2026-12-05T17:15:09.934Z",
+  "repo": "bundle:434cd89f81c81c74c970c3d5ddcfe0c450449ef1",
+  "commit": "e9a674c09dd79d46d04ee7baf49244fe0ac946cc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
