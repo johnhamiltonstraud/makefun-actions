@@ -1,0 +1,11 @@
+{
+  "wallet": 13945,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "submit",
+  "error": "finish step failed (see finish-w13945-bitcoin.log artifact)",
+  "lanes_tried": "codex",
+  "at": "2026-12-05T06:09:54Z"
+}
