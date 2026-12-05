@@ -1,0 +1,21 @@
+{
+  "wallet": 14034,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5JFJ7-PDY3J-2EFBJ-E1XV5",
+  "submission_id": "01a24847-6c35-7500-8236-89ad5edc3c13",
+  "title": "Polar Parallax",
+  "payout_wallet": "ECn472VJDbDLZB1TUMWSiNHTu1Qwn31mNtoMXiPgrdKB",
+  "server_time": "2026-12-05T22:16:10.028Z",
+  "repo": "bundle:a28ef393846ef85433e747dafd8be0c1394aed0b",
+  "commit": "ab072b74dc1852ba6371fcc6e6c6030a7303809d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
