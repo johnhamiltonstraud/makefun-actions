@@ -1,0 +1,21 @@
+{
+  "wallet": 13745,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PSZ6F-P6TMF-5N988-DYXRJ",
+  "submission_id": "01a24769-655b-7556-a694-2a622a46db1f",
+  "title": "Mindful Echo",
+  "payout_wallet": "DWwtNatyReKyJF6zrMChCRY2vYJTcVUz3ZCTAkSZzLvb",
+  "server_time": "2026-12-05T18:13:39.283Z",
+  "repo": "bundle:6b1c5748272a118c10c4bb5888e077dd4aad7147",
+  "commit": "55fbe3d6a7632b22ea48568e08d12045c325be9c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
