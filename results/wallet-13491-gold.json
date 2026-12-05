@@ -1,0 +1,21 @@
+{
+  "wallet": 13491,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y67GJ-GPG6X-6J424-Z9FQT",
+  "submission_id": "01a24851-8011-7236-b14b-0da65ab8eba4",
+  "title": "Fair Galaxy",
+  "payout_wallet": "4EBkki1JBobv2QYNYbcMm4d5PcbHdYwT75FbMnzjq42d",
+  "server_time": "2026-12-05T22:27:10.457Z",
+  "repo": "bundle:e83b0fce1462793e7e91a6af1409208f26b5ce0f",
+  "commit": "9930fa6b1895547fb893692387fa865432bb515d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
