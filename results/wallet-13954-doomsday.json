@@ -1,0 +1,21 @@
+{
+  "wallet": 13954,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9K5ZC-Q65A9-JJVDK-ZCP7Q",
+  "submission_id": "01a24521-c109-768c-b4ac-474c0f5090a2",
+  "title": "Grand Quadrant",
+  "payout_wallet": "9rdkMCQbqA7q14HX1aRDe7nRwMMp2LmWmZBxbGRCqgfF",
+  "server_time": "2026-12-05T07:36:09.732Z",
+  "repo": "bundle:21868d80883cb89c7ca2a0c73b2b0657ed0001fd",
+  "commit": "42ea21f1d811925567fd4846db12ac7ffda50ddf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
