@@ -1,0 +1,21 @@
+{
+  "wallet": 7385,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0Q8PV-ZKKXE-G5Q1T-XYF87",
+  "submission_id": "01a245f0-eaeb-7083-961a-ea7863b7643e",
+  "title": "Plain Palette",
+  "payout_wallet": "7kUcdsuSEpgQjSn4FdAenuwreFL2r9g2wVY9dBjW5H8z",
+  "server_time": "2026-12-05T11:22:26.394Z",
+  "repo": "bundle:c7e3515324604a809e96846acedebca52ab94953",
+  "commit": "881457ab4e94f314e8857bdac3d2dbad6ec04126",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
