@@ -1,0 +1,21 @@
+{
+  "wallet": 13656,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-73N4N-A5K59-JSJX6-S77HM",
+  "submission_id": "01a247ad-ec04-7288-93f6-2f9ff45838c4",
+  "title": "Acute Plasma",
+  "payout_wallet": "FTopMSqPS2jUGtWYLfWdJrUHZkZZEMbz2crGFuUWmdWJ",
+  "server_time": "2026-12-05T19:28:30.182Z",
+  "repo": "bundle:36866ecc9a70cc7f278eb3ce3c46766a1616f132",
+  "commit": "341c3d11f2e45d898b29f08f77241c0dfb52c2c5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
