@@ -1,0 +1,21 @@
+{
+  "wallet": 13781,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JFR9A-ZJJ6Z-1ZZVZ-SF3WH",
+  "submission_id": "01a24742-80f9-701e-a472-26b69b1d7055",
+  "title": "Novel Ion",
+  "payout_wallet": "4QAfjv4AiAMmkmLpdXW3T1DH9p3dRjrxyHNrNp3co4bS",
+  "server_time": "2026-12-05T17:31:10.448Z",
+  "repo": "bundle:5cfc05fd4335b9160ffe2139519168a79c75aee0",
+  "commit": "c34f387b0a986566fcf99074ac482880026bf820",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
