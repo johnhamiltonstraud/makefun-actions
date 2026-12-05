@@ -1,0 +1,21 @@
+{
+  "wallet": 14043,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JNGPE-EX8BA-ESB1W-7TPF4",
+  "submission_id": "01a24842-5eb2-72f4-b35f-3e21ba88f8f0",
+  "title": "Marine Pulse",
+  "payout_wallet": "9eRo8w9L8S1FLEGYERJXEj6CNr8fXJstYhguSoKwFpok",
+  "server_time": "2026-12-05T22:10:38.884Z",
+  "repo": "bundle:62a7d7a4032c71417439ee25a20d0515b0056c45",
+  "commit": "eb9a050231579a1f3769a2d71fe9f1bdea5fbef8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
