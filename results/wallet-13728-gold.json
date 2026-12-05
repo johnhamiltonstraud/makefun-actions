@@ -1,0 +1,21 @@
+{
+  "wallet": 13728,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W1BSY-W3N9S-VDFZY-FG8WT",
+  "submission_id": "01a2476f-4f47-75d0-a8d2-87abf5eb815c",
+  "title": "Ample Forge",
+  "payout_wallet": "FE8FWGfRyZwRSAvTtnvAGneWwrKspE2qz7ivj3vz1X6g",
+  "server_time": "2026-12-05T18:20:06.841Z",
+  "repo": "bundle:8c7da429043fb9c6f07d4b9fe5cbea4c0b7298f3",
+  "commit": "98a0e029c2c692c870588e61a213cdbb6d986b09",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
