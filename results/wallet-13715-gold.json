@@ -1,0 +1,21 @@
+{
+  "wallet": 13715,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YK5MH-H84W2-V1DDC-AKX39",
+  "submission_id": "01a24783-d7ef-7241-9996-f7ffe4109894",
+  "title": "Plain Ember",
+  "payout_wallet": "DhtFXWWEbrKzYBZMn16upYft8dcPJ4djG1P9cqffqGsv",
+  "server_time": "2026-12-05T18:42:32.546Z",
+  "repo": "bundle:613f36ac32eeac0d131338c08a2424602aa5f4d2",
+  "commit": "2cb6e5a4f27897e5c1e23e2278ad06dbb88dea4e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
