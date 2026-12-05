@@ -1,0 +1,21 @@
+{
+  "wallet": 13999,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JTZ8J-BAK6V-B8B1R-7RKVP",
+  "submission_id": "01a24758-5b85-7366-813d-e98a6e8f8e9f",
+  "title": "Ideal Lens",
+  "payout_wallet": "6AQFCKZ56Skt21sNhrjifNpsgLCjayf9cJXrfFt4kEaB",
+  "server_time": "2026-12-05T17:55:02.655Z",
+  "repo": "bundle:c1431fc18561be4939590e74d814fdd035f7b3ba",
+  "commit": "9fd44edc6c115bfdcc0b3800f90111b6d7b5ea4b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
