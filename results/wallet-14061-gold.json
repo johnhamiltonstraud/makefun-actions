@@ -1,0 +1,21 @@
+{
+  "wallet": 14061,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CPFAD-KVP44-4XE9W-SNXSC",
+  "submission_id": "01a2482b-9417-7618-befd-8c448624e497",
+  "title": "Modest Photon",
+  "payout_wallet": "6qHn9NdRzF3B8NWnXbmfARmGZayLcNGSoKwczLQcvxdp",
+  "server_time": "2026-12-05T21:45:45.232Z",
+  "repo": "bundle:12ed1d21554b7d50705d1ab03bbbe3083cdf87ff",
+  "commit": "038c5eb25e2ad0fb537975d1c29cc8584061fed6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
