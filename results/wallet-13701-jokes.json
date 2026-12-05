@@ -1,0 +1,21 @@
+{
+  "wallet": 13701,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AE1JA-DJX8Y-T5P4K-Y5007",
+  "submission_id": "01a24796-d52e-7081-82a5-8b809d826149",
+  "title": "Open Lens",
+  "payout_wallet": "7hhVF4rv6L2YWnaaMPsefzMARtzJrSzU8esvYysNY1CD",
+  "server_time": "2026-12-05T19:03:17.029Z",
+  "repo": "bundle:4b26395d8fe4f9b92ca2d294e9893d15dba9df65",
+  "commit": "98169800338978c2501b3932ef623d0af6d688df",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
