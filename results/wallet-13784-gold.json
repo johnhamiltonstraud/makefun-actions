@@ -1,0 +1,21 @@
+{
+  "wallet": 13784,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-65NGF-CJ9NJ-60MSP-PX8KA",
+  "submission_id": "01a24742-93cd-73cf-96c4-db62cc737e1d",
+  "title": "Elegant Magnet",
+  "payout_wallet": "EoGdM54qvSbX7mQhpSMzunfB88P26QnQgp2iqbevWzpP",
+  "server_time": "2026-12-05T17:31:15.203Z",
+  "repo": "bundle:0527fedbc87024e92396ae73fbc0d06144af1285",
+  "commit": "8feaf092df0f3c8887fb26dcbc477da81d6f162f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
