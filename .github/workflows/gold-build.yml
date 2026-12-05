@@ -1,0 +1,115 @@
+# make.fun Gold batch 1 build — CODEX/Xingchi ONLY, one wallet per run.
+# Gold batch 1: 20 wallets W13859-W13878 x 1 bounty (Gold or Bitcoin).
+# Ordered by Ariel 5 Dec 23:20 WIB (link sent by Ariel himself).
+# Jokes batch 1 runs in parallel with its own workflow — do NOT touch it,
+# do NOT dispatch its wallets here (jokes took W13879-W13904).
+# Secrets required (set by hand, never committed):
+#   XINGCHI_API_KEY    — base Xingchi key (20 Nov)
+#   XINGCHI_API_KEY_1..20 — Xingchi keys (21 + 24 Nov)
+#     Slot from wallet number: (N-1)%21; slot 0 = base, 1..20 = numbered.
+#   ARCHIVE_PASSPHRASE — passphrase for credentials.tar.gz.gpg
+# No secret is ever echoed, printed, or uploaded as an artifact.
+# Build rules (Gold): Gold kit CLI for init+bundle+check+submit (fresh
+# download, level 127; kit < 22 rejected server-side). Entry text from
+# prompts/gold-data.json (gate-checked 1-140 chars). Check exit 0 expected
+# (competition OPEN until 6 Dec 23:15 WIB); 14/1/6 sole-fail
+# competition_open kept as fallback only.
+name: makefun-gold-build
+
+on:
+  workflow_dispatch:
+    inputs:
+      wallet:
+        description: "Wallet number, e.g. 13942"
+        required: true
+        default: "13942"
+      wallet_address:
+        description: "Solana wallet address (public)"
+        required: true
+        default: "478g4by7Gwj4SDwz3jhpWB53djNFbyQjM9R8am5FRn4s"
+      bounty:
+        description: "Bounty: gold"
+        required: true
+        type: choice
+        options:
+          - gold
+        default: gold
+
+permissions:
+  contents: write # push result JSON to the `results` branch
+  actions: read
+
+# One wallet + one bounty = one lane. Never cancel a running build/submit.
+concurrency:
+  group: gold-wallet-${{ inputs.wallet }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180 # Codex lane worst case ~60 min
+    env:
+      WALLET_N: ${{ inputs.wallet }}
+      WALLET_ADDR: ${{ inputs.wallet_address }}
+      BOUNTY: ${{ inputs.bounty }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build one entry (Codex/Xingchi only)
+        env:
+          XINGCHI_API_KEY: ${{ secrets.XINGCHI_API_KEY }}
+          XINGCHI_API_KEY_1: ${{ secrets.XINGCHI_API_KEY_1 }}
+          XINGCHI_API_KEY_2: ${{ secrets.XINGCHI_API_KEY_2 }}
+          XINGCHI_API_KEY_3: ${{ secrets.XINGCHI_API_KEY_3 }}
+          XINGCHI_API_KEY_4: ${{ secrets.XINGCHI_API_KEY_4 }}
+          XINGCHI_API_KEY_5: ${{ secrets.XINGCHI_API_KEY_5 }}
+          XINGCHI_API_KEY_6: ${{ secrets.XINGCHI_API_KEY_6 }}
+          XINGCHI_API_KEY_7: ${{ secrets.XINGCHI_API_KEY_7 }}
+          XINGCHI_API_KEY_8: ${{ secrets.XINGCHI_API_KEY_8 }}
+          XINGCHI_API_KEY_9: ${{ secrets.XINGCHI_API_KEY_9 }}
+          XINGCHI_API_KEY_10: ${{ secrets.XINGCHI_API_KEY_10 }}
+          XINGCHI_API_KEY_11: ${{ secrets.XINGCHI_API_KEY_11 }}
+          XINGCHI_API_KEY_12: ${{ secrets.XINGCHI_API_KEY_12 }}
+          XINGCHI_API_KEY_13: ${{ secrets.XINGCHI_API_KEY_13 }}
+          XINGCHI_API_KEY_14: ${{ secrets.XINGCHI_API_KEY_14 }}
+          XINGCHI_API_KEY_15: ${{ secrets.XINGCHI_API_KEY_15 }}
+          XINGCHI_API_KEY_16: ${{ secrets.XINGCHI_API_KEY_16 }}
+          XINGCHI_API_KEY_17: ${{ secrets.XINGCHI_API_KEY_17 }}
+          XINGCHI_API_KEY_18: ${{ secrets.XINGCHI_API_KEY_18 }}
+          XINGCHI_API_KEY_19: ${{ secrets.XINGCHI_API_KEY_19 }}
+          XINGCHI_API_KEY_20: ${{ secrets.XINGCHI_API_KEY_20 }}
+          ARCHIVE_PASSPHRASE: ${{ secrets.ARCHIVE_PASSPHRASE }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/run-gold.sh
+
+      - name: Upload build artifacts (success or failure)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: wallet-${{ inputs.wallet }}-gold
+          path: |
+            work/result*.json
+            work/submit-w${{ inputs.wallet }}-${{ inputs.bounty }}.out
+            work/submit-w${{ inputs.wallet }}-${{ inputs.bounty }}.err
+            work/finish-w${{ inputs.wallet }}-${{ inputs.bounty }}.log
+            work/check-w${{ inputs.wallet }}-${{ inputs.bounty }}.out
+            work/build.log
+            work/codex-run.log
+            work/init-w${{ inputs.wallet }}.log
+            work/register-w${{ inputs.wallet }}.out
+            work/register-w${{ inputs.wallet }}.err
+            work/prompt-w${{ inputs.wallet }}-${{ inputs.bounty }}.txt
+            work/validated-entry.txt
+            work/push-results.out
+            work/codex-npm/wallet-${{ inputs.wallet }}-${{ inputs.bounty }}/
+            work/bundle-gold-w${{ inputs.wallet }}-gold.tar.gz
+          if-no-files-found: warn
+          retention-days: 7
