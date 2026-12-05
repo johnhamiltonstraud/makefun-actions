@@ -1,0 +1,21 @@
+{
+  "wallet": 13782,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MB12S-N0T0E-SPHC3-FKZ0H",
+  "submission_id": "01a2473b-f06b-7644-b718-66990a9a11cb",
+  "title": "Native Sonar",
+  "payout_wallet": "9xb4KkJrEb8hvCuSJ9MYsreWKQkJbtUTWDia22vs3NzM",
+  "server_time": "2026-12-05T17:24:00.225Z",
+  "repo": "bundle:a2f765071381ef229c99177450aeaf51fb69c6f3",
+  "commit": "f9bef41ab5709e6e10597cf88e8376aacf8e2072",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
