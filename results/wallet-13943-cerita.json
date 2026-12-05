@@ -1,0 +1,21 @@
+{
+  "wallet": 13943,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NNVRK-BBCTQ-GEBJM-SBZ7Z",
+  "submission_id": "01a24513-a6bd-76c1-9ef6-1f949dd189cb",
+  "title": "Native Mosaic",
+  "payout_wallet": "EkXkhcgSFEprXE673XvAYbQd5syYULdAq5XXe8Eyacvf",
+  "server_time": "2026-12-05T07:20:45.495Z",
+  "repo": "bundle:86c61263040f6e7e57e08fdbd492d0da18179d26",
+  "commit": "2421fc93f5380356666bd27ba428c16ea5bbb04d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
