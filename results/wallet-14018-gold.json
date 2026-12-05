@@ -1,0 +1,21 @@
+{
+  "wallet": 14018,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-04WAZ-D0BYZ-70AG0-AVDG7",
+  "submission_id": "01a2484b-e7ab-768e-b04e-3db0c6bd562b",
+  "title": "Fervent Pixel",
+  "payout_wallet": "7Yg6hQW3tM5vHBvHPznEzdYzdUbF4kgPmrhSthTmvLyV",
+  "server_time": "2026-12-05T22:21:03.778Z",
+  "repo": "bundle:a8a4cd4060043f882a495d294ab8a1ad0cf1dd05",
+  "commit": "af93e41a6bb174fed73929a183e1dc06152b0f87",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
