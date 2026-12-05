@@ -1,0 +1,21 @@
+{
+  "wallet": 13465,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YN6F2-R6XQQ-BZ0K3-AAH1Y",
+  "submission_id": "01a2485d-7a95-7605-aae7-0697b36caebf",
+  "title": "Level Proton",
+  "payout_wallet": "4H1gsWYVbFTuGYPmbVUZwxCJnJCGYofz7Ea9kwKg7e4L",
+  "server_time": "2026-12-05T22:40:15.500Z",
+  "repo": "bundle:3ed91b02ceb3f3df45eef8b214a6f3df6a65d9a3",
+  "commit": "1e1b3ada243d397d30004b2de1228e6cbc21f62d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
