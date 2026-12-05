@@ -1,0 +1,21 @@
+{
+  "wallet": 13405,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SJB95-DM8YW-8PV5G-QKSD3",
+  "submission_id": "01a24882-9c97-7796-9214-67cc1410a0fe",
+  "title": "Latent Horizon",
+  "payout_wallet": "3qnQyXjiDoeNCmBo1453AuiuGENda9Kk7J5DmUvvkE7B",
+  "server_time": "2026-12-05T23:20:49.024Z",
+  "repo": "bundle:b28dc8989763deea486642ddd8ac388ff87ee0c5",
+  "commit": "ce1883ef01fbc160b8b0fff65e757e75be40bada",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
