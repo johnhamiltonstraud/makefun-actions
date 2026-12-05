@@ -1,0 +1,21 @@
+{
+  "wallet": 7263,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9DJM4-M4B6C-4ZN7H-GCEZ9",
+  "submission_id": "01a245f5-58fc-701d-94cc-52b629a34aef",
+  "title": "Ardent Resonator",
+  "payout_wallet": "TxEM3LGhad4aVQpsWArKrWjmc5G64SZwrVbPc2TXRpF",
+  "server_time": "2026-12-05T11:27:16.727Z",
+  "repo": "bundle:6e2f6d99dbdc7148a16abd4db26fc69a1d6fd366",
+  "commit": "ac777ace4abb2c4e767ea9abc62235119c2b3dbf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
