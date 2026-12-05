@@ -1,0 +1,21 @@
+{
+  "wallet": 13497,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BZZQ0-9ZNEN-HK100-DKPFJ",
+  "submission_id": "01a24804-e8cb-7631-8159-1b782759dc0e",
+  "title": "Placid Radius",
+  "payout_wallet": "6BnD8Nfb6XK3piitzBU4jQLBR5dpcUkbL2XKmV486qP4",
+  "server_time": "2026-12-05T21:03:31.010Z",
+  "repo": "bundle:1969bad021e920476464c047fd36a7bd3fc3bb22",
+  "commit": "ada086651bfc2306aadc0370669453880ac32840",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
