@@ -1,0 +1,21 @@
+{
+  "wallet": 13798,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-07BK4-BQBCD-GNYNP-GW6YK",
+  "submission_id": "01a24737-c5d3-756e-8bff-b3cc7b5d6cd9",
+  "title": "Elegant Equinox",
+  "payout_wallet": "FXPCWqVdAw9wJj11skquRtBS4AZqeug8hTCcmtCQJSG4",
+  "server_time": "2026-12-05T17:19:27.178Z",
+  "repo": "bundle:8afc148545b6048865883d32167b298de0abfdd7",
+  "commit": "6f69d29eb29a6a67eccbf621c28014099d348808",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
