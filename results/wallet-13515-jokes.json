@@ -1,0 +1,21 @@
+{
+  "wallet": 13515,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A7F3G-KRN4K-D4EW2-1Q42S",
+  "submission_id": "01a24802-8ca6-737f-8b8c-6563d2ab3c2e",
+  "title": "Pure Meridian",
+  "payout_wallet": "GN9YnSoATqXJ6Ha948Eja3hxG4LtKTHh9NDCbN65SxAz",
+  "server_time": "2026-12-05T21:00:56.344Z",
+  "repo": "bundle:226565d31d12c61eb427e2512fefa39cd3ff9ee1",
+  "commit": "68563b636352b434889e1b355ca23f9af5f82fd5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
