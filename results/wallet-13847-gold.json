@@ -1,0 +1,21 @@
+{
+  "wallet": 13847,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AB2MH-69EBF-HPMVH-EGNF4",
+  "submission_id": "01a2471c-ad24-7421-8bff-23e1ad69c187",
+  "title": "Luminous Lens",
+  "payout_wallet": "DmJ5SMx7gNusEBqRcM3pTdS9mTu3NqhyGQbobZ4P3bbv",
+  "server_time": "2026-12-05T16:49:51.387Z",
+  "repo": "bundle:1d9920701a11db38bded62beffacd9d5ce51ad82",
+  "commit": "f86c04417b59b00d714fbb7bdb45dea3dd63ca80",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
