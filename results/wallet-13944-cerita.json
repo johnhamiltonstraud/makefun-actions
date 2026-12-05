@@ -1,0 +1,21 @@
+{
+  "wallet": 13944,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YBS8X-GX93P-YZBKS-T0NJ5",
+  "submission_id": "01a24516-a25f-7781-b3e2-0fd824ebd2e9",
+  "title": "Patient Lantern",
+  "payout_wallet": "HHcXBQJVadqNLtj68W5dLvzmoScbPRwZw3PeSdvXsyCH",
+  "server_time": "2026-12-05T07:24:00.987Z",
+  "repo": "bundle:d5fd69880a3459f66d55cdd02fd23bf73b35172a",
+  "commit": "8dbac723996b0b6ef2eea5021a24913d43250875",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
