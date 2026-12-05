@@ -1,0 +1,21 @@
+{
+  "wallet": 7385,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KJV4Z-R661J-FX6FQ-VNEDS",
+  "submission_id": "01a245d5-10a0-7185-991c-7e5d5cf08698",
+  "title": "Native Lens",
+  "payout_wallet": "7kUcdsuSEpgQjSn4FdAenuwreFL2r9g2wVY9dBjW5H8z",
+  "server_time": "2026-12-05T10:52:01.049Z",
+  "repo": "bundle:1e9a8e9d9cfcc63f5a0aa09da2deb86fa92b6204",
+  "commit": "46accdaefaedd9a5724d01f364a91460dc511170",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
