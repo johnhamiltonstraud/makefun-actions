@@ -1,0 +1,21 @@
+{
+  "wallet": 13396,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GRTCV-6W0SQ-6P19X-YD2BN",
+  "submission_id": "01a24889-26b6-7236-9f62-1bc6ffc21585",
+  "title": "Boreal Ember",
+  "payout_wallet": "DnAbqE19SpHkimGbhRvzoj81mBisY8JJUWmHLiLYru22",
+  "server_time": "2026-12-05T23:27:57.605Z",
+  "repo": "bundle:1707456d665ac5c77d59189c2d6fc4c84f847099",
+  "commit": "4d461f7c4820d4da9e601baade0bcfb34e6be8e9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
