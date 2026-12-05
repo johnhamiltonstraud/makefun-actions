@@ -1,0 +1,21 @@
+{
+  "wallet": 13569,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-902XK-FKGS9-RJX66-Y109R",
+  "submission_id": "01a247de-83d8-7732-804f-58618508f620",
+  "title": "Mild Orbit",
+  "payout_wallet": "BrmHXDogTqW8G7JmoAyHXx1zy4uqe4pNbz1obQUGf92Q",
+  "server_time": "2026-12-05T20:21:34.799Z",
+  "repo": "bundle:50092421b57dc0fd06d6d8b36764d86fe7ce86d9",
+  "commit": "75e657ba7c3d66b23bcef4fb609a78c20da3647e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
