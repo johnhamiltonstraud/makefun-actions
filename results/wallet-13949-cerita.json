@@ -1,0 +1,21 @@
+{
+  "wallet": 13949,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W9N7P-FB0CF-A4RJN-5S81P",
+  "submission_id": "01a24514-fb7b-72ec-85b8-6c068507810f",
+  "title": "Exact Ember",
+  "payout_wallet": "HxTur8vmh7NgkwQUF2iFsD9NjUeCsHgc2tbDaAN1YwHi",
+  "server_time": "2026-12-05T07:22:12.726Z",
+  "repo": "bundle:002c6ad68972090b53131027d1da631f79cdc9e6",
+  "commit": "ea48508429a3830078451641ef58e6010b0f355d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
