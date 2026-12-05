@@ -1,0 +1,21 @@
+{
+  "wallet": 13802,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5KJ8J-H00Q1-JX0YP-N1Y0K",
+  "submission_id": "01a24726-c85e-714d-a4ac-160723a0f3ba",
+  "title": "Frank Galaxy",
+  "payout_wallet": "71rKoRWbXEz9aXmzWvWtGFUng7mY8qdeCGzBVvjFbzjf",
+  "server_time": "2026-12-05T17:00:53.719Z",
+  "repo": "bundle:a0b3caa559f493579626950d25b9521008d736ba",
+  "commit": "62b558dfb3a4ec91dd814d667bb30c7007411567",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
