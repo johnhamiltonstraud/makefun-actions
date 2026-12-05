@@ -1,0 +1,21 @@
+{
+  "wallet": 6314,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JXEYG-ZMHWN-0EA5P-5XNWW",
+  "submission_id": "01a24678-37d9-7022-ab01-c01c49455d1e",
+  "title": "Exact Quadrant",
+  "payout_wallet": "oZZJWXiJnWduHo8LoQXfrG9MUqnfPsZLDV6m6xHdvED",
+  "server_time": "2026-12-05T13:50:13.458Z",
+  "repo": "bundle:25325c3df61fbae5623e4e1d02e1ad3ac5616cbc",
+  "commit": "44ebfd7252f17b555367b55f79dfd224f78ac57a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
