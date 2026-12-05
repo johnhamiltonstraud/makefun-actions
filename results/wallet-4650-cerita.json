@@ -1,0 +1,21 @@
+{
+  "wallet": 4650,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RJ0K3-DB6PM-YM79R-R011D",
+  "submission_id": "01a245f3-a161-768d-bb78-3000e38fcd6e",
+  "title": "Limber Filament",
+  "payout_wallet": "FNJURRSZzBNhn2XgwELAJKaesd5ek5Ff85poD1Ycq2gB",
+  "server_time": "2026-12-05T11:25:24.169Z",
+  "repo": "bundle:c7424fdac0afd69a9c7f6a9b8f79a06eb4d72115",
+  "commit": "6ef97bd41ad8fe51478382d8afc57b2048357ac9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
