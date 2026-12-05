@@ -1,0 +1,21 @@
+{
+  "wallet": 13758,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K40R7-PRPS2-CKMAZ-MAZ97",
+  "submission_id": "01a24764-01ef-74bb-be6f-fff71ead28ef",
+  "title": "Cogent Equinox",
+  "payout_wallet": "JDmoH9t5SbgJeyxpfTLrqoH1yc2EtVaYLJhWmg31RBD3",
+  "server_time": "2026-12-05T18:07:46.153Z",
+  "repo": "bundle:de313a684d40e23b1aa1ed614d7a4b304a71fefa",
+  "commit": "73a2639f8d2230b5ee5d538b2a6328a8c3f616e5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
