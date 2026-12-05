@@ -1,0 +1,21 @@
+{
+  "wallet": 13887,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D2Y9X-G23T8-ZH1J8-95HNF",
+  "submission_id": "01a24713-d7fd-7444-b8ab-5ce91252f947",
+  "title": "Modest Foundry",
+  "payout_wallet": "FRwyeCKXSRXVQfGNkuZGhMUBQRPAXCW9fZDQAP6cBfes",
+  "server_time": "2026-12-05T16:40:12.531Z",
+  "repo": "bundle:816f9922ea5ecbf2182cdccac85b8af38f8d76ab",
+  "commit": "86da26498f6455d01624bc035c2f6acacf0191d1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
