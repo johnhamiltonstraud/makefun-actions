@@ -1,0 +1,21 @@
+{
+  "wallet": 13605,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VZZG0-RKVJK-444SP-0KZQC",
+  "submission_id": "01a247cc-c7e5-7128-a68c-47d729195659",
+  "title": "Placid Plinth",
+  "payout_wallet": "FEkTK7qGRwobfi5QRDTDB8ZrGEnFDkvQUZEihwSM8xk3",
+  "server_time": "2026-12-05T20:02:12.573Z",
+  "repo": "bundle:bacbf873a155a1b47b68d6fd57a5688e1c4e1394",
+  "commit": "498c2c796f5b26bd188ce8c103bd55b886706462",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
