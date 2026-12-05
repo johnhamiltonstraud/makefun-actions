@@ -1,0 +1,21 @@
+{
+  "wallet": 13555,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-THQPX-KBM40-CB3YJ-RMF5G",
+  "submission_id": "01a247e9-b033-74cb-86b1-4aac3058f5f7",
+  "title": "Modern Ion",
+  "payout_wallet": "Bgwh7Fev5dvk3PcWGtx1t6ZcX1agi9yVFLfyu7yUtt4e",
+  "server_time": "2026-12-05T20:33:47.050Z",
+  "repo": "bundle:b12a42d4bd00839fc49ae30d15846d4b2607167b",
+  "commit": "5eb219fb321ab1c5c2e527f13642fd2163e3814f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
