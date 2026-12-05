@@ -1,0 +1,21 @@
+{
+  "wallet": 14010,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q7PH6-K2CA7-A53E1-PQH25",
+  "submission_id": "01a245cb-31b2-73d8-a853-aa6ee2154e0b",
+  "title": "Civil Pinnacle",
+  "payout_wallet": "5dthLSj3HWiAPFzfNWin9NY1TqVwo6oxWNo3X1QHAJv6",
+  "server_time": "2026-12-05T10:41:14.132Z",
+  "repo": "bundle:9cd37c81fe8faf9565ee825a37f3e869ada85af2",
+  "commit": "39ce7fe096c420e919f621b79e9f992afd724099",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
