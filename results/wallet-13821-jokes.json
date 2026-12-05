@@ -1,0 +1,21 @@
+{
+  "wallet": 13821,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P8S5M-DSQW7-2XR0R-42XAD",
+  "submission_id": "01a24735-4074-738f-a5d4-b66f66fa219a",
+  "title": "Plain Photon",
+  "payout_wallet": "Hc4zPXVAfdLhTcaGWTsT2E6dfCjcN8rNaYU1Uf7uFwvb",
+  "server_time": "2026-12-05T17:16:41.967Z",
+  "repo": "bundle:1c822bd84b22c06853655505fd34e7f5f7541edd",
+  "commit": "4d14e8023b2fd72ade0525f3e7817bc94465b66f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
