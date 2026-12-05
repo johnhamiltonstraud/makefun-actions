@@ -1,0 +1,21 @@
+{
+  "wallet": 13829,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3A5G1-DJQZ6-C7E66-KS5PE",
+  "submission_id": "01a2472e-d66b-77b6-94d3-7dfd3fa4cd13",
+  "title": "Modest Photon",
+  "payout_wallet": "HMfrZKqZmtFbPRxMz4ozdEjdHyRPi45KBNCuerrDBrdD",
+  "server_time": "2026-12-05T17:09:41.604Z",
+  "repo": "bundle:d69045af6256fafe8d7981e4bb213bfe6a2ba73e",
+  "commit": "fa39f30e291d022d03ea0417d82be51418c15913",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
