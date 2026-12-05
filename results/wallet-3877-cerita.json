@@ -1,0 +1,21 @@
+{
+  "wallet": 3877,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WGN6H-KJSZC-V7HP9-43CWF",
+  "submission_id": "01a24686-ee31-77bd-9735-0a311a9d385c",
+  "title": "Constant Horizon",
+  "payout_wallet": "8rTQo5ta6J1QiVC1ZBSnzJ8e55gBYe827vmRSM79bswB",
+  "server_time": "2026-12-05T14:06:17.636Z",
+  "repo": "bundle:29e7ea693bdf2bb61b36b3ae9806999dff6b6983",
+  "commit": "8852724d661d3f45281af573f8ffb7c1bb1307b9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
