@@ -1,0 +1,21 @@
+{
+  "wallet": 13437,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4JGY0-Q07R6-BX07E-9EV5M",
+  "submission_id": "01a2487e-904f-77fa-8c44-8ecd1849a50d",
+  "title": "Graceful Pulse",
+  "payout_wallet": "2x978Gyd9EWfQrKS6sJUkWNMkctA3L6bsE9zoKETx1Jq",
+  "server_time": "2026-12-05T23:16:23.755Z",
+  "repo": "bundle:fd9573bcf631b86ae4cb6ec79b8fb8fe51389a10",
+  "commit": "6c0d13265993eaf4ef8528426ebbad21b17b348f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
