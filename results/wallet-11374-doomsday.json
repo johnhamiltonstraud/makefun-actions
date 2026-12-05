@@ -1,0 +1,21 @@
+{
+  "wallet": 11374,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GKESX-R6C6S-9JYGZ-4G89A",
+  "submission_id": "01a24605-454a-7507-996c-5dbeb822dc8f",
+  "title": "Limber Atlas",
+  "payout_wallet": "8eHjKNCvEm8CzcMMLiZeWmybLQ96jEqfie84FzC3FLNZ",
+  "server_time": "2026-12-05T11:44:40.260Z",
+  "repo": "bundle:d637a2dba77952f0e6c878c4871937ad823f28d8",
+  "commit": "583fb5f12ace88f5f74e45713df7a1e8e585548f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
