@@ -1,0 +1,21 @@
+{
+  "wallet": 7385,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1WP2W-S1JMZ-BRTXE-Z3EAN",
+  "submission_id": "01a24608-fa68-764f-8ba9-6480eb93e13e",
+  "title": "Deft Vector",
+  "payout_wallet": "7kUcdsuSEpgQjSn4FdAenuwreFL2r9g2wVY9dBjW5H8z",
+  "server_time": "2026-12-05T11:48:43.220Z",
+  "repo": "bundle:a0b2f2b463538fb01cee487e45b237a5cb368768",
+  "commit": "157a419ae7f24c9a4cd956e033c473605ea88901",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
