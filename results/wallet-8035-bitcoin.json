@@ -1,0 +1,21 @@
+{
+  "wallet": 8035,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PGWHN-C6BJA-XYMBK-3T40W",
+  "submission_id": "01a245d6-bd40-745c-9ac3-cbb9f1bd639f",
+  "title": "Clear Sextant",
+  "payout_wallet": "3Nmp7iVpUzSBM7GhVjV4MYCiUKC6LbhmcWpLB9FCzM81",
+  "server_time": "2026-12-05T10:53:50.777Z",
+  "repo": "bundle:4d88becf9ec34f2845b3f4ec3eda508583835187",
+  "commit": "11aed9c7262fa42f1fc688fcc21e43112efdba8b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
