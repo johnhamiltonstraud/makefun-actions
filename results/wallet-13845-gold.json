@@ -1,0 +1,21 @@
+{
+  "wallet": 13845,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SNFP9-7SCPG-ZZBED-GR591",
+  "submission_id": "01a2471d-5fbc-7126-a811-6045f21d6c1e",
+  "title": "Prime Pinnacle",
+  "payout_wallet": "D8qZW8og5FfwAF77TQ1fB5Y8iwUkkNuBCwg2JeYtNbh7",
+  "server_time": "2026-12-05T16:50:36.803Z",
+  "repo": "bundle:9005e6777831b8b3ab08016075934ff319c254e1",
+  "commit": "cfc350de65df3fd1e50a722934dda806a86e68be",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
