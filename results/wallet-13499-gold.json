@@ -1,0 +1,21 @@
+{
+  "wallet": 13499,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9WZ1G-HWHFB-SVFJ8-JRWPY",
+  "submission_id": "01a24801-8ba0-713d-95b8-c89dd62869c2",
+  "title": "Neutral Nova",
+  "payout_wallet": "DzzmV4KUP3QYs6oLQHm6aVHaHji9xQuvFiNrV6mwTaoh",
+  "server_time": "2026-12-05T20:59:50.538Z",
+  "repo": "bundle:c895b5a667a421c4364e9f16e716fbb276112e2d",
+  "commit": "f00b9f6df5504989e1f301d4a79a6e47ee032b0f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
