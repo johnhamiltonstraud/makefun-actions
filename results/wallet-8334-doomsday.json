@@ -1,0 +1,21 @@
+{
+  "wallet": 8334,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PEDN7-793FK-H2NK2-8QHS4",
+  "submission_id": "01a2468b-6927-7344-8084-2b4758143ba6",
+  "title": "Frank Quill",
+  "payout_wallet": "BhHxAyRauaKN1aqDi5pAmNvdnHn3e9xbXWwDD54EmFgM",
+  "server_time": "2026-12-05T14:11:11.261Z",
+  "repo": "bundle:4e921c1ac6ffd7909a1db2abf74d08aac7045dc9",
+  "commit": "f3d05ea8ba23b83b1c0d9417b42112e04d683aa1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
