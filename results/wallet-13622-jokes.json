@@ -1,0 +1,21 @@
+{
+  "wallet": 13622,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-35PTY-76RRH-NTB76-XPV3S",
+  "submission_id": "01a247bb-0bb4-734f-8ca8-1686740b07b7",
+  "title": "Azure Plasma",
+  "payout_wallet": "FX5rmvsniJ9irhsyWNfgMi2wLViNgCVUB6KCk95nUHtG",
+  "server_time": "2026-12-05T19:42:50.286Z",
+  "repo": "bundle:c4a8fc1f4315d7bd5ac01823d6a18a196d132407",
+  "commit": "9cf63c786faed51b2dbd6bd25cf81212d102d97c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
