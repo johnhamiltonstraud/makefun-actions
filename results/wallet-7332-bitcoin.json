@@ -1,0 +1,21 @@
+{
+  "wallet": 7332,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z8RJX-GFEHP-30KVF-92JSB",
+  "submission_id": "01a245d7-50c9-76d1-9d99-292dad956bdf",
+  "title": "Adept Relay",
+  "payout_wallet": "Gb3kYKGKtWFQAEPLfCnVXCVjFUsVonRF1X2F13W14nmb",
+  "server_time": "2026-12-05T10:54:28.548Z",
+  "repo": "bundle:339819e09bbee151bd395f8cc9310085e5d9a9fc",
+  "commit": "64de941ae02258ae4a249234bc81d04e852423ae",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
