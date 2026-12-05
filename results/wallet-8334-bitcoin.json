@@ -1,0 +1,21 @@
+{
+  "wallet": 8334,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BH4XN-F1Z11-D2BZC-J62Z3",
+  "submission_id": "01a2467e-357e-7086-9df4-4c7ac715bb63",
+  "title": "Austere Filament",
+  "payout_wallet": "BhHxAyRauaKN1aqDi5pAmNvdnHn3e9xbXWwDD54EmFgM",
+  "server_time": "2026-12-05T13:56:46.071Z",
+  "repo": "bundle:ca6cdb87b0172e55c7432d0b1e41c1ca23447160",
+  "commit": "5cbf167f86db084aecbecf3f7e1a7ee343cad42a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
