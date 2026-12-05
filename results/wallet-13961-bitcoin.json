@@ -1,0 +1,21 @@
+{
+  "wallet": 13961,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A8WEY-0Q32G-RYT61-Z0EE4",
+  "submission_id": "01a244ff-ddb5-7774-88dc-2eabb03e7ffc",
+  "title": "Marine Pulse",
+  "payout_wallet": "2ZmRbkLq6pksiaaSh1ZF6abvT2x9L7vNAkXB2MZK3PPt",
+  "server_time": "2026-12-05T06:59:08.847Z",
+  "repo": "bundle:8e44f4484a7ddde9ac6f8c09b965fefa24eb6d14",
+  "commit": "b423426233fd4480c0761635aabe2f751d472cd2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
