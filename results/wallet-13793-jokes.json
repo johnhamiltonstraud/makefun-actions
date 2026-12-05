@@ -1,0 +1,21 @@
+{
+  "wallet": 13793,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MB1QH-5XVKC-XS32D-BJHCD",
+  "submission_id": "01a2473c-7a5d-7706-a7c7-64db40ae89bc",
+  "title": "Mindful Kernel",
+  "payout_wallet": "5M5mA2A9yd5EGcXFRvjFMJHQ36cNabJxW97c2drPxMmw",
+  "server_time": "2026-12-05T17:24:35.539Z",
+  "repo": "bundle:a8408a7e91540e68e688d80fd99eea0047061f14",
+  "commit": "c68c4281d781d810f5192c5705169d010e7ef2e3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
