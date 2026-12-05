@@ -1,0 +1,21 @@
+{
+  "wallet": 14093,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4BZV1-GBJQE-B0FXK-PAD4V",
+  "submission_id": "01a24810-dc92-725f-8507-208fd1fa471b",
+  "title": "Immense Vector",
+  "payout_wallet": "8co53Vx2mZ5AUQUM2jcNpDiAAXC42oa7pAf1U7GNt3Qh",
+  "server_time": "2026-12-05T21:16:34.307Z",
+  "repo": "bundle:a1dd99216f59d74517ac2cc55a453aca0e5ada19",
+  "commit": "5212519e5f477ec5c83ff7f02dba183b6f7ff6cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
