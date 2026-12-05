@@ -1,0 +1,21 @@
+{
+  "wallet": 13568,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0K9SK-B39Z2-SVE0Y-ZBZC5",
+  "submission_id": "01a247de-908b-7288-817b-63775233f25d",
+  "title": "Constant Apex",
+  "payout_wallet": "8xQq8M7NDQqjC2DESV9Sv99mmTQF6uGoFyhgqMzwvKKw",
+  "server_time": "2026-12-05T20:21:38.052Z",
+  "repo": "bundle:11c6eebe1748365017dc124b0a889f4840878f1e",
+  "commit": "50ca69f46f35539390b16f5a191da26ef28da099",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
