@@ -1,0 +1,21 @@
+{
+  "wallet": 13714,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q7ND6-91Q67-Y2F1W-GKVP7",
+  "submission_id": "01a24784-81f3-77d9-b317-735556cc654f",
+  "title": "Frank Vector",
+  "payout_wallet": "DFiM62r4xQcH8agKeaajUKiJzs67HB9aTYjB9nrhbY7D",
+  "server_time": "2026-12-05T18:43:16.065Z",
+  "repo": "bundle:b1058a41f7d1ef80e528c54cb6461a709ae280dd",
+  "commit": "b03ba18d752b53ebf70488de685c017ce2714305",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
