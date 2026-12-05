@@ -1,0 +1,21 @@
+{
+  "wallet": 14075,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4BPZW-YJWEF-XNWQC-QM4K0",
+  "submission_id": "01a24828-2e53-7413-98a4-b7e92c01e411",
+  "title": "Cosmic Pendulum",
+  "payout_wallet": "89k1ySXkUUajLCTvPdZks2oC1RuFnUsaR4QmZcboeyHt",
+  "server_time": "2026-12-05T21:42:02.502Z",
+  "repo": "bundle:94df24f9f0b6e057352567c449ac719d6233ef80",
+  "commit": "2814e0fa3ab02e3fff50cf9bd322bb226b23bf1b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
