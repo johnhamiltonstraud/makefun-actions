@@ -1,0 +1,21 @@
+{
+  "wallet": 13526,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TS94B-FP5VN-1C2PC-AXKE5",
+  "submission_id": "01a247f7-771f-7629-8322-02fcab31d866",
+  "title": "Boreal Obelisk",
+  "payout_wallet": "9SmtfRpz957VN5HHC7Gyzn1EMSiT3ycK4EKtJAQu328f",
+  "server_time": "2026-12-05T20:48:49.855Z",
+  "repo": "bundle:692049601b9f4bbcb9e462ecf5591374d9ce1492",
+  "commit": "abf3e29721e77769ad3b5589ae0759fa2da24694",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
