@@ -1,0 +1,21 @@
+{
+  "wallet": 14082,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B9542-JEKJC-KKGFK-C50JP",
+  "submission_id": "01a2481e-40c2-72df-8616-25209497e4e5",
+  "title": "Latent Gauge",
+  "payout_wallet": "EP8xwJYgPEVcWMfsHWDWMKSvQnQeL3VAcCyWKfYaRmef",
+  "server_time": "2026-12-05T21:31:11.926Z",
+  "repo": "bundle:2937770e9f64664ea0b895455daa157a2e562bda",
+  "commit": "58f688d49e68484ea88b742932672cc25c984ecf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
