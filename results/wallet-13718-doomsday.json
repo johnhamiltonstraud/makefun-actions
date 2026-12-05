@@ -1,0 +1,21 @@
+{
+  "wallet": 13718,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AJ73Z-6J5MD-SZWBA-HQ7MM",
+  "submission_id": "01a2468b-8665-717d-8861-baac6c8c3997",
+  "title": "Firm Nexus",
+  "payout_wallet": "8jJd7htA48BjuaPdEsFNVNZHk3UHfScxtkgDXNpMJ8yQ",
+  "server_time": "2026-12-05T14:11:18.752Z",
+  "repo": "bundle:cc6c90baa21b91396a7e82e7f57cccbccb8e083d",
+  "commit": "b0a5bb3010d9641e89e7fc05935060c5c0ca7f13",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
