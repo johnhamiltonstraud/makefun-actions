@@ -1,0 +1,21 @@
+{
+  "wallet": 13099,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HR5A1-TDP2Y-ZKDCJ-G3Q2H",
+  "submission_id": "01a2467d-54d1-77a5-8d79-0dbbd1a538bf",
+  "title": "Placid Sphere",
+  "payout_wallet": "FtTsTXmyzVehLPo5XdPzqNbYQsjUAckQ8ebb7xzW4jNs",
+  "server_time": "2026-12-05T13:55:48.551Z",
+  "repo": "bundle:a7219895ed6e4f2b62421f0e30dbcc956f42d7ec",
+  "commit": "c53f18c7727c3d330b34f230d06ea0a65eeefca5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
