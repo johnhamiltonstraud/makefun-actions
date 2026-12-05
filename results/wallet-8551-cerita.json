@@ -1,0 +1,21 @@
+{
+  "wallet": 8551,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CZH3N-SSMFE-MVZGM-KX5AD",
+  "submission_id": "01a245ef-c526-779b-bc69-392d73be3477",
+  "title": "Open Pendulum",
+  "payout_wallet": "EAPuVfnCBwnMPUtYthN6cPSFshHzEJbMhMFsa4GtCDyW",
+  "server_time": "2026-12-05T11:21:11.198Z",
+  "repo": "bundle:c741a555321dd4deb6c357f49ff828e936fe7758",
+  "commit": "103ceba77744e460fa397e31f1ef1f6460d7c7eb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
