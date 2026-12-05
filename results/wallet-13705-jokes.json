@@ -1,0 +1,21 @@
+{
+  "wallet": 13705,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D9FCY-YYD2S-18NPH-TKDD8",
+  "submission_id": "01a24794-a283-73d2-8cbc-86c624e364eb",
+  "title": "Adept Lattice",
+  "payout_wallet": "5vvoN1GNwVECh1rTbPyLnb4DWia35NR16XVTPysS6m9e",
+  "server_time": "2026-12-05T19:00:52.984Z",
+  "repo": "bundle:2a69569f503f9e4b9ae8491bc0fb6adf6b60a245",
+  "commit": "cd3c23cd3c953bb04a9e103ea1517ff61d3e4dbd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
