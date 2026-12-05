@@ -1,0 +1,21 @@
+{
+  "wallet": 13958,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PJAKX-VSZK0-FSACW-1GT4K",
+  "submission_id": "01a244ff-3e6c-718e-9215-1486bca30afa",
+  "title": "Frank Zenith",
+  "payout_wallet": "7JRUWY2jMgyRBaN8XHz1YXnyZEYhUvWiUttN7yyiinH",
+  "server_time": "2026-12-05T06:58:28.069Z",
+  "repo": "bundle:c1e911a5cde3e4fedf94b8d3f60a914b5ecda4c3",
+  "commit": "f021507c610182652c3cc1216f7ad06c58384aa8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
