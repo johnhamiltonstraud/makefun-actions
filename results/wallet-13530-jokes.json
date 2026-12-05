@@ -1,0 +1,21 @@
+{
+  "wallet": 13530,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J6TXK-7ZB8F-SGV3P-ZG64J",
+  "submission_id": "01a247f2-1e49-724f-b8ca-e14f07d5366e",
+  "title": "Mild Helix",
+  "payout_wallet": "HmRLXwdWp7WaBdzrjm6AHDfcd1EPcr2fdNJ9xKr4suN1",
+  "server_time": "2026-12-05T20:42:59.514Z",
+  "repo": "bundle:22361a5f27fb397392a2ebbc2e27c097ee6a8d14",
+  "commit": "00e613bd381014d089dd12ac79d64041bd878f66",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
