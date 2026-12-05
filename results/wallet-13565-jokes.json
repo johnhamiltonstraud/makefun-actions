@@ -1,0 +1,21 @@
+{
+  "wallet": 13565,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CPWTB-A11GW-RH18N-A23DT",
+  "submission_id": "01a247e3-bd31-72ec-8180-637fd597add3",
+  "title": "Patient Foundry",
+  "payout_wallet": "CBc6tWRugqzjDhcDD4ERYsTNUcxXidrizQ4Uq4H77JSr",
+  "server_time": "2026-12-05T20:27:17.163Z",
+  "repo": "bundle:aca3585bc6bf5958feb5f94777096436f3bb72be",
+  "commit": "e88b0e42b4bf1c9a1fc19c2e8993e8127ab0ee73",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
