@@ -1,0 +1,21 @@
+{
+  "wallet": 14078,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DTHVX-5GTPH-5WXHK-AK8JH",
+  "submission_id": "01a24816-fdb2-7207-b91d-893881beab77",
+  "title": "Pure Signal",
+  "payout_wallet": "A9NTN1XruQGjkQBkqgBWRubrVqBDwwJ2r2aSiPDy5KBU",
+  "server_time": "2026-12-05T21:23:16.009Z",
+  "repo": "bundle:03cdab58e93c77d1f5b799e20ac0c78a7fa21056",
+  "commit": "912a2bb79462fd435d024ec2ae0c144d7c336e4c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
