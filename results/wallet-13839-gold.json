@@ -1,0 +1,21 @@
+{
+  "wallet": 13839,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-000K9-EWFKM-AX2GG-6ZRCG",
+  "submission_id": "01a2471f-8a49-7680-a953-a6dbd3b33ae5",
+  "title": "Mindful Delta",
+  "payout_wallet": "EJS71FQ9dJpfSaiP1wNNs2X8dQ75irABPDUsP6HwMNon",
+  "server_time": "2026-12-05T16:52:59.070Z",
+  "repo": "bundle:f5eb891b0e565116f417811cbbf5af3e1c8683ff",
+  "commit": "e8f6d4caae53e79e3f24a4ed157c75b351dad452",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
