@@ -1,0 +1,21 @@
+{
+  "wallet": 13799,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KQDT8-9Z5AK-3XD8P-S9XRR",
+  "submission_id": "01a2472c-71b6-76f6-a1d6-588e0b608e05",
+  "title": "Hopeful Nucleus",
+  "payout_wallet": "2K7L3kzBT9JZ9nm6oN7GEkbTwbG4GwpKxopzWuV3gXXG",
+  "server_time": "2026-12-05T17:07:04.750Z",
+  "repo": "bundle:588db2aef2743bbaa883cdfd8da620190d1ccf41",
+  "commit": "2fb0f9c16c84409305bc343b11342f07ec7171a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
