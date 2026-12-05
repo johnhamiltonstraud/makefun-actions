@@ -1,0 +1,21 @@
+{
+  "wallet": 13549,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A5SWB-9JQZK-FWFSB-C198B",
+  "submission_id": "01a247e3-03fe-764c-a603-2a16d1cc28b4",
+  "title": "Austere Lattice",
+  "payout_wallet": "5NH5WQCcF2kQVYDi39Y77C1nYSe13LjLpgk4nWzaphwp",
+  "server_time": "2026-12-05T20:26:29.752Z",
+  "repo": "bundle:75a05ec1f2dffbb8d137b920769c7c4006002fff",
+  "commit": "125d2cba5d35d4678b9680235b4f5f009ddf21a8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
