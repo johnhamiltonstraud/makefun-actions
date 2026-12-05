@@ -1,0 +1,21 @@
+{
+  "wallet": 13942,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EEERX-J3RWN-S62JS-W9HGP",
+  "submission_id": "01a24513-8b68-76e6-a443-ecc6f0518f3f",
+  "title": "Poised Sonar",
+  "payout_wallet": "478g4by7Gwj4SDwz3jhpWB53djNFbyQjM9R8am5FRn4s",
+  "server_time": "2026-12-05T07:20:38.498Z",
+  "repo": "bundle:a8471e628bacffd852eab88f179858b14034d8f4",
+  "commit": "ac3142cfd108186d8b7afee3a0f2b7265122e81f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
