@@ -1,0 +1,21 @@
+{
+  "wallet": 13583,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S7ZA1-FPB2G-BPZA7-VSVXP",
+  "submission_id": "01a247d7-e21c-774f-ab45-bfaf9cdb43b6",
+  "title": "Native Atlas",
+  "payout_wallet": "DBjzMLeTRPP9BfHr3nSVmge29yJvrHT6ecDiZurdLr2u",
+  "server_time": "2026-12-05T20:14:20.178Z",
+  "repo": "bundle:bf90db28eae06c9255347576933f171f5450aec3",
+  "commit": "b1ca104f7de7f8b605ba09a340b20643779da128",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
