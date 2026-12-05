@@ -1,0 +1,21 @@
+{
+  "wallet": 5587,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-224F2-XA9QA-8JANR-T0MC5",
+  "submission_id": "01a24678-b79d-75cc-9859-61607a4a2331",
+  "title": "Frank Plinth",
+  "payout_wallet": "6wDNmfPj7dJQKNULQ2eeURKkcdbTWjgRhRJ8sTubT3pM",
+  "server_time": "2026-12-05T13:50:46.165Z",
+  "repo": "bundle:40704492ecccf1004e36ea0eacf18e3ad5ad3619",
+  "commit": "3cdbc9f2d2ce934c5db9b15ad6c6525ec5998232",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
