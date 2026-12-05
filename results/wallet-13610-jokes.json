@@ -1,0 +1,21 @@
+{
+  "wallet": 13610,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2EDJM-P3650-7W05W-WHRAZ",
+  "submission_id": "01a247c7-97ca-7738-8cc0-4febb69ab459",
+  "title": "Modern Corona",
+  "payout_wallet": "6i8UbcxkLYuwN95HYsp9rwbtt4swWNpwdzzvWseNWvEY",
+  "server_time": "2026-12-05T19:56:32.567Z",
+  "repo": "bundle:4b4215f1761fe1aa2f0dc0e8f1f4eea74d713677",
+  "commit": "a18d5b23dbb03c7ec6374575f95b2cd61a3cefc9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
