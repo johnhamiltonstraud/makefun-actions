@@ -1,0 +1,21 @@
+{
+  "wallet": 13760,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JP9M1-6XGBW-W1QN9-XV1A8",
+  "submission_id": "01a2475e-41a5-74eb-a920-4ac6549f1ea1",
+  "title": "Luminous Proton",
+  "payout_wallet": "4foBAZshBwS6SmJ5Doav2jdbvHUVB1mne5ShwauvVxNr",
+  "server_time": "2026-12-05T18:01:29.241Z",
+  "repo": "bundle:704550dee6af2a0cdc743f8c1120d9beb1129966",
+  "commit": "1c6f1d10360c6656cc8fef7406b30e992178db92",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
