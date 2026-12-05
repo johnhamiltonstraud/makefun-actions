@@ -1,0 +1,21 @@
+{
+  "wallet": 13597,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H10W3-ZEXVY-82JRH-MHQFA",
+  "submission_id": "01a247d2-3c59-7713-832b-e78fba2ffd9b",
+  "title": "Adept Signal",
+  "payout_wallet": "AnUad4xFpDBqRs7PVfQU6aA7PjJuQhebHSWMVSpS5nfA",
+  "server_time": "2026-12-05T20:08:10.045Z",
+  "repo": "bundle:87663fa47d3ed656ab2fd5628d664e00534bd160",
+  "commit": "d9230b59ae75a20135b2ee39fff3ac084b1ffb98",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
