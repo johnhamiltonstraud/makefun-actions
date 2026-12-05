@@ -1,0 +1,21 @@
+{
+  "wallet": 13456,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M0FZQ-SX5PD-0V1JQ-6WCKV",
+  "submission_id": "01a24867-7dbb-7734-a88c-f6dd6f91fe44",
+  "title": "Boreal Pulse",
+  "payout_wallet": "EWJXXY6zkwD4xR86CLNkVT2oP7WvjYbPyB4qiN9hFUhS",
+  "server_time": "2026-12-05T22:51:11.663Z",
+  "repo": "bundle:576088d851c0c00e4c0c79107685b3a8ed32cde1",
+  "commit": "c7b580f184438e6523085b3983b51c6c2b1d671a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
