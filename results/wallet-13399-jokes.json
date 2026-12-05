@@ -1,0 +1,21 @@
+{
+  "wallet": 13399,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FDXV8-GCY63-6JND8-T9HK0",
+  "submission_id": "01a24888-5974-77ee-86b9-069085dfa3d9",
+  "title": "Clear Plinth",
+  "payout_wallet": "4rFPp8ZxNoT8gREaDdf5twn4739mVuCfQsgbjTTKWjtL",
+  "server_time": "2026-12-05T23:27:05.064Z",
+  "repo": "bundle:c25888e473cb26b650314b3ff636b5685f567c32",
+  "commit": "96f1f1c58adcad81705c64402d79ac7973b0acba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
