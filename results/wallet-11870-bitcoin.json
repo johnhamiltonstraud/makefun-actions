@@ -1,0 +1,21 @@
+{
+  "wallet": 11870,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BVWEY-GRJ3C-0NFRX-JX5X6",
+  "submission_id": "01a245d1-4e6f-7484-88cc-442ee8e2e59f",
+  "title": "Blithe Filament",
+  "payout_wallet": "3yqWZFXmc7hFGmGdhYhSm6N6Kg69pKgDXdJdeqUWmyaU",
+  "server_time": "2026-12-05T10:47:54.729Z",
+  "repo": "bundle:d04b2f13c6a597d7271c3fe9a4e0be30c1d9b59c",
+  "commit": "d9707535e120ec9204cac4bb937d7f9643dd15e8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
