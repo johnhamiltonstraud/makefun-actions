@@ -1,0 +1,21 @@
+{
+  "wallet": 13676,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8X398-W2PQR-CHD2W-SVDBY",
+  "submission_id": "01a247a4-c2f3-74d1-8d2d-b4ccbb1bf613",
+  "title": "Level Foundry",
+  "payout_wallet": "ExAxuTAi7NF9RxuKqSjjGvXaHmrr9Np9eYm8tJUVWHcH",
+  "server_time": "2026-12-05T19:18:29.721Z",
+  "repo": "bundle:db536128983301d4b13ca8277f6f40f38955c838",
+  "commit": "d091efc9453cca33ca204df78a56f24154511861",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
