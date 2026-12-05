@@ -1,0 +1,21 @@
+{
+  "wallet": 6015,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AWE1G-SSJ6R-PM1GM-W85SB",
+  "submission_id": "01a24607-b48e-7220-be75-802933d450be",
+  "title": "Clear Equinox",
+  "payout_wallet": "8LBgR2MhByWthwshrxr1chNiRS5xpzma6TDyiXthSspr",
+  "server_time": "2026-12-05T11:47:19.813Z",
+  "repo": "bundle:ab929bfb3293787d7bbdf201893b5ac979c35b27",
+  "commit": "9063b186f7959fa797372e159b1f1c0c4ca1a61c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
