@@ -1,0 +1,21 @@
+{
+  "wallet": 12538,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CNJFJ-K9PTF-CVCFQ-NKA8N",
+  "submission_id": "01a24678-066b-769b-a720-00f327da4fc6",
+  "title": "Level Eclipse",
+  "payout_wallet": "nYzAFCep3RydvRRctL2a9Ws9N5tAk5SmkyPm7JdyQqz",
+  "server_time": "2026-12-05T13:50:00.805Z",
+  "repo": "bundle:114be34e794b2bd2808c566e9a10952d4b35b062",
+  "commit": "11fd0eba3e0f6a400510cd5360ca4bb4e1d69948",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
