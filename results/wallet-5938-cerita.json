@@ -1,0 +1,21 @@
+{
+  "wallet": 5938,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S1Z6S-JJRYJ-SPGRS-VHVMR",
+  "submission_id": "01a245f2-12f6-7231-be38-33e6e521179f",
+  "title": "Cosmic Crystal",
+  "payout_wallet": "3hxGDFXtngTshNtTvGpHc6NP3erBfVFnPuGmZAFHNZhV",
+  "server_time": "2026-12-05T11:23:42.191Z",
+  "repo": "bundle:c071c1a7ec11d8e85d850171dbf934bae861a873",
+  "commit": "09b257e410f33602c9cc0a3eafca46e90f45ba13",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
