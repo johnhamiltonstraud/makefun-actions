@@ -1,0 +1,21 @@
+{
+  "wallet": 13899,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7KV6F-METB8-DQY8R-PEXRV",
+  "submission_id": "01a2470f-2dad-7367-a6fc-d3cd4b944ca3",
+  "title": "Agile Sphere",
+  "payout_wallet": "GfUTAGhD7DNE3bdmTLrVFks6g47EkB9wVpFEp5ztYZwD",
+  "server_time": "2026-12-05T16:35:06.784Z",
+  "repo": "bundle:5d37371ad32a100d503ada80357e4a9e9a2f7e4b",
+  "commit": "3ad9b4f486f99420bce165d3baaef431405e3299",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
