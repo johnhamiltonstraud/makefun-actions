@@ -1,0 +1,21 @@
+{
+  "wallet": 13716,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RM2CM-V7MQA-4D0X5-8MM37",
+  "submission_id": "01a24786-451a-71d1-a5ee-8870f7268da3",
+  "title": "Candid Orbit",
+  "payout_wallet": "AXyhrDXutSavXRsX5QtdC8bnZoTM5qTkzdTCoyHCyf6f",
+  "server_time": "2026-12-05T18:45:11.573Z",
+  "repo": "bundle:f07acd40c1c53976aaa6299909cb1edbea53fad0",
+  "commit": "475bdce92855575fd0f3005e37f1ed5e9cde5f59",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
