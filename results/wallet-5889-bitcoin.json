@@ -1,0 +1,21 @@
+{
+  "wallet": 5889,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QCK1G-K6JB9-CJXYG-2KZR4",
+  "submission_id": "01a245d6-68a7-7135-9d76-b43605412d8f",
+  "title": "Adept Delta",
+  "payout_wallet": "3PUUAUZV7ATw78SHBN4HGrkb7WHYRYG8ahvN8iUrtsXn",
+  "server_time": "2026-12-05T10:53:29.121Z",
+  "repo": "bundle:669d5b9b8208396e020bec2a3bc6624b4305a3aa",
+  "commit": "47bad9dddec0fbd8dfed266ec0bfcdc3bb0a52de",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
