@@ -1,0 +1,21 @@
+{
+  "wallet": 12564,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WW8PE-8JJPG-SAE5P-DDWP0",
+  "submission_id": "01a24684-ee09-7149-b149-4243b6bc533c",
+  "title": "Firm Plasma",
+  "payout_wallet": "4fWxwibWAjqrFY8sB7rX4dQnkNGqcRzyT4MMSbcwuLVm",
+  "server_time": "2026-12-05T14:04:06.531Z",
+  "repo": "bundle:dcb55896d835bd9a6f3980c75f8ad103634053ec",
+  "commit": "c1bb105e434c22921083cfa2e29688658c63cc20",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
