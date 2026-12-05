@@ -1,0 +1,21 @@
+{
+  "wallet": 13673,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8ZHCM-VN6R7-64ADS-F5J2Z",
+  "submission_id": "01a247a0-210e-74a5-8ee4-03a3ebe191e3",
+  "title": "Modern Palette",
+  "payout_wallet": "6pVgjBwEdtLMqcENnDiJJckwuJ5mp9XABvSHY75dQLqy",
+  "server_time": "2026-12-05T19:13:26.281Z",
+  "repo": "bundle:b741f5e236db6394a8c94bf84b214d113dbcc961",
+  "commit": "b0bee0122f56e320535cc2f190cb9436caa9349e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
