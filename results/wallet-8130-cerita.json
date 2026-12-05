@@ -1,0 +1,21 @@
+{
+  "wallet": 8130,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-49FG2-BPT61-98W0H-87YTV",
+  "submission_id": "01a24687-2f00-7202-a71a-a43fdea0b294",
+  "title": "Acute Nexus",
+  "payout_wallet": "EWJtyt7QfxskCN1RkRgQtboVNfgxURQFEYHasdoUTh1m",
+  "server_time": "2026-12-05T14:06:34.231Z",
+  "repo": "bundle:6e68b6e0b72409ccc186a2e22400c5d37cbdce17",
+  "commit": "02bb0ff4e05f0808f241b850bb949404431e15b4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
