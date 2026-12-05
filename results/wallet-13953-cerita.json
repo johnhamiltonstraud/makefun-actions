@@ -1,0 +1,21 @@
+{
+  "wallet": 13953,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EADP2-31SF7-1J338-2VVAN",
+  "submission_id": "01a24516-10cf-700c-a5ab-14ee4eca9e1b",
+  "title": "Boreal Pulse",
+  "payout_wallet": "VhZQ4GkLQpdp77XK7UbHPBVcxCVkNE1uPvSXoQ3hvsC",
+  "server_time": "2026-12-05T07:23:23.715Z",
+  "repo": "bundle:cc4357269731d9876a736bbc621ef51fca3f8e7a",
+  "commit": "9c82e27c9f195339079c0180c740976b688e802b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
