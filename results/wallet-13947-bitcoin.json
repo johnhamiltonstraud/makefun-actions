@@ -1,0 +1,21 @@
+{
+  "wallet": 13947,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CJM82-7V8PJ-9A2Z1-KGK7H",
+  "submission_id": "01a244fd-4857-74c9-999f-f455cfe00041",
+  "title": "Bold Proton",
+  "payout_wallet": "9sNLnecYd6rhEWynJ82qjcHMACcqqMVtinZWJb5j8Gkd",
+  "server_time": "2026-12-05T06:56:19.533Z",
+  "repo": "bundle:7006a30695355b6ae30294afefc9db7ef71ba7cc",
+  "commit": "0dd4c05c64dfbe69f5855ab1138b79843701f4a3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
