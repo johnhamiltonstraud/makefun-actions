@@ -1,0 +1,21 @@
+{
+  "wallet": 13731,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FZ285-WTRPM-Y37ZX-XPSX3",
+  "submission_id": "01a24770-8010-71db-9457-bea07e66ab8a",
+  "title": "Latent Glyph",
+  "payout_wallet": "7RRYKQmcMorML4gaMGGSn8XqBsRxd8Ra45Abx34be57q",
+  "server_time": "2026-12-05T18:21:24.874Z",
+  "repo": "bundle:44c3b40d7d9f264f376f52792cf304d88bebe4cc",
+  "commit": "17bef50d909c83548297a57c3d0044ab7fb112df",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
