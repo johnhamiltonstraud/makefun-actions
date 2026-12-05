@@ -1,0 +1,21 @@
+{
+  "wallet": 13997,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WBX1A-CRXYS-WXK5A-Q78NS",
+  "submission_id": "01a2475c-740c-708e-a53b-a2e7aba25d3a",
+  "title": "Civil Mosaic",
+  "payout_wallet": "6GzSYPv5FrQJQ2RXeuWPBiFzQ2RMjfZft4rScGky1XfG",
+  "server_time": "2026-12-05T17:59:31.076Z",
+  "repo": "bundle:1008f06bb706fd6d99b7beadbe508bc4d9fe8da8",
+  "commit": "242a9f7b0419c94dc644cca07f90f616102d08ba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
