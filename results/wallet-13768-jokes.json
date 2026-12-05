@@ -1,0 +1,21 @@
+{
+  "wallet": 13768,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DJVD9-0VWN6-6CHSF-395PX",
+  "submission_id": "01a2475b-bb85-72bb-bbea-f46a95ca0fa7",
+  "title": "Marine Lemma",
+  "payout_wallet": "CMyomSqe6B4i77wLTVJ8AwLXN4ys1W4szHwd2dcvfaQY",
+  "server_time": "2026-12-05T17:58:43.833Z",
+  "repo": "bundle:f2aecd76bc333ae07da869c6442a43cf69443186",
+  "commit": "b10176fe83f4a3228f30dd243afb45fafedde950",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
