@@ -1,0 +1,21 @@
+{
+  "wallet": 13753,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SBZQE-CBC4H-CMW4G-4DW9J",
+  "submission_id": "01a24760-5f1e-730d-a160-92741535110c",
+  "title": "Clear Corona",
+  "payout_wallet": "7nh9B3jvTpHrV2Nv4tJeBHLZfB26rX66jQW57eL6R84z",
+  "server_time": "2026-12-05T18:03:47.856Z",
+  "repo": "bundle:00f9d340b8bb64c896621507782b42f75df36384",
+  "commit": "95a4d1419ced06af71ce82defd9ab518b9fc1b17",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
