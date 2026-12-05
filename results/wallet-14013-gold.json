@@ -1,0 +1,21 @@
+{
+  "wallet": 14013,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VS3JZ-MP07E-9R9DP-03ENB",
+  "submission_id": "01a24851-5291-74c4-b7dd-4a964938e627",
+  "title": "Mindful Gauge",
+  "payout_wallet": "AHayuqxdFce6SAYXd4aTxtoi7NPnh9Y2PNNaPQHU9pBq",
+  "server_time": "2026-12-05T22:26:58.807Z",
+  "repo": "bundle:87e7886ebbdf8d3fe7f0cfedef159886a45cc2b1",
+  "commit": "ee278c07fa60238002225e60e2048adccc78d35e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
