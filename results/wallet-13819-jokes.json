@@ -1,0 +1,21 @@
+{
+  "wallet": 13819,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RG6W7-83PC9-XC0SE-712HM",
+  "submission_id": "01a24734-68da-77ff-a199-03c7d4be755f",
+  "title": "Blithe Orbit",
+  "payout_wallet": "Gdk5PGAWDgBvcWb6HZ78NTfnvK1n6btR1QcuQwvKgBSA",
+  "server_time": "2026-12-05T17:15:46.229Z",
+  "repo": "bundle:7f4f4c2b23923907d26d46c9b712d087896fb2c9",
+  "commit": "0edeb1c607e82b8d034cef15b956ef7ed729b676",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
