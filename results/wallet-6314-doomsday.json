@@ -1,0 +1,21 @@
+{
+  "wallet": 6314,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7PFH5-VP9BV-EZDFH-P36RF",
+  "submission_id": "01a2468a-738a-77e1-baaf-170151d5a1c9",
+  "title": "Austere Plasma",
+  "payout_wallet": "oZZJWXiJnWduHo8LoQXfrG9MUqnfPsZLDV6m6xHdvED",
+  "server_time": "2026-12-05T14:10:08.388Z",
+  "repo": "bundle:9d7735f65b22ad7686b9e5bfca02e4abc12a08f8",
+  "commit": "4b3c2b14cff6fda0d5d7f2d5d840987fbffbfa77",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
