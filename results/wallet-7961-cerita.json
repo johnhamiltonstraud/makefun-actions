@@ -1,0 +1,21 @@
+{
+  "wallet": 7961,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DAJ2D-GB5GY-9R7G2-RQQNT",
+  "submission_id": "01a245f0-aef3-7372-87a0-60a5f38e5508",
+  "title": "Level Parallax",
+  "payout_wallet": "4ASYKc3NeNdSSn88tadupGuJd6V7CbNSNjpb64D7rPzw",
+  "server_time": "2026-12-05T11:22:11.050Z",
+  "repo": "bundle:5da23cbe332f2079c3e342290085b0791cd7c307",
+  "commit": "b3a16fcecdea13772a2b3fd3271a2ee9489562b9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
