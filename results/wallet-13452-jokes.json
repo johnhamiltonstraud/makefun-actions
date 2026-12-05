@@ -1,0 +1,21 @@
+{
+  "wallet": 13452,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5ZAGW-3JVXW-40JQE-3B90W",
+  "submission_id": "01a2486c-b857-7023-8ff0-8b4f845344f5",
+  "title": "Neat Lantern",
+  "payout_wallet": "28adsZ8NA6ZmcUQbUCzxUtNEnzc8eDkAMToc5rK5qfoc",
+  "server_time": "2026-12-05T22:56:54.353Z",
+  "repo": "bundle:a8868521b62413fbd4ec79940b895788c81abb30",
+  "commit": "c2aa1152d168012b74d3c97386f72fcc809b92c7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
