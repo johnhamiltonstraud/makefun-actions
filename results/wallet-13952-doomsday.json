@@ -1,0 +1,21 @@
+{
+  "wallet": 13952,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PTDEE-3DQEF-PMEBB-GTK81",
+  "submission_id": "01a24522-10e5-7001-b1fd-46bfd8f0ccf0",
+  "title": "Level Nova",
+  "payout_wallet": "4MNsttQtVoCLjojpqWh81F6rMdbk3HneQy6MeU76GmQA",
+  "server_time": "2026-12-05T07:36:30.176Z",
+  "repo": "bundle:85c8d134f150f2ea85fc477a259922dc348e6e02",
+  "commit": "a2ee14a920243c08ebe4602bffbd721761b6277a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
