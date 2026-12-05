@@ -1,0 +1,21 @@
+{
+  "wallet": 13777,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M0G9C-S5GZ2-DWV9K-1JJHR",
+  "submission_id": "01a24748-62ab-70a2-a825-4dacbee65ee5",
+  "title": "Honest Proton",
+  "payout_wallet": "6n1tm72smn3NYDAUFgJPiN8oLkWWsQwWJchHcpUsqFus",
+  "server_time": "2026-12-05T17:37:35.900Z",
+  "repo": "bundle:f9c95fd8c48deca220f9fd9bfe4a05fec9a5f598",
+  "commit": "4430c5825d67a0c8dbaed686dbe2b579f7964248",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
