@@ -1,0 +1,21 @@
+{
+  "wallet": 13524,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YDND0-4VF5G-C7V2K-FG7AR",
+  "submission_id": "01a247f9-32da-75ce-8d98-35ab14240b06",
+  "title": "Fleet Helix",
+  "payout_wallet": "E4b5xf4ixeqDFvEYSit3TiVsB18oC4XGV9Soq8mhXFG",
+  "server_time": "2026-12-05T20:50:43.537Z",
+  "repo": "bundle:5c3fd3b6aa3c807b2505a8cc8478e29a2e65f517",
+  "commit": "5b3450982b035d811b6aecaa6e6ed8984c1108d0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
