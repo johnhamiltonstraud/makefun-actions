@@ -1,0 +1,21 @@
+{
+  "wallet": 14090,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X0AAV-ED4XS-PCYXF-SNGB7",
+  "submission_id": "01a24810-3fcb-7301-b498-41559afa573c",
+  "title": "Acute Lever",
+  "payout_wallet": "ErhYrFKU6ccrExAkdwgYhXMNdWb4mFUvTDWsS4ewS4Gr",
+  "server_time": "2026-12-05T21:15:54.176Z",
+  "repo": "bundle:af71c4d84e9f96136612f8a0450d409a5c262280",
+  "commit": "7fbe0088fb1602afd4cbfa969cf51c15bfd3720e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
