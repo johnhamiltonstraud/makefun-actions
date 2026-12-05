@@ -1,0 +1,21 @@
+{
+  "wallet": 13601,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VS96T-VCA9P-Q43XZ-N18ZV",
+  "submission_id": "01a247cb-72a6-7009-a65c-91354eabb252",
+  "title": "Blithe Index",
+  "payout_wallet": "E4xYoBsCwzkRHmz7vYW3KEt8f62yL1oZgSZHGNi3Ku8m",
+  "server_time": "2026-12-05T20:00:45.214Z",
+  "repo": "bundle:4d026396da0097b9fb9506b4d779ef02250aa7a8",
+  "commit": "79bb43bc18ac37f30fe2a39ef399be18d307b319",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
