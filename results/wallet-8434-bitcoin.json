@@ -1,0 +1,21 @@
+{
+  "wallet": 8434,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FV0ZC-8298G-QNNF3-EX9YS",
+  "submission_id": "01a2467e-ebcd-744a-838b-d03072fc4799",
+  "title": "Lucid Matrix",
+  "payout_wallet": "2pGhPKovGQLxS2mXbLkmrBwroxKE2GPnuvvjVDVhLuMu",
+  "server_time": "2026-12-05T13:57:32.740Z",
+  "repo": "bundle:0b200b2aa16a76d98241457869b16320cd29e78a",
+  "commit": "21f5155c55cf8cdd1dd3b22a4de548b57b89ad9c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
