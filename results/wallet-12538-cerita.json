@@ -1,0 +1,21 @@
+{
+  "wallet": 12538,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HNBHR-Y3Y0P-GXJJ0-SDVS4",
+  "submission_id": "01a24683-904b-716c-93d1-0af96c5c8153",
+  "title": "Firm Lemma",
+  "payout_wallet": "nYzAFCep3RydvRRctL2a9Ws9N5tAk5SmkyPm7JdyQqz",
+  "server_time": "2026-12-05T14:02:36.989Z",
+  "repo": "bundle:4bb917f03a6fe32a9c877cbebb80a6cd59c32676",
+  "commit": "24b719818d14edb73dbd9622c6db205d9ab32144",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
