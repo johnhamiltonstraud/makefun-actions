@@ -1,0 +1,21 @@
+{
+  "wallet": 13772,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F1J4B-SVRV2-VAT0S-43DB2",
+  "submission_id": "01a2475b-4085-71d4-9010-7057fdbe5ea7",
+  "title": "Oceanic Orbit",
+  "payout_wallet": "BuMRXKmh4Jvm98D1qm3SFaHrTJ98vjV6FGbCSXqjXfdw",
+  "server_time": "2026-12-05T17:58:12.351Z",
+  "repo": "bundle:45cdf531e95f0a502fb22b2ec677fbedf7302535",
+  "commit": "095049f35358e36b8a8186b60712c777cf2ede60",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
