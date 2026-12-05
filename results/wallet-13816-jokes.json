@@ -1,0 +1,21 @@
+{
+  "wallet": 13816,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H01XV-NRP0X-5YDYV-ZHXVH",
+  "submission_id": "01a24735-4b85-72bc-9837-ba8265175bab",
+  "title": "Hale Flux",
+  "payout_wallet": "8r4wTJJk2bQ6q8FEr6mUAJggjbM6fBtULYGTETxRJRAz",
+  "server_time": "2026-12-05T17:16:44.797Z",
+  "repo": "bundle:a062d5c45ae1f41f822cad6e17ed9255dfad040c",
+  "commit": "4d4440d6ac3bf104db99d660897405682724ebda",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
