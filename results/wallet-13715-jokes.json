@@ -1,0 +1,21 @@
+{
+  "wallet": 13715,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q4MYB-XNA01-ANVFK-2RJ8N",
+  "submission_id": "01a24787-bf9d-77a1-b565-2f017df7f741",
+  "title": "Ideal Plinth",
+  "payout_wallet": "DhtFXWWEbrKzYBZMn16upYft8dcPJ4djG1P9cqffqGsv",
+  "server_time": "2026-12-05T18:46:48.473Z",
+  "repo": "bundle:7cb32bbf6cbcbfbc1f404241b0f467e0d6f27da3",
+  "commit": "59eca1c7716a86dcd1dcc0787e1f6805ee376bdd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
