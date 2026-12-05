@@ -1,0 +1,21 @@
+{
+  "wallet": 14024,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FZX88-1BV1H-C3H9N-6AT83",
+  "submission_id": "01a24846-769a-76cc-b196-7486b5437306",
+  "title": "Open Relay",
+  "payout_wallet": "Dr2euVNwGdDj2K9hvJuhFFLhoWzrPCdyjZzs1cosM7aT",
+  "server_time": "2026-12-05T22:15:07.152Z",
+  "repo": "bundle:fc7f6886474af8a1ac51d217108d9e21d5c313cb",
+  "commit": "39bcbfb3772b139b9dd1cde08931aca629c5e548",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
