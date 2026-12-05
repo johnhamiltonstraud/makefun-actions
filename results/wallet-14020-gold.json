@@ -1,0 +1,21 @@
+{
+  "wallet": 14020,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H0AF8-98SNP-Q18QA-T105Z",
+  "submission_id": "01a24846-d6ed-7348-9b0f-b8ac1723fa21",
+  "title": "Fervent Signal",
+  "payout_wallet": "GxRptVNRZnCSdFgxK4FukDzyujgViYW8NqrjXTdAYKft",
+  "server_time": "2026-12-05T22:15:31.808Z",
+  "repo": "bundle:6530e5c26b36cd5e18a979efb7c4721c366aee59",
+  "commit": "fce20dec9c94fa5b4e679317c3cabb4deb6bbdf0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
