@@ -1,0 +1,21 @@
+{
+  "wallet": 13846,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-40R72-HT01J-F1GSX-5BQ65",
+  "submission_id": "01a2471c-d4c9-7318-b860-5aa7bbb35002",
+  "title": "Boreal Glyph",
+  "payout_wallet": "6dFJwgUYy6vYQn6UyBWmwmWxEXUHtxgepoX1uwHMHLbK",
+  "server_time": "2026-12-05T16:50:01.533Z",
+  "repo": "bundle:2e5f0f4b18926bd4d8637921ad6a31cdc59b5d99",
+  "commit": "47a3a6f09f0b41e10c782757d7ee5447f0f6c965",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
