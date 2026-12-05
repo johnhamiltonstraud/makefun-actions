@@ -1,0 +1,21 @@
+{
+  "wallet": 13620,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8S4ZZ-G8RSF-KC7BT-XW7PM",
+  "submission_id": "01a247c0-e6e1-72a0-87b3-00511a1769e2",
+  "title": "Placid Prism",
+  "payout_wallet": "72rckVL2WBm6i31GaGxevh2nktqihLCAdSLE4Gfn3AHA",
+  "server_time": "2026-12-05T19:49:14.075Z",
+  "repo": "bundle:08f56b0b5566fe030866c961fe1c978626eb7ca5",
+  "commit": "6a3fe8b321c3ad21bf228146b648414b4d0b13d3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
