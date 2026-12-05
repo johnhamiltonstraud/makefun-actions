@@ -1,0 +1,21 @@
+{
+  "wallet": 13544,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DWCK2-C4YFC-5M966-BGZ0R",
+  "submission_id": "01a247e7-ce7f-7250-a0c6-3a4c8380b6b4",
+  "title": "Fluent Gauge",
+  "payout_wallet": "2r5x5RoWTPVnrqvbkSGBCQzgAF7BfXbLvPCSvCw5vQS7",
+  "server_time": "2026-12-05T20:31:43.735Z",
+  "repo": "bundle:323610324fd1aa238cb4c2d9dbe6945d63f7224d",
+  "commit": "3c55ece6abddf9b24e9cd09d7065f7e7b93158f9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
