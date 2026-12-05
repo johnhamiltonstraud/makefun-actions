@@ -1,0 +1,21 @@
+{
+  "wallet": 13476,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N7NEK-N0701-ZXCK9-3C364",
+  "submission_id": "01a24864-e117-7485-a2dc-9a5d0697e19f",
+  "title": "Fresh Nova",
+  "payout_wallet": "67bitDGnqN9uVuKgGCrUPoUUvdfKsNdWuY4Ao8FKULrJ",
+  "server_time": "2026-12-05T22:48:20.412Z",
+  "repo": "bundle:414776cd10aa51edce8178d51877d8b213f503fb",
+  "commit": "f09c10f9e6eb62dac9c80eff7eeb83823f5b0298",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
