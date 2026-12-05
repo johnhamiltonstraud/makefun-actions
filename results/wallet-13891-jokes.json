@@ -1,0 +1,21 @@
+{
+  "wallet": 13891,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WSV86-6D8DT-5KC56-M106H",
+  "submission_id": "01a2470f-2456-7318-8462-2c2b101d144c",
+  "title": "Mindful Mirror",
+  "payout_wallet": "HuQW4bao9CYjLLA5ZVFnKa4MJ1HcgW3LuRsPy6k1aJaN",
+  "server_time": "2026-12-05T16:35:04.327Z",
+  "repo": "bundle:4d4b45950aad4817df9a91db7b16f878411df9d3",
+  "commit": "cdc5ce58dfa701cc0afdc80d267f7f307aa80d15",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
