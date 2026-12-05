@@ -1,0 +1,21 @@
+{
+  "wallet": 13797,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZSPCP-YJ2YQ-H3RT0-P0VS8",
+  "submission_id": "01a24737-4fe9-70c7-9a6a-8af337f92131",
+  "title": "Mild Palette",
+  "payout_wallet": "EMFF9d36j2gpcfK1t8CbGeJ5YsU1AjVRYodyrxa6Avky",
+  "server_time": "2026-12-05T17:18:56.986Z",
+  "repo": "bundle:c6e3328e00881756181ac781c50d0ad19ec439af",
+  "commit": "756331a2801431c7b6ac77c4c4a483ea0738a150",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
