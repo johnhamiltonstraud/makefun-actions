@@ -1,0 +1,21 @@
+{
+  "wallet": 6259,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M9N0C-MCH5X-GVWQQ-TFTCC",
+  "submission_id": "01a245d8-70c9-7290-a8de-b579b6a19426",
+  "title": "Novel Lemma",
+  "payout_wallet": "Gf6xjUUfdMSwhU66JQ4YtvGznCfh4CgbaoEpfUG7czcX",
+  "server_time": "2026-12-05T10:55:42.276Z",
+  "repo": "bundle:78faaabc7fa392937a35412673ab3eaf95beec96",
+  "commit": "a9c85e34c09c4178a91440e188cd4aba04f870ac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
