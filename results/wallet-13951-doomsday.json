@@ -1,0 +1,21 @@
+{
+  "wallet": 13951,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PPB6G-R911E-Q1FQ2-66NPC",
+  "submission_id": "01a24526-fe99-76fb-ad9e-7f1a0fe4ef71",
+  "title": "Constant Oscillator",
+  "payout_wallet": "F6hwY72us59Q1D4hmoAKq93TRPQgtHkMYZTGH4UMbAdF",
+  "server_time": "2026-12-05T07:41:53.171Z",
+  "repo": "bundle:c16e9ef2aa7297326c4cb601a349da0933aa7617",
+  "commit": "dc32e2a9a557a6be3b63afcfc815d1ab05baedff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
