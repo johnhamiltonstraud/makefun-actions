@@ -1,0 +1,21 @@
+{
+  "wallet": 13718,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XVDZ7-X810N-CRXSY-PXNM2",
+  "submission_id": "01a24684-c3dc-72d5-801d-8ce913dc0e16",
+  "title": "Luminous Proton",
+  "payout_wallet": "8jJd7htA48BjuaPdEsFNVNZHk3UHfScxtkgDXNpMJ8yQ",
+  "server_time": "2026-12-05T14:03:55.736Z",
+  "repo": "bundle:11bbbdf7a74da16ad8d7788b39376bb1329b6230",
+  "commit": "db77b57f1df8c3281b4482312ebb6fc72741210c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
