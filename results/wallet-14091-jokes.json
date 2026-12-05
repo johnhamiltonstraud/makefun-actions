@@ -1,0 +1,21 @@
+{
+  "wallet": 14091,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3ZNG7-E7PKJ-WKSJ2-BBZQC",
+  "submission_id": "01a2480f-460e-76d9-b656-7bf235cef028",
+  "title": "Deft Aurora",
+  "payout_wallet": "CYcFC8pj4HYrQGa4yWJebY3i8CpKaQvDmyXfUX69rNmV",
+  "server_time": "2026-12-05T21:14:50.243Z",
+  "repo": "bundle:29879f3c7486f8532905c150b2051cc96767e703",
+  "commit": "06625375e1ee58cb3ba000c1c0d03bfd80c12466",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
