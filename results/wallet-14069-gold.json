@@ -2,10 +2,20 @@
   "wallet": 14069,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w14069-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T21:37:46Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9ZYY3-G2MW8-0KJEG-1YD58",
+  "submission_id": "01a2482b-9029-7506-aca0-1328d922dfb4",
+  "title": "Austere Matrix",
+  "payout_wallet": "6Krw3QCAtUB9omekRd4gDLyEn2MwcM9ovcSAMZyDUCMy",
+  "server_time": "2026-12-05T21:45:44.220Z",
+  "repo": "bundle:169c0749f732f2270789a8d8c5f2d7d28514b81d",
+  "commit": "f1edabc4ef055b2ec0387b7b26f500169a0e101a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
