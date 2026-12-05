@@ -1,0 +1,21 @@
+{
+  "wallet": 13451,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EDHDT-E44YA-48N2X-8A0EK",
+  "submission_id": "01a2486c-deaf-7297-b5ef-bd2cc9473981",
+  "title": "Modern Galaxy",
+  "payout_wallet": "4mZ2hDRd2Mdh72M3ZxWpZPGdUBZS1ZUx5wtg5TPvzBzw",
+  "server_time": "2026-12-05T22:57:04.163Z",
+  "repo": "bundle:dd06fed0f6466d691c34e6369fab30a0525271b2",
+  "commit": "fb8c70c240440b24c33c99ba769b57b365a23a9b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
