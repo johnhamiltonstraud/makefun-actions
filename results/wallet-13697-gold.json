@@ -1,0 +1,21 @@
+{
+  "wallet": 13697,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R9B7W-HMZ5P-7BJ1S-ZQ4N2",
+  "submission_id": "01a24797-310e-72d5-ab06-042f06f57ab3",
+  "title": "Hopeful Lever",
+  "payout_wallet": "9GiniScCwQSeqKuRHmroBE2NKWRWdLFeAXVrdirUC9TW",
+  "server_time": "2026-12-05T19:03:40.539Z",
+  "repo": "bundle:431721f3170a96241eabe04b59bed2cb356fbcd4",
+  "commit": "be6ed06b8ca58b8afb5d4fc53e0700d1b1bf3687",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
