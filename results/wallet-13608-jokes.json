@@ -1,0 +1,21 @@
+{
+  "wallet": 13608,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2SSAQ-0NDWH-AEH4D-6Y8SW",
+  "submission_id": "01a247cc-e8f3-71af-8f7e-119c3e73f2f4",
+  "title": "Cogent Crystal",
+  "payout_wallet": "8A8Fh1yFWfmBdFamDd9XPs76NnDbVhsK7at3aHiVzbJ1",
+  "server_time": "2026-12-05T20:02:21.028Z",
+  "repo": "bundle:e40bc27f2288aa171694021ee646e7d2317a96d2",
+  "commit": "45eb8a76be77e00775c09e746716cddac4e7e860",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
