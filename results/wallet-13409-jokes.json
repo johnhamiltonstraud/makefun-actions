@@ -1,0 +1,21 @@
+{
+  "wallet": 13409,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BYY9P-HE0HB-E95TQ-NB0BJ",
+  "submission_id": "01a2487d-dc09-7351-be49-55431e208b9b",
+  "title": "Acute Proton",
+  "payout_wallet": "dw75N8c7wkp3MfLePDUUTGWS9GeT9kiphdVGuK1Kwaf",
+  "server_time": "2026-12-05T23:15:37.584Z",
+  "repo": "bundle:f2ea844e03db50526ff2716dd33eec3c3aa3d54d",
+  "commit": "4c33465849942ee2f10bce252a089b20c944354e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
