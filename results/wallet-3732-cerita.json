@@ -1,0 +1,21 @@
+{
+  "wallet": 3732,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7W569-G00RH-708MA-V82CQ",
+  "submission_id": "01a24685-6b33-71dc-8042-dbff63c729ff",
+  "title": "Merry Forge",
+  "payout_wallet": "2M7fDwZkrvSRq2mDudYkNgNiSfmmmef2r4VmRqkC9HWD",
+  "server_time": "2026-12-05T14:04:38.573Z",
+  "repo": "bundle:377d058c7673b5b4736aa76d66c3af205ebb3ff1",
+  "commit": "7216de1e3630b3dd391d37fd4069783d34549f78",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
