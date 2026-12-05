@@ -1,0 +1,21 @@
+{
+  "wallet": 13732,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B6E8B-7PFH7-91C0B-H9B47",
+  "submission_id": "01a2476f-dfae-7478-8fe1-c21db1ace2c3",
+  "title": "Exact Zenith",
+  "payout_wallet": "ApgA27hcP5hEsnrgmEdSvuwWwEFV5nvKA214QWpXHvLd",
+  "server_time": "2026-12-05T18:20:43.810Z",
+  "repo": "bundle:2f2989902a692257a54f31508b9a004f4d08066b",
+  "commit": "3e20eee0fed04b2fefa30777c80b39938e1e54b2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
