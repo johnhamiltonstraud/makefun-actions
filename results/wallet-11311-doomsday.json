@@ -1,0 +1,21 @@
+{
+  "wallet": 11311,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HY259-M6FN9-6Y4V4-AK7FF",
+  "submission_id": "01a24605-c4ae-735a-bfb3-40bc8aa62ecf",
+  "title": "Civil Sextant",
+  "payout_wallet": "H2jECn4qRtxdV11AXSRrUtGuBuQ6hhfSgjfuoqzp4Jsk",
+  "server_time": "2026-12-05T11:45:12.874Z",
+  "repo": "bundle:ac654e969b5ff8fd4d0c8531085701acb5e1d8f2",
+  "commit": "251715fe1bdccb771cdedb4337b8544be1eb705a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
