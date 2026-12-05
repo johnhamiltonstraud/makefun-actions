@@ -1,0 +1,21 @@
+{
+  "wallet": 13766,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3JD5Q-3PHW5-2YPBE-55Z1Z",
+  "submission_id": "01a24761-0094-75a8-8203-362de19c4920",
+  "title": "Clear Gauge",
+  "payout_wallet": "FT7zCK8sbQhRSprLVdfan8zGFmaqgVuXWe6NPF3arZbF",
+  "server_time": "2026-12-05T18:04:29.198Z",
+  "repo": "bundle:83682df83d6343d26b7ccd00109a70cc1d14c316",
+  "commit": "74e222eb880f7cd2a66ef3475d7f95d41cde7ecd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
