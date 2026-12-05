@@ -1,0 +1,21 @@
+{
+  "wallet": 13955,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-56HFZ-BGKT1-57D2J-H9FYM",
+  "submission_id": "01a244fd-0a11-76c4-9c60-e8019d134c41",
+  "title": "Luminous Apex",
+  "payout_wallet": "6GX6VQuccSrAdKo82FJjT8tg1AqMc9D4CfYdZAj6sxmj",
+  "server_time": "2026-12-05T06:56:03.591Z",
+  "repo": "bundle:d88767992a59bb1d4b4af77ce083ae73d95f989d",
+  "commit": "3fb0a49d4e0666399f58973ca7dc970768dc8f61",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
