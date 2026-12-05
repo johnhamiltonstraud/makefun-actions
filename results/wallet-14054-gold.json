@@ -1,0 +1,21 @@
+{
+  "wallet": 14054,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ENZCA-72TEB-9N16G-7FE69",
+  "submission_id": "01a24834-2798-7508-b84f-219a0a4c2114",
+  "title": "Fair Meridian",
+  "payout_wallet": "ExQUpgQxGQtjCJBR2hw9rYrtigTKXbW6nFeoMfU5VQ1p",
+  "server_time": "2026-12-05T21:55:07.283Z",
+  "repo": "bundle:3b8eac8e5f42f6b155116e8b95cba48af96c9c37",
+  "commit": "2c869ad4028d4824142cbfc04d23c1f51f9f9021",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
