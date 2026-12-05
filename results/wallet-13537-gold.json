@@ -1,0 +1,21 @@
+{
+  "wallet": 13537,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V7X8K-6HGED-4TP94-ZJ3V3",
+  "submission_id": "01a247f2-3d93-7771-aed4-931543f98b0f",
+  "title": "Elegant Ion",
+  "payout_wallet": "Cy3aiweadbpoT3LP7KH45u6NcQTQAUZgWuNwsR7Z5KR1",
+  "server_time": "2026-12-05T20:43:07.532Z",
+  "repo": "bundle:9a80b697a171e3ba8521fc761fcf3ef16e568f8b",
+  "commit": "648d3a959c6cae1a6aea4eae3e03c85b9b71d5ad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
