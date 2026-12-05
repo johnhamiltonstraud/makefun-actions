@@ -1,0 +1,21 @@
+{
+  "wallet": 13880,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QBSYS-T1JKR-RQRMR-RER6N",
+  "submission_id": "01a24717-fbc0-7402-aaaf-81972f079cdc",
+  "title": "Hopeful Pixel",
+  "payout_wallet": "9vY3NeeTmnSM8EC5ZFJxjHQKcrUX9vsk76JRPwMWGR1P",
+  "server_time": "2026-12-05T16:44:43.825Z",
+  "repo": "bundle:0ab376368239ab4a8e5663f6e8b7bcd57800e636",
+  "commit": "681578b9a567fca070a2120141d7315753a688d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
