@@ -1,0 +1,21 @@
+{
+  "wallet": 13602,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N3ZQZ-7MTDQ-T40YE-9Y893",
+  "submission_id": "01a247ce-1c88-758a-8f0e-73304f8cdd36",
+  "title": "Honest Flux",
+  "payout_wallet": "FFgCPgJKTf7wqFE4Hdmpi5u3KgCBuyU65UkjxqtrzMdR",
+  "server_time": "2026-12-05T20:03:39.774Z",
+  "repo": "bundle:4adfe2f403167510d42c399963c43e2d7d47fb28",
+  "commit": "115e3930c6d3dfd3580f860cfef255ab31a98faf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
