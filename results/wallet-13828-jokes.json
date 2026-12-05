@@ -1,0 +1,21 @@
+{
+  "wallet": 13828,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7Q7DA-M1RWF-9QW9D-TEWHE",
+  "submission_id": "01a2472a-de85-77ac-af09-14e324dc7765",
+  "title": "Candid Foundry",
+  "payout_wallet": "6q4agP9bm534HAa6eQmDfTNZvkWLjtyjZtW339Tm2vpx",
+  "server_time": "2026-12-05T17:05:21.532Z",
+  "repo": "bundle:07f8157940cf2f7d487d0e6668582ab7ec17f9b5",
+  "commit": "cff879304d5699ebefea7ec161ff8e49497c3c71",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
