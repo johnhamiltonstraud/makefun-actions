@@ -1,0 +1,21 @@
+{
+  "wallet": 14010,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3RQ3E-M096P-Z96R2-VZZMH",
+  "submission_id": "01a24757-85a5-7408-970f-be86029ecb81",
+  "title": "Limber Lattice",
+  "payout_wallet": "5dthLSj3HWiAPFzfNWin9NY1TqVwo6oxWNo3X1QHAJv6",
+  "server_time": "2026-12-05T17:54:07.903Z",
+  "repo": "bundle:19704b7355d72a83f4a7b8123aaae038e1d1670d",
+  "commit": "1b998f992d6bd53dbaf4023d7043dc3ce36dab70",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
