@@ -1,0 +1,21 @@
+{
+  "wallet": 7138,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9400G-YAA6P-BN5PF-54WH9",
+  "submission_id": "01a245d5-e92d-719a-ab8c-14c42f3e9666",
+  "title": "Ardent Pulse",
+  "payout_wallet": "Buh4DQHdH2upJ3ayb4GMrFFyNjbFTxQRsyKPxmJMWw98",
+  "server_time": "2026-12-05T10:52:56.487Z",
+  "repo": "bundle:c8eb453f532d90eef919e5bd8d1e4edec19febb6",
+  "commit": "dc89d48027724785aa721589c2a0c40b8e5daf9f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
