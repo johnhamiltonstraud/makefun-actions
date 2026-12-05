@@ -1,0 +1,21 @@
+{
+  "wallet": 6564,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BRXZ9-P9WVK-0HB3M-ERWJE",
+  "submission_id": "01a245d7-f931-712d-9525-08471a85aaba",
+  "title": "Placid Oscillator",
+  "payout_wallet": "Cs625uGppf86dH1PteVCuWJofjvJTAMRfxbL5NmLgEmt",
+  "server_time": "2026-12-05T10:55:11.542Z",
+  "repo": "bundle:340407600effb64da91358be29a84d0d896bd3dc",
+  "commit": "80f2936fb9f42f3ec0f72466fe02d30ce5d6e0d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
