@@ -1,0 +1,21 @@
+{
+  "wallet": 13889,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T7FSS-6CFJ9-1EYJK-3WCVS",
+  "submission_id": "01a24714-19e8-7522-a511-00038e624df8",
+  "title": "Ardent Quadrant",
+  "payout_wallet": "4R28SJ3Zm8xZufcbD9iNjXDb7i3WAkBHL5KM15qADu74",
+  "server_time": "2026-12-05T16:40:29.405Z",
+  "repo": "bundle:9c8e0ea8d060b6afc4f07650b070a80fd89056e4",
+  "commit": "33b870af5f163463f5eb3522065221c9f2e88619",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
