@@ -1,0 +1,21 @@
+{
+  "wallet": 13856,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VPTS0-FYT8D-4XYAA-RFT94",
+  "submission_id": "01a24713-0bdf-7275-8cac-770dde8a6256",
+  "title": "Patient Delta",
+  "payout_wallet": "6iP33Ao7CBwdgGVQDFMXDqimFBXTDqN7Jh7UHYVV2RLJ",
+  "server_time": "2026-12-05T16:39:20.274Z",
+  "repo": "bundle:33cb4f0f442873a64cefa24ba6acd35ea9dfdaad",
+  "commit": "c59b0ef6ed673b423356e5fc58001f1cd3cad39b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
