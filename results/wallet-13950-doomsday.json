@@ -1,0 +1,21 @@
+{
+  "wallet": 13950,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8G4B0-H1KQ5-V9T8M-T4X5E",
+  "submission_id": "01a2451f-8892-730f-82d9-09993ae4732a",
+  "title": "Acute Lens",
+  "payout_wallet": "3GRsPVKkXr3z7SUKbDmgFpGhdUJD79NRS9tBfMSV4cPP",
+  "server_time": "2026-12-05T07:33:44.204Z",
+  "repo": "bundle:e73d66843e50aaad8ac450fbf72a6289f51ec050",
+  "commit": "454a14da84e36cd123845f508ec5790c409bc1cc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
