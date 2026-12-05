@@ -1,0 +1,21 @@
+{
+  "wallet": 13815,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E14H3-CEP1T-ZTESX-ZW03X",
+  "submission_id": "01a24732-7b33-718c-bb71-6fa4ba60ddec",
+  "title": "Pure Galaxy",
+  "payout_wallet": "3iY616E1MzjUCqLwaafYAVduevGLfPWYRHAE24Di2X6C",
+  "server_time": "2026-12-05T17:13:40.393Z",
+  "repo": "bundle:4d83402dfb872f796707931db8de9adc06e7aac0",
+  "commit": "bef84cf757a6be867ef346cc7f6dd2c42ed5cb95",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
