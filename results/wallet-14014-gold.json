@@ -1,0 +1,21 @@
+{
+  "wallet": 14014,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N4Z57-SKBTZ-034RG-YEXVH",
+  "submission_id": "01a24851-4d05-7264-be6e-0184563e69a5",
+  "title": "Candid Sphere",
+  "payout_wallet": "AYBrdXUKZDucwFZmpUYKM185BC7p5PkopQaxyok2kSLK",
+  "server_time": "2026-12-05T22:26:57.404Z",
+  "repo": "bundle:5629f94992297e52ca09f4244d26cb0c0fcce0be",
+  "commit": "8ea4fc7e47b815608f05c08b9680224591649822",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
