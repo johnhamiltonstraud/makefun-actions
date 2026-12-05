@@ -1,0 +1,21 @@
+{
+  "wallet": 11771,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AX9YD-JMB1B-CBE8K-KPA3G",
+  "submission_id": "01a24680-1ad4-7427-8baf-844f807d41c3",
+  "title": "Fervent Relay",
+  "payout_wallet": "GMuTCA5ky1YuaakhVAjLrSuvw1hMkuDxrzAjQpazraNH",
+  "server_time": "2026-12-05T13:58:50.313Z",
+  "repo": "bundle:054ab7ac846781d7535b10840f84515c39e65fae",
+  "commit": "8f4bffaad038e8169699e5175c456b03ace8a930",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
