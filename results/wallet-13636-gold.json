@@ -1,0 +1,21 @@
+{
+  "wallet": 13636,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5TG0V-MFFG4-PA0D2-A315P",
+  "submission_id": "01a247b8-c785-7231-8fb6-02b780eb1748",
+  "title": "Native Pixel",
+  "payout_wallet": "Dcwr3hZ1nqdwUbp4mevAegMvZis24RHVrw5CnBAHVc4U",
+  "server_time": "2026-12-05T19:40:21.757Z",
+  "repo": "bundle:2822b79c67cb689071935678910f581e2675639a",
+  "commit": "f3e70ded3bcb5ce3f247046b9e6313f54cd75a99",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
