@@ -1,0 +1,21 @@
+{
+  "wallet": 14083,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FVB9Z-PK3Z2-E2Z7K-40VEQ",
+  "submission_id": "01a24817-662f-775d-b64d-4ce09c7835cb",
+  "title": "Kind Lattice",
+  "payout_wallet": "65hQHKvNCC7KJzF2HwsAauhBP3JqF7EG5dVKd4p1XuwX",
+  "server_time": "2026-12-05T21:23:42.755Z",
+  "repo": "bundle:8b2fae17c054eb0cb902620f71ebb3f7c6a70e14",
+  "commit": "40e1d74c63e018fba5ab8ab6a35ec2fe1270b880",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
