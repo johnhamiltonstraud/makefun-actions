@@ -1,0 +1,21 @@
+{
+  "wallet": 13959,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-902GJ-TXZ4K-S2GQA-Z85ZK",
+  "submission_id": "01a24504-fb72-77a7-8da4-d343de27be0f",
+  "title": "Elegant Nexus",
+  "payout_wallet": "AWpbpYzjL36wXEhP9FAeFBXb8c3zPfAk2AaAmAeHYEdB",
+  "server_time": "2026-12-05T07:04:44.139Z",
+  "repo": "bundle:fc72b4349edfb030f698d96642883d50e34dde5f",
+  "commit": "8ebd90418e2bd1a7adcd949e7178c2dac9cca08a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
