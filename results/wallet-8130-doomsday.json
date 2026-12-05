@@ -1,0 +1,21 @@
+{
+  "wallet": 8130,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1PM1M-DP3NA-9P1CW-2WJT2",
+  "submission_id": "01a2468b-151d-774a-b1a0-dae872838297",
+  "title": "Grand Lantern",
+  "payout_wallet": "EWJtyt7QfxskCN1RkRgQtboVNfgxURQFEYHasdoUTh1m",
+  "server_time": "2026-12-05T14:10:49.700Z",
+  "repo": "bundle:08757a81f5f8d714f0f42ed940cefc66a0980078",
+  "commit": "0be888a49ab9bb6bb5c455b2aba255a66e46ff7c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
