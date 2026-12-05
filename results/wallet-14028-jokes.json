@@ -1,0 +1,21 @@
+{
+  "wallet": 14028,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QK5HW-BP8JR-M0PZM-Q2KW9",
+  "submission_id": "01a2484d-28e9-7280-8b7b-d34bf0871c74",
+  "title": "Open Aurora",
+  "payout_wallet": "56V7FykghnPEasC8YX3XYHkCnfSyzcrfhA4QseTVnTS8",
+  "server_time": "2026-12-05T22:22:26.017Z",
+  "repo": "bundle:6c23970c528919b4e755017565ab85051a4f1fd1",
+  "commit": "2dec9736d8e5285dc048e8587c6d8a49e89fa8f2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
