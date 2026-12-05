@@ -1,0 +1,21 @@
+{
+  "wallet": 13556,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MWH30-PJBP9-WHWA2-A9SSN",
+  "submission_id": "01a247e9-1c4c-75dc-ae93-68394afa1880",
+  "title": "Cardinal Zenith",
+  "payout_wallet": "D8XtQPLpMz1FyQek1Vg8ozwEXH4quiA7htgSDBh8yNVM",
+  "server_time": "2026-12-05T20:33:09.190Z",
+  "repo": "bundle:ba8ea1eb856fd82764289b033be53b4606406b64",
+  "commit": "a215bdfca440a8545490136c17dd4ca359a0f244",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
