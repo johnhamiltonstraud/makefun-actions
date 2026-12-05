@@ -1,0 +1,21 @@
+{
+  "wallet": 13706,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8QQSX-0GD9D-TDNW3-XX5FX",
+  "submission_id": "01a2478b-d2ed-7353-b054-18580c41c569",
+  "title": "Patient Glyph",
+  "payout_wallet": "E1aiCfPL5kUr8pDGQt9fKdjHL5WsgSDMeqnDxLKeEAbb",
+  "server_time": "2026-12-05T18:51:15.556Z",
+  "repo": "bundle:f74723f5c8329462c1262fedf9041d19d105dc7e",
+  "commit": "6dba336bba82532f44576482d26bd4e6be7a0437",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
