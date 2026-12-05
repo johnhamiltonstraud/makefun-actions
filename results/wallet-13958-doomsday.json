@@ -1,0 +1,21 @@
+{
+  "wallet": 13958,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AMWHY-VPT8N-EC687-DW2F5",
+  "submission_id": "01a24521-ffb3-7013-9d5a-1db83cb29dec",
+  "title": "Hopeful Horizon",
+  "payout_wallet": "7JRUWY2jMgyRBaN8XHz1YXnyZEYhUvWiUttN7yyiinH",
+  "server_time": "2026-12-05T07:36:25.770Z",
+  "repo": "bundle:a3f05bd50f2c0feb0d8b9c1daeb65c8b1327aa01",
+  "commit": "178b2c3ac1f875ae0839fd467fe9dcbf2c5621d3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
