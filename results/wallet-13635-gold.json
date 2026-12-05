@@ -1,0 +1,21 @@
+{
+  "wallet": 13635,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EJ6DR-NNKMN-8JYCD-ZF1E7",
+  "submission_id": "01a247bb-edbf-7750-89a4-9a49a6383ad0",
+  "title": "Fresh Sphere",
+  "payout_wallet": "G71A2eFw9u8NbnLQCLUhrnGrntYknbihoxDEmP1h17mc",
+  "server_time": "2026-12-05T19:43:48.151Z",
+  "repo": "bundle:e106890d57ce282eaf4307f46eb67a15cc46e66e",
+  "commit": "dbcb7f87d26665acfc09872c92f1c9a337acb8ce",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
