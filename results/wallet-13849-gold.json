@@ -1,0 +1,21 @@
+{
+  "wallet": 13849,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9DC2H-SZATE-ZS38W-XRVMK",
+  "submission_id": "01a2471e-95af-7345-81f4-8d0583ccfaf1",
+  "title": "Elegant Relay",
+  "payout_wallet": "5PaCWAjdWyaxJeFWqg1UnwgDfQBtnrmJ3gyfNvHvDXRj",
+  "server_time": "2026-12-05T16:51:56.441Z",
+  "repo": "bundle:913078c3f217981c435dbc7cc0d38edf0fce4799",
+  "commit": "f7a6be3dfab0ad03af1cfe33a6c2ba7583dae728",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
