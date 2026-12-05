@@ -1,0 +1,21 @@
+{
+  "wallet": 13946,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PZVJY-M1TRM-87DCJ-H4DJW",
+  "submission_id": "01a24511-11cc-7360-ab87-bf6f4a21a560",
+  "title": "Acute Radius",
+  "payout_wallet": "FLqbA4Z8FxQbFL3msuvRPxGsPqeGeLA6aJ4K6bJdrS6Y",
+  "server_time": "2026-12-05T07:17:56.293Z",
+  "repo": "bundle:5cedc851310c669b22e581bc41c23e3be3a7b7e7",
+  "commit": "037f121a73a9ad33d1e8924cef1e2a33a0498c06",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
