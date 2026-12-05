@@ -1,0 +1,21 @@
+{
+  "wallet": 7808,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZVPPN-B6ADQ-E5N2E-7A9Q5",
+  "submission_id": "01a24684-04ad-7159-8994-ff4544c33e01",
+  "title": "Fervent Lantern",
+  "payout_wallet": "GdYH1QxhiQwK44me4XYk4orYBwhzQFMp4VwoNoabKHkk",
+  "server_time": "2026-12-05T14:03:06.790Z",
+  "repo": "bundle:1b168b207da5d880757125510f4d03b6dad7be8b",
+  "commit": "906e307d5793d75efe6419d06ecb93765fb66c5e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
