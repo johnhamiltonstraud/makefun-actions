@@ -1,0 +1,21 @@
+{
+  "wallet": 12814,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JASYW-SQTRX-C4W67-4BQPY",
+  "submission_id": "01a245ef-7e51-7223-beab-181b7969e664",
+  "title": "Adept Pulse",
+  "payout_wallet": "7uuCmXFZS8CTKhuUZd8U6YJyDVWLQbCy7YX9cTpMPudw",
+  "server_time": "2026-12-05T11:20:53.067Z",
+  "repo": "bundle:5293737c532a0e6729025aec0ca7903cb5782661",
+  "commit": "73604d3aae1fbfebc80f3ca5c1f2c41dd90fddde",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
