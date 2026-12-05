@@ -1,0 +1,21 @@
+{
+  "wallet": 4883,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4KJ8W-TPVQC-JMSCE-VZQP6",
+  "submission_id": "01a245f2-5a2b-71de-91ea-109d93709392",
+  "title": "Limber Pulse",
+  "payout_wallet": "6q3uz9UJzMjRdgGsERv14bJK7Qq2fsuWBkqCfwtv7WEH",
+  "server_time": "2026-12-05T11:24:00.412Z",
+  "repo": "bundle:2bf60f3439fe7fc4215451eed06a66825a126a3b",
+  "commit": "05defcefa64bab13001bc0c8e163b4cc1dd20af6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
