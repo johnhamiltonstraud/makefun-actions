@@ -1,0 +1,21 @@
+{
+  "wallet": 8434,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SC2C1-EZRD6-JD6FS-Z5N44",
+  "submission_id": "01a24683-ad0b-77e6-a295-7e5e39588129",
+  "title": "Kind Corona",
+  "payout_wallet": "2pGhPKovGQLxS2mXbLkmrBwroxKE2GPnuvvjVDVhLuMu",
+  "server_time": "2026-12-05T14:02:44.357Z",
+  "repo": "bundle:c573637391dc625d261aef2c601dbffa4a8485f3",
+  "commit": "91765fd5d2d376eab8242dac9f48438b34d3151e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
