@@ -1,0 +1,21 @@
+{
+  "wallet": 13944,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3BTQD-XE6Y5-HSJZ1-BJWV5",
+  "submission_id": "01a24526-5e7e-7451-9791-940d28e2710e",
+  "title": "Mild Ember",
+  "payout_wallet": "HHcXBQJVadqNLtj68W5dLvzmoScbPRwZw3PeSdvXsyCH",
+  "server_time": "2026-12-05T07:41:12.185Z",
+  "repo": "bundle:c0178a8996d5ea392cf2e49fa65d3e0f3eac14e0",
+  "commit": "efec2d7d608e1815c1c72d1fd7e88f621a22a4cb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
