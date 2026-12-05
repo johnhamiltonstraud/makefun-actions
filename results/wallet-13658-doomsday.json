@@ -1,0 +1,21 @@
+{
+  "wallet": 13658,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NWS03-BNGMC-MXFA9-E0DBM",
+  "submission_id": "01a2468b-431d-7520-9941-fd600cf27cbb",
+  "title": "Blithe Prism",
+  "payout_wallet": "B94byT6azZBs87Yg6nhRffU9VirpRVzdoLKAsqjTpVs3",
+  "server_time": "2026-12-05T14:11:01.528Z",
+  "repo": "bundle:40f75d164b629131f7024975905e044edf6f4d06",
+  "commit": "abd7d3bc095a3cddd0ceb22a5d439497f3cce1e4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
