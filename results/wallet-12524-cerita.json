@@ -1,0 +1,21 @@
+{
+  "wallet": 12524,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GEQNV-5EDNR-MV3YC-N678P",
+  "submission_id": "01a24683-9729-70fb-814b-c2fe13e1f08b",
+  "title": "Modest Foundry",
+  "payout_wallet": "BLh15c8PUSYehhdM3emv9TU3BwfCd6CoD2U2qQuf3ZWh",
+  "server_time": "2026-12-05T14:02:38.707Z",
+  "repo": "bundle:4739738d2d6f849bd5b6a826b475459a2d5b27b3",
+  "commit": "51b3c1265c6aa4a17cf0866b403f29d0264e223c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
