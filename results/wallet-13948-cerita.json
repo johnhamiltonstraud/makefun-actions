@@ -1,0 +1,21 @@
+{
+  "wallet": 13948,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XT7WP-0MKP2-HZJ7P-GRYN8",
+  "submission_id": "01a24514-06b8-74e0-9a66-fdf253f43aa4",
+  "title": "Level Crystal",
+  "payout_wallet": "4Cmijjr2vsvB1ume6Dg7KCAqC1r8qTZ8kvUJ4cJKVvoP",
+  "server_time": "2026-12-05T07:21:10.067Z",
+  "repo": "bundle:89ed3edf64922c9106dfe69042ce9c5f5c1a3b10",
+  "commit": "c6e6e17c113d08473371d12dce608713b4e89356",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
