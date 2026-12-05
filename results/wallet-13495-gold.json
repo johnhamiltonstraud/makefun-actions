@@ -1,0 +1,21 @@
+{
+  "wallet": 13495,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VDX26-4JCQA-ADKKB-4XA3J",
+  "submission_id": "01a24805-238e-7089-9c01-a94d70df00fd",
+  "title": "Azure Nucleus",
+  "payout_wallet": "B79cj3CQnRdq7wmo23wSVgQot1Ghfd6XAfnftiLHrwB1",
+  "server_time": "2026-12-05T21:03:46.055Z",
+  "repo": "bundle:a6b50334eabb7882ec9d858bded2e4c1695b72b6",
+  "commit": "9bc3889ee905b942b076455b9e507bd28f8f69a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
