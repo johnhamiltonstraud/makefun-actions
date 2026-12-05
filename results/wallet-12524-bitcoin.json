@@ -1,0 +1,21 @@
+{
+  "wallet": 12524,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1KYP1-HB4BE-6G87T-BW60Y",
+  "submission_id": "01a24677-8dc5-71df-941f-2ebb0254c360",
+  "title": "Cardinal Proton",
+  "payout_wallet": "BLh15c8PUSYehhdM3emv9TU3BwfCd6CoD2U2qQuf3ZWh",
+  "server_time": "2026-12-05T13:49:29.919Z",
+  "repo": "bundle:a0d543a41bbc63dd47b1899a4b23ecf880285b9c",
+  "commit": "ba42920b70e3bb41667109fa1a269afd1a0ac95f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
