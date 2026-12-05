@@ -1,0 +1,21 @@
+{
+  "wallet": 13507,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0E4AV-8N0VX-9BKTW-AY0XN",
+  "submission_id": "01a247fc-a53c-702a-87bf-063982a6de69",
+  "title": "Modest Magnet",
+  "payout_wallet": "H1Z1zeFq7xA79sa9EAvVqC5QAPxuHwx3f6vWbtr3tzd3",
+  "server_time": "2026-12-05T20:54:29.417Z",
+  "repo": "bundle:9c2266c44de9b48f9ead74972e4b0d72a0f2fa89",
+  "commit": "2783285f43b15b0572cf7bb0d979c7178909f6d2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
