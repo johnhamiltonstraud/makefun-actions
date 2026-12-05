@@ -1,0 +1,21 @@
+{
+  "wallet": 11772,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H9A8B-9RWZS-6M28P-27FBF",
+  "submission_id": "01a2467a-0347-7182-9c76-ab238ec6de58",
+  "title": "Open Equinox",
+  "payout_wallet": "BpjNor3EpgfEjf7t2qemYEfwvNR4fiKWi6u5LrbJD5JA",
+  "server_time": "2026-12-05T13:52:11.074Z",
+  "repo": "bundle:bc7420edc7ae75f14d00c9320cd59b24904c03ae",
+  "commit": "4579178f4cfdafb8d697fc029aef6dd663e13f79",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
