@@ -1,0 +1,21 @@
+{
+  "wallet": 13595,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X8ES4-NHVFW-V1ZPT-AC7R2",
+  "submission_id": "01a247d1-ec52-7551-9016-e889f7835d8b",
+  "title": "Luminous Delta",
+  "payout_wallet": "BFMFYRYkRBdZH86ggbr7EsxQJW69M5L5qHqPfYW6kqW8",
+  "server_time": "2026-12-05T20:07:49.579Z",
+  "repo": "bundle:f8763095a1b6169f88c3b21a40b55e798d956570",
+  "commit": "8e83f7d4ebc2981002a8f7565b78d6d5d398485a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
