@@ -1,0 +1,21 @@
+{
+  "wallet": 13806,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3JN7Q-7DNR9-0JJ6G-S0FTZ",
+  "submission_id": "01a2472f-b22f-7729-8fbc-0dd643418d99",
+  "title": "Agile Node",
+  "payout_wallet": "G8GB7WHiocNhzgCnb1dueBkc9zBBnU9Ze9kxACcSHqBz",
+  "server_time": "2026-12-05T17:10:37.864Z",
+  "repo": "bundle:49320de80b96cfa6ffc74b9fb6d0d14af4f7e909",
+  "commit": "25bb1356268d6dc664d73711945f1da29f4195df",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
