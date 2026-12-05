@@ -1,0 +1,21 @@
+{
+  "wallet": 11887,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FCXQZ-KT69A-8A3V8-7WCQ3",
+  "submission_id": "01a24685-1ac4-702c-bc76-bf484f7daa79",
+  "title": "Modern Parallax",
+  "payout_wallet": "6wQNBZqEWiVZn2UaZa93oe3E7Mem2ZrwBpRNiZdRyCSK",
+  "server_time": "2026-12-05T14:04:17.980Z",
+  "repo": "bundle:2a771cc3ae804f174da71bf89e63ca516c60eac5",
+  "commit": "02ae4bafd4cb38ea60f0831a44f70ca5fa47167f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
