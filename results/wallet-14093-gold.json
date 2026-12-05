@@ -1,0 +1,21 @@
+{
+  "wallet": 14093,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9KNXD-4A2WH-7QEGB-YHDTJ",
+  "submission_id": "01a2480d-38bb-7576-8f8f-675dcaed6c9b",
+  "title": "Frank Echo",
+  "payout_wallet": "8co53Vx2mZ5AUQUM2jcNpDiAAXC42oa7pAf1U7GNt3Qh",
+  "server_time": "2026-12-05T21:12:35.656Z",
+  "repo": "bundle:8ee666e1c273ff3d21696fc9c5765d202cee81f7",
+  "commit": "ec9607dec5f1c63048f1b2d2647bd5d08c59a3fd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
