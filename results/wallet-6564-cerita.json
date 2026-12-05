@@ -1,0 +1,21 @@
+{
+  "wallet": 6564,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DSQ5S-SPQVW-C1W24-8HC38",
+  "submission_id": "01a245f2-09ab-719d-9fd3-473541e366ac",
+  "title": "Incisive Aurora",
+  "payout_wallet": "Cs625uGppf86dH1PteVCuWJofjvJTAMRfxbL5NmLgEmt",
+  "server_time": "2026-12-05T11:23:39.811Z",
+  "repo": "bundle:7e45b11330cd66da0a1dbef990a50a0309082a42",
+  "commit": "5c2835b5f3a4518c94019c097de5021c90d6b8bc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
