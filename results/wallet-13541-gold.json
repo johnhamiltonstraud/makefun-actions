@@ -1,0 +1,21 @@
+{
+  "wallet": 13541,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WQN42-SG17C-R6X48-45WW4",
+  "submission_id": "01a247eb-aca2-70fc-b5b4-bb4c7b78c1b3",
+  "title": "Blithe Filament",
+  "payout_wallet": "7RLcJNACeGxTUTJUTVTaRJ8tYX2AaSLDzB3uZhzqNcA8",
+  "server_time": "2026-12-05T20:35:57.212Z",
+  "repo": "bundle:9503784e5f5a599ded50a85d4402f1d0a6c05911",
+  "commit": "d052ff1671ae03e073765971b54c3d79c0c413b0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
