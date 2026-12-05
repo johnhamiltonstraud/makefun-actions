@@ -2,10 +2,20 @@
   "wallet": 13942,
   "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
   "bounty": "bitcoin",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13942-bitcoin.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T06:12:33Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SDZCX-5X4ZZ-FK2N3-WH743",
+  "submission_id": "01a244f1-6331-7490-85c7-049646464e4d",
+  "title": "Placid Sonar",
+  "payout_wallet": "478g4by7Gwj4SDwz3jhpWB53djNFbyQjM9R8am5FRn4s",
+  "server_time": "2026-12-05T06:43:19.973Z",
+  "repo": "bundle:20193209d9632c59ede37ef99a5dc43b650eefde",
+  "commit": "44bf6e8406357149cd0a08a01c4a4d75a91d8068",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
 }
