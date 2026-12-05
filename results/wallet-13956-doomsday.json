@@ -1,0 +1,21 @@
+{
+  "wallet": 13956,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BVP08-0MD3T-MCXCF-XAT0W",
+  "submission_id": "01a24520-e9f9-72d9-b423-2fc39dd33406",
+  "title": "Blithe Ion",
+  "payout_wallet": "Gofvj6jVS54VVf5Rxmra63C64wwCvRt9GfodgDQFGT2u",
+  "server_time": "2026-12-05T07:35:14.676Z",
+  "repo": "bundle:71ac6cd6052e933da5e87f4b4273ffaaceb73530",
+  "commit": "40cef0a19678d8446f3a84cd2387262c41d34e61",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
