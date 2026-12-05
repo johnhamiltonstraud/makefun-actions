@@ -1,0 +1,21 @@
+{
+  "wallet": 13882,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VZ079-HC4ZE-5Q9PE-SQWXB",
+  "submission_id": "01a24718-b29a-739b-8116-f97641ffe8fc",
+  "title": "Ample Mosaic",
+  "payout_wallet": "3oPHnfuDF3LPtWEUGNrMJpvzB1Kpo9xADwEMf8Bqs7fp",
+  "server_time": "2026-12-05T16:45:30.574Z",
+  "repo": "bundle:24b8ef903b978cd9d217ed0277d82be41da04d52",
+  "commit": "660f410860120f46c55dfeb1ecb6126d433d6b5b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
