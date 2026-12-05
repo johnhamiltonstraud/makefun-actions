@@ -1,0 +1,21 @@
+{
+  "wallet": 13663,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YJY2M-J7DSJ-8ABY8-4RQ9P",
+  "submission_id": "01a247a8-87cd-75a0-b180-ca217c6b38e8",
+  "title": "Acute Zenith",
+  "payout_wallet": "FMYu946iRqMoEhQbJqYqxmewmPesK1Qmqw4VnNfMaWTA",
+  "server_time": "2026-12-05T19:22:36.868Z",
+  "repo": "bundle:f656774461a4c27086d081d713df62b04ba8b923",
+  "commit": "84089387981185ddc13d4200fb8bdaf1faab92fa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
