@@ -1,0 +1,21 @@
+{
+  "wallet": 13581,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A7PY8-QY0PK-FD92Q-MB78M",
+  "submission_id": "01a247da-55bf-7165-87d9-abf23109150e",
+  "title": "Polar Relay",
+  "payout_wallet": "C9pPbkXf5qDijhqryxMjDgKHnA2cXBk2kGsPAu4nagMP",
+  "server_time": "2026-12-05T20:17:00.810Z",
+  "repo": "bundle:6972c97a8411adfa392f6c086210169f5a787392",
+  "commit": "7119d86e49528ce29b14a8e1ccecee4720d32938",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
