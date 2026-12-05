@@ -1,0 +1,21 @@
+{
+  "wallet": 13763,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J248F-ZVGC7-Q71D4-4DAKX",
+  "submission_id": "01a24760-5f30-7492-bb56-be028004d81f",
+  "title": "Fresh Pinnacle",
+  "payout_wallet": "7rUWrQ8BetkXtJXzPcVpjFZQvV5HSQs1EnwvuLxHjVBa",
+  "server_time": "2026-12-05T18:03:47.879Z",
+  "repo": "bundle:266f8a25810dcad981412f197e6aa84ee1caf4bb",
+  "commit": "cdd196cd0d96d82134e7db6897c33011e2a3fb0d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
