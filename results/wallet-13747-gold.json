@@ -1,0 +1,21 @@
+{
+  "wallet": 13747,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FDQ34-C4B51-34TSP-YESHR",
+  "submission_id": "01a2476a-73b5-717b-928f-779493e21561",
+  "title": "Luminous Equinox",
+  "payout_wallet": "CS34uc1tsq3WmU1AU323zFQtrgdtuayifjRQri9qy8Yx",
+  "server_time": "2026-12-05T18:14:48.491Z",
+  "repo": "bundle:12c72a99f2c6e3249129e1db81e41afd97633a9b",
+  "commit": "8563dfd9468290b68467abd3c59f81599be926f8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
