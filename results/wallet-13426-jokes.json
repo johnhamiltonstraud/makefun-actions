@@ -1,0 +1,21 @@
+{
+  "wallet": 13426,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VQP0B-K8N03-2SEHJ-KHQ10",
+  "submission_id": "01a24877-5bd7-7383-b332-b4bf2cb80a86",
+  "title": "Immense Lattice",
+  "payout_wallet": "7dCehSaEeh93k6R6XUe8NAWNb2Z3kRid8y2fNRtZiWCu",
+  "server_time": "2026-12-05T23:08:31.563Z",
+  "repo": "bundle:484d7abbe8225cbe7c7411fc9cac6d0ae874bfe5",
+  "commit": "33e263de203f74a02753264b0c12259f2be572db",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
