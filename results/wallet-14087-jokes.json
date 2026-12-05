@@ -1,0 +1,21 @@
+{
+  "wallet": 14087,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MAQ77-A73XV-K5WEG-KJNJM",
+  "submission_id": "01a24818-6f82-76a9-a70c-d0a43051d9d7",
+  "title": "Lucid Delta",
+  "payout_wallet": "UDQFkLqArpNE8rWvAggiw2NSZ5zq6a9QgHvwX3PMXhR",
+  "server_time": "2026-12-05T21:24:50.683Z",
+  "repo": "bundle:ada5f15a9e05ba65b1aadb09237c44c98d19f5c1",
+  "commit": "f46e0875f8cf4cc3e4a4cc0b60c37c47061f9ad9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
