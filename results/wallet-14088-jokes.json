@@ -1,0 +1,21 @@
+{
+  "wallet": 14088,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B1JEX-0ZV0T-4FK82-CQZNT",
+  "submission_id": "01a24818-c021-70b4-9859-93e50b9f8018",
+  "title": "Ardent Plasma",
+  "payout_wallet": "98fKi5fLRMvkD8PERErJznUE1BLHhzB6f29knXK1vWKQ",
+  "server_time": "2026-12-05T21:25:11.321Z",
+  "repo": "bundle:7c9a315bb409f3cc6fb6bad1d0e0622d1030b42b",
+  "commit": "c131b7cfb8e1be9bb786ac8b071ca1bc2fef0e64",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
