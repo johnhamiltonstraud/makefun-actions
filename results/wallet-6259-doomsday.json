@@ -1,0 +1,21 @@
+{
+  "wallet": 6259,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-11H1B-QGPKP-H8SQ2-4ZSX4",
+  "submission_id": "01a24607-7323-7262-9ed9-c1e66f662b7a",
+  "title": "Mild Signal",
+  "payout_wallet": "Gf6xjUUfdMSwhU66JQ4YtvGznCfh4CgbaoEpfUG7czcX",
+  "server_time": "2026-12-05T11:47:03.058Z",
+  "repo": "bundle:6786e93d92d1c37d620a9c85a0722e07e71649bc",
+  "commit": "9995210b99c54ae044e7cea2ae62dcfbaa203b28",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
