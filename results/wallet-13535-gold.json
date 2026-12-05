@@ -1,0 +1,21 @@
+{
+  "wallet": 13535,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YV26V-26WHZ-YRG6T-C8YJ4",
+  "submission_id": "01a247f0-818f-764a-b187-4f6fd0ca88fa",
+  "title": "Lucid Gauge",
+  "payout_wallet": "8iURA56DY51t9ZojSpBvdF9Dv8LHBRXrSgWKuLudYYEx",
+  "server_time": "2026-12-05T20:41:13.867Z",
+  "repo": "bundle:9003555e4fce9f5d89092e4be9c02170ae56c81c",
+  "commit": "9d6274c212f381bc2cb1eb0a7bb6091476ace043",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
