@@ -1,0 +1,21 @@
+{
+  "wallet": 13617,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DBPPE-018B8-SYBX3-FADYZ",
+  "submission_id": "01a247c1-cf0e-7703-88e4-23ad3e306577",
+  "title": "Kind Horizon",
+  "payout_wallet": "6KQQkLax8qeNAYFLJSCiig5ubjNLoyAF7oc31HAyXiBn",
+  "server_time": "2026-12-05T19:50:13.513Z",
+  "repo": "bundle:634a3a9a9ae228557c5d59ff852fbeedcb7c3ede",
+  "commit": "f03cbdd0d0f1a279f0685254b51ea446e9092768",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
