@@ -1,0 +1,21 @@
+{
+  "wallet": 13956,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6W05D-FBJK6-6V85Y-JRWW9",
+  "submission_id": "01a24513-601c-7663-98ec-f19b23457eaf",
+  "title": "Graceful Parallax",
+  "payout_wallet": "Gofvj6jVS54VVf5Rxmra63C64wwCvRt9GfodgDQFGT2u",
+  "server_time": "2026-12-05T07:20:27.414Z",
+  "repo": "bundle:cdee786d7a6b11ffb357ae3f7fa4f30d7e43dfb4",
+  "commit": "dd66f51ed56ce005336c4d91fc4b27d5cb98842a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
