@@ -1,0 +1,21 @@
+{
+  "wallet": 13861,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7E7J1-ZMYZY-7B5N8-PP0K0",
+  "submission_id": "01a2470e-ffdb-76e7-9259-7d557fbc51b9",
+  "title": "Cardinal Sonar",
+  "payout_wallet": "DhCo41duQeZHgL72ETqjxPLkfDq1PWoi4oLR6nZx8VvU",
+  "server_time": "2026-12-05T16:34:55.051Z",
+  "repo": "bundle:e88bbb24307fd1f45841869b977bdb57fed55709",
+  "commit": "b3a62d05ce16d5211f73d94f453ccf0c71b3fc17",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
