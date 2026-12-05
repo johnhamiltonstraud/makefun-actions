@@ -1,0 +1,21 @@
+{
+  "wallet": 14017,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HC0VD-JWWJ2-QA14Y-J0EBM",
+  "submission_id": "01a2484c-067b-7345-a044-7166d2b24fb5",
+  "title": "Level Lens",
+  "payout_wallet": "3YHNSyFf8P87nBQyAgChXnTxez7KREoTG8VNZkrtXXWP",
+  "server_time": "2026-12-05T22:21:11.665Z",
+  "repo": "bundle:998ea6078c0bf806fb963797989b6440a8606e1e",
+  "commit": "565e2e9893200792484da6125330e21b46898d9d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
