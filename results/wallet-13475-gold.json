@@ -1,0 +1,21 @@
+{
+  "wallet": 13475,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0W9A2-1GM50-HYJFP-8TRA1",
+  "submission_id": "01a24863-f1ee-70e8-9f5c-498c48dca2d6",
+  "title": "Level Lemma",
+  "payout_wallet": "4PcuZ65Dn33QT8N5sUP7sokWFus3YeBwmsaFJtZUK75F",
+  "server_time": "2026-12-05T22:47:19.262Z",
+  "repo": "bundle:eb0dcb4422014b053759c2871a78c8d8e874b0dc",
+  "commit": "6d571471113ea0efe9abfdd3e398f6aea7f89438",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
