@@ -1,0 +1,21 @@
+{
+  "wallet": 13469,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6BC4Z-40H11-P8Y55-GT1XJ",
+  "submission_id": "01a2485c-8fb5-7224-8e7b-64c614c1ef2a",
+  "title": "Fluent Quadrant",
+  "payout_wallet": "8JVw2mwEvppAv56hKLKpNgoLH1EF5VL5civtAVNTaFRR",
+  "server_time": "2026-12-05T22:39:15.360Z",
+  "repo": "bundle:5903ded1d55e4621e94e8a8e87f1674068403508",
+  "commit": "b0abb1240508790966fa91d5e19f7b2b56bcc25c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
