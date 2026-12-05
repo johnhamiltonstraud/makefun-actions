@@ -1,0 +1,21 @@
+{
+  "wallet": 14064,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WYQG1-RFBY0-8G50W-R2A27",
+  "submission_id": "01a2489c-af19-7611-a443-518922bb4782",
+  "title": "Polar Galaxy",
+  "payout_wallet": "8sXqSf4MsFvXyJJKsMJkeciQhfuo17bFfeyHoR2CMHa2",
+  "server_time": "2026-12-05T23:49:17.709Z",
+  "repo": "bundle:f90ee4553cc753f6eb46706cdd7dd3fbb070682a",
+  "commit": "1ba4ce0d2ba3ac64764cc16596f022ec43d7bb7a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
