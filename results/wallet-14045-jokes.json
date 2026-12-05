@@ -1,0 +1,21 @@
+{
+  "wallet": 14045,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z79FC-RZ5N2-ZS2B7-KTA5Y",
+  "submission_id": "01a2483e-617f-739d-991b-96ce8d5d25fb",
+  "title": "Azure Obelisk",
+  "payout_wallet": "qGxtSk2qHaeBWVxHvMuHXMHrN8ULigKc9SktossbWYZ",
+  "server_time": "2026-12-05T22:06:17.463Z",
+  "repo": "bundle:9d4be06c2121fa5b9327d41f99d5a2319810c0f4",
+  "commit": "0f8e5754c7dff732efb5ea77d2869911658865de",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
