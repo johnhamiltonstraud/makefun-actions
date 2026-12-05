@@ -1,0 +1,21 @@
+{
+  "wallet": 13510,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SXNFQ-4YGH5-NRMVJ-QFVHT",
+  "submission_id": "01a247f9-af4f-7428-9713-4926aa7cb5bb",
+  "title": "Latent Photon",
+  "payout_wallet": "3ZZWix3mPgu3WqF322yYkH65RpmMzFxbBCZ9AXdTbCDJ",
+  "server_time": "2026-12-05T20:51:15.399Z",
+  "repo": "bundle:dec16bdd79fc1006f233bc0a290036a39a73281f",
+  "commit": "8ad245aa8c977a7dbb1b141c3cd97c38807adf0b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
