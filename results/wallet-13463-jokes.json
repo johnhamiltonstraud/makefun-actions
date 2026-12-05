@@ -1,0 +1,21 @@
+{
+  "wallet": 13463,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-15AFR-7N7JK-AM9TQ-MP1J7",
+  "submission_id": "01a24861-daaa-76e3-9039-d0d00265158f",
+  "title": "Level Helix",
+  "payout_wallet": "2q8t2GbS3bSJuLdKWgkaY2efeZ6RmD9uiNXKxGwqbuvx",
+  "server_time": "2026-12-05T22:45:02.242Z",
+  "repo": "bundle:1f1a5da0eded7ec45e183dbc8336cd9ab5fd7c7b",
+  "commit": "dc5287918f809df8cafd255a8808a956e5964110",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
