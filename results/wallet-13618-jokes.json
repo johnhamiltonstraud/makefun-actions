@@ -1,0 +1,21 @@
+{
+  "wallet": 13618,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JT3RY-3Z2D5-RE18B-V3T9D",
+  "submission_id": "01a247c0-ab16-7040-8525-68bbeb53b91e",
+  "title": "Bold Plasma",
+  "payout_wallet": "7BADUSroMx1jWki9RZVunKvhzWnPbkdzr8k9HNFdXUXi",
+  "server_time": "2026-12-05T19:48:58.768Z",
+  "repo": "bundle:670ce7caf3bac9fd3213bde2a14e36e2e9d3e8c0",
+  "commit": "43450f91331fddc25c0489e25cc333f7505bde73",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
