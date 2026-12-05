@@ -1,0 +1,21 @@
+{
+  "wallet": 13680,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y9BHZ-25V1P-249KR-5K5RX",
+  "submission_id": "01a247a4-9d2a-7725-97cf-3fdd7e185352",
+  "title": "Candid Pinnacle",
+  "payout_wallet": "848bjo7Vj2r9igAxiaQ1uUMWp6uHftdEG9DuR6qeWwgs",
+  "server_time": "2026-12-05T19:18:20.185Z",
+  "repo": "bundle:906366232545245dbbc0d8bd20d785caaab75fbb",
+  "commit": "a9b9e1d2362bf49d601bccf3fff59c1bb340f0c0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
