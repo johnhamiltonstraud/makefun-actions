@@ -1,0 +1,21 @@
+{
+  "wallet": 14075,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RBWYT-FNSH8-R666J-T50V4",
+  "submission_id": "01a2481a-ed9e-7020-a6a3-df4cce88773b",
+  "title": "Poised Zenith",
+  "payout_wallet": "89k1ySXkUUajLCTvPdZks2oC1RuFnUsaR4QmZcboeyHt",
+  "server_time": "2026-12-05T21:27:34.030Z",
+  "repo": "bundle:5cbc52dcdf474ce5e30719de01135ba487e7d777",
+  "commit": "52b5854828f53996318181ce05ab53a3923ae3ac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
