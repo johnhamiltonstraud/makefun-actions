@@ -1,0 +1,21 @@
+{
+  "wallet": 14015,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3ZDPB-G43TR-69GNE-E32BJ",
+  "submission_id": "01a2484c-2b8b-7162-9fa1-b226e172ce95",
+  "title": "Oceanic Signal",
+  "payout_wallet": "47wQYm7R6vnuBXYNydiuPssRUyWpaJNg8UyDk4s14Qe8",
+  "server_time": "2026-12-05T22:21:21.079Z",
+  "repo": "bundle:fb6dc8dbc77f061ce2d5eafeec52760bddb9187f",
+  "commit": "5af1b07d48a98fdb331b294d0cabfd2a798930f9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
