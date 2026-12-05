@@ -1,0 +1,21 @@
+{
+  "wallet": 13832,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZND2E-STT94-ACADJ-BS911",
+  "submission_id": "01a2472b-fced-7003-92ac-eec8b807056f",
+  "title": "Bold Relay",
+  "payout_wallet": "96MSxEngpE3SiRBCqwyMCQ8MrtBKfBKiztvFu58htien",
+  "server_time": "2026-12-05T17:06:34.846Z",
+  "repo": "bundle:a37955ab30f5c8cb8aa372ae7526c724f11e1831",
+  "commit": "87d0f4229ac400fabd889e589edbd366f985434b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
