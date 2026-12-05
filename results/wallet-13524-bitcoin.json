@@ -1,0 +1,21 @@
+{
+  "wallet": 13524,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5ZE5D-BDGRY-CXFT5-0XJAK",
+  "submission_id": "01a2467d-e7db-721b-a2a6-0b1178bf4e96",
+  "title": "Fresh Prism",
+  "payout_wallet": "E4b5xf4ixeqDFvEYSit3TiVsB18oC4XGV9Soq8mhXFG",
+  "server_time": "2026-12-05T13:56:26.194Z",
+  "repo": "bundle:a6de2293b117bd363ca0188ee40a5e479f8fa08d",
+  "commit": "29d3121a191cbce2ff9398fcf2850f00669bd0e1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
