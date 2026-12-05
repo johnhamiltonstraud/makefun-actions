@@ -1,0 +1,21 @@
+{
+  "wallet": 13954,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-32Y5S-MYRF6-XVZF4-KJXNN",
+  "submission_id": "01a244fc-c40a-7580-a292-370bba5e1b87",
+  "title": "Incisive Obelisk",
+  "payout_wallet": "9rdkMCQbqA7q14HX1aRDe7nRwMMp2LmWmZBxbGRCqgfF",
+  "server_time": "2026-12-05T06:55:45.666Z",
+  "repo": "bundle:f355d53819a142e410fe91e85d1e8ec98e37ad9e",
+  "commit": "86060bbc61e1bb01e6179b266293ad23ee8f879b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
