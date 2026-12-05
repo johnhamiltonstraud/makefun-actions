@@ -1,0 +1,21 @@
+{
+  "wallet": 14011,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RR8Z6-WBWNF-7K6CB-8K2P0",
+  "submission_id": "01a24851-7d86-7482-96af-2f1651ce2fd5",
+  "title": "Polar Apex",
+  "payout_wallet": "jQSuoRe2vuCwhGsFD7NqYyh4AUWKuSDpux22asyiPkL",
+  "server_time": "2026-12-05T22:27:09.822Z",
+  "repo": "bundle:ecddffaf2c0e8bea38e48008b1211e0bd45e4c41",
+  "commit": "8dc55d87a91137fb60a6b4d0ed1f4faa97fb96fe",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
