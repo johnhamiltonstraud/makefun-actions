@@ -1,0 +1,21 @@
+{
+  "wallet": 14032,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RW32M-Z07Q3-AJ24F-T38CA",
+  "submission_id": "01a2484c-cb21-7270-9bdc-c7b0def53126",
+  "title": "Neutral Filament",
+  "payout_wallet": "Fq72uZziDzfJMeeFcSsmSC7RYDmrECQtqJhoi1NJM5tF",
+  "server_time": "2026-12-05T22:22:02.005Z",
+  "repo": "bundle:ec83c87cd65545f6238a9b1394a6ad152f5b912a",
+  "commit": "0c55885bd79ebd5fb90da86b12a95ba5ff08d5b8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
