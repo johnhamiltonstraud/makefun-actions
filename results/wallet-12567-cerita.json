@@ -1,0 +1,21 @@
+{
+  "wallet": 12567,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4ACTY-2W0VR-R8SC9-FZG29",
+  "submission_id": "01a24686-80f8-72b5-b0d7-4f21644cfec3",
+  "title": "Plain Codex",
+  "payout_wallet": "9iQJmYsvbskV6DrEcF1Zhqtp6QZa3ff9sjff59z8LnLS",
+  "server_time": "2026-12-05T14:05:49.680Z",
+  "repo": "bundle:cd99016268f2365a6965f0413fea696aa5a11291",
+  "commit": "7df7817335e391d2a89687dceeb3e233b190c467",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
