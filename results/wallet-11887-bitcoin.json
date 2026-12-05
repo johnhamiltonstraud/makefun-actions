@@ -1,0 +1,21 @@
+{
+  "wallet": 11887,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-20T4S-MGK72-AJVEQ-EYSJD",
+  "submission_id": "01a2467e-ac4f-770a-a8de-ddd0c5fcf165",
+  "title": "Onward Proton",
+  "payout_wallet": "6wQNBZqEWiVZn2UaZa93oe3E7Mem2ZrwBpRNiZdRyCSK",
+  "server_time": "2026-12-05T13:57:16.491Z",
+  "repo": "bundle:3fde74356219c5d8f7bf10869ba531b07c2d824a",
+  "commit": "e409f46eda5974f9544eeaf123f0004ec46ee78f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
