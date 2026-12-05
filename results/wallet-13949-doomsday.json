@@ -1,0 +1,21 @@
+{
+  "wallet": 13949,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8P033-4NDJH-0P144-R5PJ3",
+  "submission_id": "01a24552-3a14-7360-b82d-67ccd6cfec38",
+  "title": "Elegant Matrix",
+  "payout_wallet": "HxTur8vmh7NgkwQUF2iFsD9NjUeCsHgc2tbDaAN1YwHi",
+  "server_time": "2026-12-05T08:29:06.444Z",
+  "repo": "bundle:950c6c6a8fcff9e7e4c26372cdac47492b57628c",
+  "commit": "fcdaf30c505964800f88894e0e6e612677292386",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
