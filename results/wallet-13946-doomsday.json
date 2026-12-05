@@ -1,0 +1,21 @@
+{
+  "wallet": 13946,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PZ7ZZ-F2J97-R3ZMJ-6R88B",
+  "submission_id": "01a2451e-1f46-7128-bce4-d91951588fa9",
+  "title": "Plain Apex",
+  "payout_wallet": "FLqbA4Z8FxQbFL3msuvRPxGsPqeGeLA6aJ4K6bJdrS6Y",
+  "server_time": "2026-12-05T07:32:11.712Z",
+  "repo": "bundle:f6b13709302998e683ea29334820ce60fa92fdaf",
+  "commit": "ca089dc08a47eaa536f84a9b3154417eebc63835",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
