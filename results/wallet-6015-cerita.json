@@ -1,0 +1,21 @@
+{
+  "wallet": 6015,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DVYY6-9W7HQ-GNKNQ-8WXPC",
+  "submission_id": "01a245f2-5639-7682-afa8-c585c225b227",
+  "title": "Modern Nova",
+  "payout_wallet": "8LBgR2MhByWthwshrxr1chNiRS5xpzma6TDyiXthSspr",
+  "server_time": "2026-12-05T11:23:59.412Z",
+  "repo": "bundle:754a7cc182f2072e01180f7536fd03a72198fe11",
+  "commit": "71a1ab52a934c710d5d558fa68f9da28af3b9dde",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
