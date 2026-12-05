@@ -1,0 +1,21 @@
+{
+  "wallet": 13824,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-80RBD-SQNYZ-TQ39Z-8YX4S",
+  "submission_id": "01a24733-f992-7057-ac4e-e10b6e53056c",
+  "title": "Polar Meridian",
+  "payout_wallet": "EChY5bepukzqXvJ7GRx6ujnTiPhXLYnTQkzBYYyoNukt",
+  "server_time": "2026-12-05T17:15:18.260Z",
+  "repo": "bundle:4f44007b566a4d34fd4cd79c67b02691f3300233",
+  "commit": "a5fb85cdb2d47ee78a789adc1fc1d40b3751cb95",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
