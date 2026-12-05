@@ -1,0 +1,21 @@
+{
+  "wallet": 13765,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AXN6S-4H577-TMFX1-38G7C",
+  "submission_id": "01a24760-2894-737b-baed-a56955394736",
+  "title": "Cosmic Atlas",
+  "payout_wallet": "AM7JRafXV4y8mWWq5jjVZMrxt3Qh228sghC2muZTTPgr",
+  "server_time": "2026-12-05T18:03:33.901Z",
+  "repo": "bundle:b20cd97f5c0b275bab098d57f658c88bd9ce67a1",
+  "commit": "bda4176f01a1f2210d0fe6963049d1e3777eedad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
