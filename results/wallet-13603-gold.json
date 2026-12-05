@@ -1,0 +1,21 @@
+{
+  "wallet": 13603,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NEWFK-PGZHJ-DEEN7-CB3B8",
+  "submission_id": "01a247cb-c47b-73f3-9976-e8561fdbae09",
+  "title": "Boreal Mosaic",
+  "payout_wallet": "2gxaACiFcSG7Jkm6anQa5jSTjFJ7YEshh8CdoovHBMGP",
+  "server_time": "2026-12-05T20:01:06.122Z",
+  "repo": "bundle:2e9b4a0d4065aba93964ec1614b7024d529af106",
+  "commit": "5329fd6918f8acdc1b33c4309a19f236287c8946",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
