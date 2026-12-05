@@ -1,0 +1,21 @@
+{
+  "wallet": 13836,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-81AMG-EX5PV-7DB6T-92S27",
+  "submission_id": "01a2471f-3521-73bf-be74-431d770d7c84",
+  "title": "Constant Quill",
+  "payout_wallet": "8Y68zC5ATC5RTuehKA68wwKzHnR9DKgaVhyVqijDtXqQ",
+  "server_time": "2026-12-05T16:52:37.265Z",
+  "repo": "bundle:ee4098e9e9edb6c4162b2ba927844b9887f32a4b",
+  "commit": "ada09958ddc29c9eb9dc6b76057a9d73a703ef33",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
