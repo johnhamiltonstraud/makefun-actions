@@ -1,0 +1,21 @@
+{
+  "wallet": 14049,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FYR47-KPHXZ-ZBFEN-D6FC3",
+  "submission_id": "01a2483c-ddf8-725a-9ce6-98ca83b6136c",
+  "title": "Hopeful Horizon",
+  "payout_wallet": "6zknAKcSubPEssDF9k6eKL1G7a3QdY6k4nCg8dRySWLk",
+  "server_time": "2026-12-05T22:04:38.255Z",
+  "repo": "bundle:e60c0505faa6eac873df80f3b28b92d8e337d3ba",
+  "commit": "f8e213f4ef88f936d104c030d602b711380d2679",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
