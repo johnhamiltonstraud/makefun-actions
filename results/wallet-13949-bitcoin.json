@@ -1,0 +1,21 @@
+{
+  "wallet": 13949,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2FBRW-9RBYQ-5SN9X-4Z239",
+  "submission_id": "01a244fb-a948-768b-87a4-5fdbdd9baf3c",
+  "title": "Firm Obelisk",
+  "payout_wallet": "HxTur8vmh7NgkwQUF2iFsD9NjUeCsHgc2tbDaAN1YwHi",
+  "server_time": "2026-12-05T06:54:33.280Z",
+  "repo": "bundle:682332c5a793b502bea9916835c25f0512fb991c",
+  "commit": "bc7f02caa9fe0d767d6406a14a6ccf812d12cdbb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
