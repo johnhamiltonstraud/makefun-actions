@@ -1,0 +1,21 @@
+{
+  "wallet": 13807,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TQST9-0WAWJ-733FF-MF80X",
+  "submission_id": "01a2472c-13d4-714e-85db-8c4d182831bb",
+  "title": "Luminous Crystal",
+  "payout_wallet": "CiY8Sx9wAZPpBEpn6tGwTTU3UgsxCquEsvBdRe337yfh",
+  "server_time": "2026-12-05T17:06:40.714Z",
+  "repo": "bundle:78ea87c0fb1e1818acffc34502be95575befd033",
+  "commit": "7a685a606ef65c24662a124b8be69f0422dda314",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
