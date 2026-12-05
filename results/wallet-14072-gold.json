@@ -1,0 +1,21 @@
+{
+  "wallet": 14072,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TXQ7Z-VQBCX-FJM9W-7VF15",
+  "submission_id": "01a2481c-049f-728a-9d36-be9507806aea",
+  "title": "Limber Lattice",
+  "payout_wallet": "3CDvQeXgYgqvdG2VVyfK2kjode1Fh2mFykFjEarSARd5",
+  "server_time": "2026-12-05T21:28:45.463Z",
+  "repo": "bundle:4a4864e0bfa94f20d33800f59a524ab9372d6b49",
+  "commit": "0dcda108308b969e0aeb3c7242de33b351fdc9ab",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
