@@ -1,0 +1,21 @@
+{
+  "wallet": 14059,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E2R60-S04FT-VN8FV-PXY7M",
+  "submission_id": "01a248a5-591c-7192-b92a-892d0e4e68e4",
+  "title": "Native Signal",
+  "payout_wallet": "GojCqdLUB5DW6Wh3tpZJsXmSjH112vw4gGK6xf88FUv5",
+  "server_time": "2026-12-05T23:58:45.522Z",
+  "repo": "bundle:45dd29f68cbc7a2d0713590940fa31c0183ddbb5",
+  "commit": "1b69027a6f70dcaa58a460c699303a071b08a71b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
