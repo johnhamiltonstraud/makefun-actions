@@ -1,0 +1,21 @@
+{
+  "wallet": 14084,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DRQPJ-FTM0S-X1MM4-EA75V",
+  "submission_id": "01a24818-d282-759d-ad70-1f7570ad6e99",
+  "title": "Fair Matrix",
+  "payout_wallet": "BJjQJnnhwLXCTWHJqfxVPoqXEpA5z6TRhtKWo3duv8ft",
+  "server_time": "2026-12-05T21:25:16.025Z",
+  "repo": "bundle:62ad8fac896dbb736fe4d85b2a9538c2aaeb9bcd",
+  "commit": "66b1becedc6ef25f2b0a4f1fba3c7c79af68c870",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
