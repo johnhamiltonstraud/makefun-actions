@@ -1,0 +1,21 @@
+{
+  "wallet": 13642,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A3B30-80AE5-GR150-H5YWT",
+  "submission_id": "01a247b4-6cc0-729d-ae53-db185308f775",
+  "title": "Lucid Prism",
+  "payout_wallet": "6BR4Dn8Jstr4hyd6qkXw5yY2YmiUPFPiAaTDvqinzin7",
+  "server_time": "2026-12-05T19:35:36.370Z",
+  "repo": "bundle:dc43a64526a78a077f506c3aca2ccee4e7dba070",
+  "commit": "977c3fb8297963d7d67a0db98310bebfb28f4bc9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
