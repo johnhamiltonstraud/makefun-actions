@@ -1,0 +1,21 @@
+{
+  "wallet": 13883,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BZMW9-49F8S-BZH7H-P3F88",
+  "submission_id": "01a24717-628a-75c0-b02b-879666c1336f",
+  "title": "Lucid Sphere",
+  "payout_wallet": "Dana6fkaqhscQwWkTuLbaBUe5vLk22GMjp4DmEBhnpWL",
+  "server_time": "2026-12-05T16:44:04.611Z",
+  "repo": "bundle:74f9de13cfbd33e77ee546cef47916b575ffabd5",
+  "commit": "a39e49db0304d7912983c9bda03ea19fb63e42b3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
