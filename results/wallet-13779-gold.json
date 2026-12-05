@@ -2,10 +2,20 @@
   "wallet": 13779,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13779-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T17:31:14Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DJ83B-T480H-826HJ-GE7GS",
+  "submission_id": "01a2474b-ce06-7677-91e6-7a960433bb10",
+  "title": "Constant Prism",
+  "payout_wallet": "2dgdg8DG64v7AeZQQWfHitaSCdPBHEwQbs6dNxMcwyaC",
+  "server_time": "2026-12-05T17:41:19.999Z",
+  "repo": "bundle:f1de2508155cfd4a188af673ac6512abe82c6389",
+  "commit": "afff15dee35d99aa72a29cc553bec94ba87471ae",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
