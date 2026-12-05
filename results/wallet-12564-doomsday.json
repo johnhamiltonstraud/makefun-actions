@@ -1,0 +1,21 @@
+{
+  "wallet": 12564,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9PZ6M-791JK-NDR5K-4AJGK",
+  "submission_id": "01a2468c-17d5-74a3-9614-40d23edf4acd",
+  "title": "Candid Palette",
+  "payout_wallet": "4fWxwibWAjqrFY8sB7rX4dQnkNGqcRzyT4MMSbcwuLVm",
+  "server_time": "2026-12-05T14:11:55.984Z",
+  "repo": "bundle:53bda0c9344623f72a91d404ee76e37e086fb2fb",
+  "commit": "0bc39e9c609689d31dfce8c9e592035dbc11c352",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
