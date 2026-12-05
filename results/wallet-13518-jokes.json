@@ -1,0 +1,21 @@
+{
+  "wallet": 13518,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GZ7P4-9NWAB-ZTKKG-92JF1",
+  "submission_id": "01a247fe-35fa-7236-82e2-a9fe4d3beec3",
+  "title": "Elegant Pinnacle",
+  "payout_wallet": "BDDny8VtkDaSzhx79xSHPmWq8YvsQNfXMrgmLmLkE8rq",
+  "server_time": "2026-12-05T20:56:12.020Z",
+  "repo": "bundle:445281df57b519cd7cd5146c17cfa7acf8e2a344",
+  "commit": "07c05c6c801dcf06b669e55dcd81f904aabd5e50",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
