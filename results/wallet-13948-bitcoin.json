@@ -1,0 +1,21 @@
+{
+  "wallet": 13948,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8KY2T-YZM11-HNV66-E4V28",
+  "submission_id": "01a244f7-6e88-706b-ba64-6f15be9b9d14",
+  "title": "Ample Ion",
+  "payout_wallet": "4Cmijjr2vsvB1ume6Dg7KCAqC1r8qTZ8kvUJ4cJKVvoP",
+  "server_time": "2026-12-05T06:49:56.100Z",
+  "repo": "bundle:5b3cedc45cef658a1beda9a6918525a85bdc812f",
+  "commit": "74ab4ec2fa891950eaf093c67c631b3ecd714185",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
