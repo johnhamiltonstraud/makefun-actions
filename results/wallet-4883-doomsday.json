@@ -1,0 +1,21 @@
+{
+  "wallet": 4883,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R0YBW-5DXVB-T7ZB5-MGQXE",
+  "submission_id": "01a24608-bd63-7244-a9d4-9742a708f96f",
+  "title": "Graceful Zenith",
+  "payout_wallet": "6q3uz9UJzMjRdgGsERv14bJK7Qq2fsuWBkqCfwtv7WEH",
+  "server_time": "2026-12-05T11:48:27.613Z",
+  "repo": "bundle:3b22374406a28e83485e5ec38a8e62b140f2225b",
+  "commit": "a2674e4b292912f701a8569a77c1b8d071f908af",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
