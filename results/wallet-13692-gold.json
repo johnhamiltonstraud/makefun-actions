@@ -1,0 +1,21 @@
+{
+  "wallet": 13692,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1SBDK-8NPAN-EN61T-JJJXG",
+  "submission_id": "01a2479b-ecf5-75bb-b935-3e8a9a5df113",
+  "title": "Frank Cipher",
+  "payout_wallet": "EpJL7LMYpEeBdWuNuXeyHKtabJHtj2VH2sWTYSGg82h5",
+  "server_time": "2026-12-05T19:08:50.798Z",
+  "repo": "bundle:05cbf340fb7c29f9933a348674f957777ba02b54",
+  "commit": "81a19b5f38bf758b5a56a61ac59fc7bdabb23998",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
