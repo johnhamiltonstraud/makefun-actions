@@ -1,0 +1,21 @@
+{
+  "wallet": 14089,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JKN9G-T1D7G-8NSBB-NZ0RW",
+  "submission_id": "01a2480d-29e8-75a6-8321-36cf8d2e071b",
+  "title": "Austere Lantern",
+  "payout_wallet": "HEuTM8YQLAPXkYzdDC3AkkpwhXaattBVPXgmSA1BZscv",
+  "server_time": "2026-12-05T21:12:31.965Z",
+  "repo": "bundle:e6ab30f02b6e2298c66822835fa3ce244026c948",
+  "commit": "9f4960c2798490e3ecd543d7826431a86d2bfb32",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
