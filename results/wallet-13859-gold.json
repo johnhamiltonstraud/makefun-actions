@@ -1,0 +1,21 @@
+{
+  "wallet": 13859,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DP4SX-V00G7-RSCTR-SWCR3",
+  "submission_id": "01a24711-84c1-7004-8418-1227485c22fb",
+  "title": "Marine Nexus",
+  "payout_wallet": "FF4et2kCaPhVfxxosgyoXos5hKTGvf9WRAEeE7oqc1d",
+  "server_time": "2026-12-05T16:37:40.155Z",
+  "repo": "bundle:8398c326b4fa5a9b2382c0551d9b7f387a1a8854",
+  "commit": "a8833853bd94b4c3dede8c23513521e9036e0b66",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
