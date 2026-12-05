@@ -1,0 +1,21 @@
+{
+  "wallet": 13503,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NFYGV-169TD-WPCZE-WVZH1",
+  "submission_id": "01a247fd-9b92-7508-8250-07711c50ac00",
+  "title": "Patient Crystal",
+  "payout_wallet": "3cxVJMGBhRw1Mc1vYw9ciBB7upXZpRuEYm4kvW4wcBam",
+  "server_time": "2026-12-05T20:55:32.482Z",
+  "repo": "bundle:033fb87f8304e443286ed203b321c04168cf5053",
+  "commit": "38ee732123a98b576ffa91cd3f7c564b299efcac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
