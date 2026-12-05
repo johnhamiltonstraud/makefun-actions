@@ -1,0 +1,21 @@
+{
+  "wallet": 7332,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VQNNG-QBNQG-1MWRB-BE03V",
+  "submission_id": "01a245f1-1bad-70df-a0b1-7ddfefa2c386",
+  "title": "Plain Aurora",
+  "payout_wallet": "Gb3kYKGKtWFQAEPLfCnVXCVjFUsVonRF1X2F13W14nmb",
+  "server_time": "2026-12-05T11:22:38.888Z",
+  "repo": "bundle:b6571ef895fceec3e092cf9c396504ded6201982",
+  "commit": "81b64755168b6897e4556092b23ec3ee9bc86317",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
