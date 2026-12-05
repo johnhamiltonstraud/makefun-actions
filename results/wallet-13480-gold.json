@@ -1,0 +1,21 @@
+{
+  "wallet": 13480,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BBKPX-K0Y6E-69KBY-C8ZR2",
+  "submission_id": "01a24864-6f2e-7219-ae3d-cf0234903f6c",
+  "title": "Cardinal Proton",
+  "payout_wallet": "7nYiHq8aLiD4gYJSthcTrCiut49f4CVLiKu6bywK3jWB",
+  "server_time": "2026-12-05T22:47:51.331Z",
+  "repo": "bundle:9ef4a0b8259d682c2be28e841ca37e86248fbdb5",
+  "commit": "828205775d31d1baf3dd852b2638a361485acea4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
