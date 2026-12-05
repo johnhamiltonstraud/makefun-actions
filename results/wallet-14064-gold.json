@@ -1,0 +1,21 @@
+{
+  "wallet": 14064,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3T9X0-5952T-YK15W-3TKKK",
+  "submission_id": "01a2482a-5216-7548-af32-34d900a4f2dc",
+  "title": "Hale Zenith",
+  "payout_wallet": "8sXqSf4MsFvXyJJKsMJkeciQhfuo17bFfeyHoR2CMHa2",
+  "server_time": "2026-12-05T21:44:22.783Z",
+  "repo": "bundle:1826fb08aa3bb74bdf0d4303ab218d999e5897a8",
+  "commit": "5c3274efce8f74563fccae6a0ebfd0ef83ccfb98",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
