@@ -1,0 +1,21 @@
+{
+  "wallet": 13808,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2ER6A-7K4BR-F3YF3-SJPZW",
+  "submission_id": "01a2472e-adbf-73ce-be83-2639f32442ed",
+  "title": "Fervent Pixel",
+  "payout_wallet": "G5bWv9j7ES8FfbAgKu4bNtaBqBzPNK5eMK4Fpsc6tTd1",
+  "server_time": "2026-12-05T17:09:31.192Z",
+  "repo": "bundle:9d188fa14a214cbf08402bd97637b36464b09502",
+  "commit": "87194373d26c7bd69a2da0a5c55edbdd7f6d089a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
