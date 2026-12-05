@@ -1,0 +1,21 @@
+{
+  "wallet": 13958,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4C8G9-D1GTQ-6ZC44-GB49C",
+  "submission_id": "01a24513-780d-7719-b346-37a1fc265f32",
+  "title": "Latent Gauge",
+  "payout_wallet": "7JRUWY2jMgyRBaN8XHz1YXnyZEYhUvWiUttN7yyiinH",
+  "server_time": "2026-12-05T07:20:33.544Z",
+  "repo": "bundle:d42df98697350c89bf704b4e83d17d4bcbd795ad",
+  "commit": "d70dce6b5182264e81aa3337586e67e061bfd076",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
