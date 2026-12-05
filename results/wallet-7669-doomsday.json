@@ -1,0 +1,21 @@
+{
+  "wallet": 7669,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PZ4K2-3FAD2-JVRRW-9G185",
+  "submission_id": "01a24606-3317-7089-9cc2-034dac2f3353",
+  "title": "Merry Photon",
+  "payout_wallet": "Es8qMr8yBWDcEiiV3LJDNaKxSG2vE8kqRcoMy7JPw31t",
+  "server_time": "2026-12-05T11:45:41.138Z",
+  "repo": "bundle:45718f88c91bea862cb090fec43cb7efeb3560b5",
+  "commit": "fe1442fb39277857d7edb3a35539c4cd9dede599",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
