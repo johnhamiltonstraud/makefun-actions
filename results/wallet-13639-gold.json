@@ -1,0 +1,21 @@
+{
+  "wallet": 13639,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HYQ2K-WA84Q-MDGYJ-Z2CD4",
+  "submission_id": "01a247b4-f9f9-75f7-96c8-0a7db6993004",
+  "title": "Fleet Ember",
+  "payout_wallet": "cpENDB8RHgjvnTQXkwScupC2teWgNzwBzfhw8P3bHwY",
+  "server_time": "2026-12-05T19:36:12.532Z",
+  "repo": "bundle:f02edfa4bad554f6483f5c59272b5cbcc9363581",
+  "commit": "59c5619cf2291f6225bad7685af008a197939b2c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
