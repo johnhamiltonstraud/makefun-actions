@@ -1,0 +1,21 @@
+{
+  "wallet": 13780,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2CDKC-83G60-52NMS-XGMCG",
+  "submission_id": "01a2473d-e262-7336-a639-b610d6bd540d",
+  "title": "Fleet Flux",
+  "payout_wallet": "ADWmytGdPtg8YR7mY9wUU8mvTV72Dg5WVK21F94NhpE1",
+  "server_time": "2026-12-05T17:26:07.709Z",
+  "repo": "bundle:079f8b452b9eeb88804345b05ab82eb0ee442e4b",
+  "commit": "d0cf0a2fc3ae360fbf50b3ff3f062bb47507ba4b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
