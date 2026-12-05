@@ -1,0 +1,21 @@
+{
+  "wallet": 8035,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-27QH1-0K1ZT-6M307-VAGSQ",
+  "submission_id": "01a245f4-1320-7713-8de0-2a8ddd28a26b",
+  "title": "Blithe Flux",
+  "payout_wallet": "3Nmp7iVpUzSBM7GhVjV4MYCiUKC6LbhmcWpLB9FCzM81",
+  "server_time": "2026-12-05T11:25:53.306Z",
+  "repo": "bundle:4bc2e3a9dd2c0cef5e43b47fd909f4f1c7fbf444",
+  "commit": "08ce1c6cac0532898f2cb27c8a49d676baa7bf26",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
