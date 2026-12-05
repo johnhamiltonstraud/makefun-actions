@@ -1,0 +1,21 @@
+{
+  "wallet": 13948,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2TVN5-Z06Y2-93S4S-G0EZ3",
+  "submission_id": "01a2451e-e7e9-7320-8b0b-72fda8f366b9",
+  "title": "Poised Vector",
+  "payout_wallet": "4Cmijjr2vsvB1ume6Dg7KCAqC1r8qTZ8kvUJ4cJKVvoP",
+  "server_time": "2026-12-05T07:33:03.074Z",
+  "repo": "bundle:9a8d446cfb8af79e8564366f2b25e26d926898d4",
+  "commit": "35d82d8c48a62398926137c91cb728e0eeb90d84",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
