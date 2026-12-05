@@ -1,0 +1,21 @@
+{
+  "wallet": 13904,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MS8G0-11SGB-FA05G-ERVTW",
+  "submission_id": "01a24707-f274-7209-be84-0283e36fc661",
+  "title": "Azure Matrix",
+  "payout_wallet": "7JGAPVDvkEwNFC5x3pBHjGTbnUnsVJL8RV2g8yJCJmkR",
+  "server_time": "2026-12-05T16:27:12.841Z",
+  "repo": "bundle:950cb8250e74e02ca7053a14cc4a421845c93271",
+  "commit": "771e671ba12219a672178e0789fb3c1ddd7a1f92",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
