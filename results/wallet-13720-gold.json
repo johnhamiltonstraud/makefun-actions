@@ -1,0 +1,21 @@
+{
+  "wallet": 13720,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PMPZE-2WCPX-0CB5E-50DMR",
+  "submission_id": "01a24780-58de-7168-ab99-242ecdb14bca",
+  "title": "Ardent Sphere",
+  "payout_wallet": "7gdovL9vk6jyMUpwG2iFR79Ci5ScXyRQNvnhR8Eap89E",
+  "server_time": "2026-12-05T18:38:43.411Z",
+  "repo": "bundle:3b3f30ad59750973c8286495e0dfb750aef843ac",
+  "commit": "92f75dad4b5cdebde9bc3dfb450bda632139059a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
