@@ -1,0 +1,21 @@
+{
+  "wallet": 13956,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-54XX1-4Q0PZ-XQ57D-40HZY",
+  "submission_id": "01a24504-92e9-7086-be4e-976f2e4df756",
+  "title": "Blithe Quill",
+  "payout_wallet": "Gofvj6jVS54VVf5Rxmra63C64wwCvRt9GfodgDQFGT2u",
+  "server_time": "2026-12-05T07:04:17.378Z",
+  "repo": "bundle:5bcd941c7d4cc4fe3762924e06fc6bc7f707c29c",
+  "commit": "d359e1e50f3c3a7d091cb8339a059f9c4b3433fc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
