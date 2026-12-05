@@ -1,0 +1,21 @@
+{
+  "wallet": 13629,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HB9H2-H79N9-CC3MD-DJPNA",
+  "submission_id": "01a247bf-864e-7712-8e30-f56f63de83b3",
+  "title": "Neat Pixel",
+  "payout_wallet": "7xbhy54GSvdn6ythcDtbpZMD72LPX4t2dJRFVAbCm4vE",
+  "server_time": "2026-12-05T19:47:43.812Z",
+  "repo": "bundle:1d475e01b14d37ebc14fa00130d3d8b5e50fab33",
+  "commit": "1ce930cfef73be61748b35f2896608c018b2d427",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
