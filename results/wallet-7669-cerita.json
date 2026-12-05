@@ -1,0 +1,21 @@
+{
+  "wallet": 7669,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3K7BQ-GD2DF-6BAZJ-N687Z",
+  "submission_id": "01a245f4-eaa9-77f8-8652-ca2361d2cab8",
+  "title": "Onward Cipher",
+  "payout_wallet": "Es8qMr8yBWDcEiiV3LJDNaKxSG2vE8kqRcoMy7JPw31t",
+  "server_time": "2026-12-05T11:26:48.482Z",
+  "repo": "bundle:75208ed0c289b1268f8afe800e9cc82291a379a5",
+  "commit": "1098ffbece27328988d8e0f7139c48ffad876181",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
