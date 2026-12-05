@@ -1,0 +1,21 @@
+{
+  "wallet": 14063,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YRQ6Y-7SZYT-T78J1-3G8Y7",
+  "submission_id": "01a2482b-553b-7466-814b-2e76842fc40c",
+  "title": "Deft Kernel",
+  "payout_wallet": "BjTiApub2GnQMmF3MS44ppqMk1uRoyUxHY9ZaHhT8Fm5",
+  "server_time": "2026-12-05T21:45:28.892Z",
+  "repo": "bundle:4a2495d99335675d036443efd32737da5b7d2e8e",
+  "commit": "cdaadd1fd3cc9a1fc3ddc46d324f3e1ce9aa7b3b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
