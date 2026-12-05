@@ -1,0 +1,21 @@
+{
+  "wallet": 13681,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z7T9Z-KXTTK-2QDP6-E0RWF",
+  "submission_id": "01a247a4-7f12-7555-8547-3ececf1c5b45",
+  "title": "Modern Resonator",
+  "payout_wallet": "6cFa4CAR9kF8KHairgfuuxYuX1iHDiw4JMRG7cm8yjQ6",
+  "server_time": "2026-12-05T19:18:12.492Z",
+  "repo": "bundle:e85c723f655959fde33c268efb132af67e319682",
+  "commit": "931d16677b51079cb856e965e8887cc2dff50cc7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
