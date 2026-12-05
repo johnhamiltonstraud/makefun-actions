@@ -1,0 +1,21 @@
+{
+  "wallet": 13505,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q2YHK-7S4QK-Q9SR8-4NSQ6",
+  "submission_id": "01a247fd-1887-727a-bb6e-056d5c533e2d",
+  "title": "Novel Nexus",
+  "payout_wallet": "4CWSwzbn9qr3gnj6ZJegf642h1TBCtSBcXH1NKZDsfQU",
+  "server_time": "2026-12-05T20:54:58.940Z",
+  "repo": "bundle:e863156f368e79a4d305e0de59f0481449d72bd8",
+  "commit": "cb71589dc1afbaf1ba3c18b25ebf56fc08c82b02",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
