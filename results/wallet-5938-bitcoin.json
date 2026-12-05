@@ -1,0 +1,21 @@
+{
+  "wallet": 5938,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2RW07-Z1GCR-SSZSP-RTV8X",
+  "submission_id": "01a245d6-a588-75b6-a7fe-7d56ff552e72",
+  "title": "Novel Foundry",
+  "payout_wallet": "3hxGDFXtngTshNtTvGpHc6NP3erBfVFnPuGmZAFHNZhV",
+  "server_time": "2026-12-05T10:53:44.707Z",
+  "repo": "bundle:2eab2c31829509fba9e2e2d6d5822aff64df90ba",
+  "commit": "f2e7110e75fd8404a080d2a960a61917348c94ca",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
