@@ -1,0 +1,21 @@
+{
+  "wallet": 13898,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YW95F-VXMTD-VH84Y-C5NGG",
+  "submission_id": "01a2470e-c9c8-752b-9cfc-f42667eb0a96",
+  "title": "Grand Oscillator",
+  "payout_wallet": "44FcJiiWWxArBW5XXpbsGdu7nMNGaumySGyYRmu9qE1i",
+  "server_time": "2026-12-05T16:34:41.215Z",
+  "repo": "bundle:a039639064575ba462cb6fe143a240b82220f071",
+  "commit": "0a69b581f680afe2423d1e7a85c982ff263971cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
