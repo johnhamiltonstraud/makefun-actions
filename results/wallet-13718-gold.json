@@ -1,0 +1,21 @@
+{
+  "wallet": 13718,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S5G23-EQH82-ANA4E-1TZA6",
+  "submission_id": "01a24780-316f-704e-8530-e913b8b17b0b",
+  "title": "Poised Relay",
+  "payout_wallet": "8jJd7htA48BjuaPdEsFNVNZHk3UHfScxtkgDXNpMJ8yQ",
+  "server_time": "2026-12-05T18:38:33.310Z",
+  "repo": "bundle:80e570f028957c37af6c3078d17aae899303415b",
+  "commit": "2a7c82433ebb77d131b4087729d914b2512b937e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
