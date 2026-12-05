@@ -1,0 +1,21 @@
+{
+  "wallet": 13401,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VP87Z-3FXA5-WYB6P-WRFJ2",
+  "submission_id": "01a24882-6541-738e-8276-bd66a5568bc3",
+  "title": "Hale Glyph",
+  "payout_wallet": "F5Nbqz2igF1nSaCu5vqsMMYgfh1MUfj7TJspVTpHDEEt",
+  "server_time": "2026-12-05T23:20:34.871Z",
+  "repo": "bundle:96f8b0c6bbb24d8fd3a2458a9af551dbe5e986c8",
+  "commit": "03ea0b509b03b72ec9181bbf34aac341a80cb64b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
