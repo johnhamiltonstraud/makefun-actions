@@ -1,0 +1,21 @@
+{
+  "wallet": 14039,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BXDDS-CVPDC-DQCXS-HGM0P",
+  "submission_id": "01a24847-81cf-70bb-803f-11345ed1a46f",
+  "title": "Firm Matrix",
+  "payout_wallet": "HxLitw3wK7wuNg1WMc3fMguq6vNxEci7p2SSKugmcHUK",
+  "server_time": "2026-12-05T22:16:15.560Z",
+  "repo": "bundle:8e8072baee58745c7e0e42d5fee969dcc2f97676",
+  "commit": "8153949f3691daafd099e713b6144109bbb4745e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
