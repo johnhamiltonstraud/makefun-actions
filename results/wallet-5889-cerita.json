@@ -1,0 +1,21 @@
+{
+  "wallet": 5889,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YWQPN-9Q2JF-4WS26-18VR1",
+  "submission_id": "01a245f1-d3ad-7639-9c94-22b989f7bc2b",
+  "title": "Elegant Gauge",
+  "payout_wallet": "3PUUAUZV7ATw78SHBN4HGrkb7WHYRYG8ahvN8iUrtsXn",
+  "server_time": "2026-12-05T11:23:25.991Z",
+  "repo": "bundle:a2069ae5e8ea2edfa6a60790b25bab52ec38d9b9",
+  "commit": "bf2617402f4ea28b0c0de3dddfc27540001ecf18",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
