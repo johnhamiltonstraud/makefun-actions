@@ -1,0 +1,21 @@
+{
+  "wallet": 13855,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BNQH8-G9FCF-GSX45-JZEAG",
+  "submission_id": "01a24712-9e4b-779a-b334-c16a50420627",
+  "title": "Placid Plasma",
+  "payout_wallet": "4JJnff6xDe6SYNBnki5ATbWNJ3tUZYdnJpq92aEvL2Un",
+  "server_time": "2026-12-05T16:38:52.224Z",
+  "repo": "bundle:0ac7a6f8962e51f387ef7641746e98689ef7079f",
+  "commit": "8cbaf9982bd6d0cb4c93a43bc279dde7fdeaa228",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
