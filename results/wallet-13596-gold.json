@@ -1,0 +1,21 @@
+{
+  "wallet": 13596,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AGRGR-RG7EM-TJBR7-FNDD6",
+  "submission_id": "01a247d1-c2cb-7502-a5bc-4e3b4b388fe6",
+  "title": "Lucid Mosaic",
+  "payout_wallet": "5bw8NY5vhMQMZv5vtQTjQge6UstqfgLZMRcDmMK1zX9A",
+  "server_time": "2026-12-05T20:07:38.948Z",
+  "repo": "bundle:9ff8786aac86ebd5e1b61bd6b6a70b273ef4c895",
+  "commit": "0e8ddc2b390a3eadd04c05248f3fb01423492358",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
