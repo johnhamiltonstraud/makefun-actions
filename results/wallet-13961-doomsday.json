@@ -1,0 +1,21 @@
+{
+  "wallet": 13961,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FGQDC-TCYXV-TR48K-PDSQ1",
+  "submission_id": "01a24523-e812-75cb-a074-616a4fb5eda5",
+  "title": "Kind Pixel",
+  "payout_wallet": "2ZmRbkLq6pksiaaSh1ZF6abvT2x9L7vNAkXB2MZK3PPt",
+  "server_time": "2026-12-05T07:38:30.795Z",
+  "repo": "bundle:63f00dde84e4d4b894b0853b34246485e30b337a",
+  "commit": "422d6eb42a937a5f079ef8775a3dc5e7bbc05333",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
