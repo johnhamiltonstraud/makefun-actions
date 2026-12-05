@@ -1,0 +1,21 @@
+{
+  "wallet": 14022,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-521FP-0R78K-P3KEW-2NSND",
+  "submission_id": "01a24847-13c3-743b-a998-aa4a663307dc",
+  "title": "Neutral Prism",
+  "payout_wallet": "9VNPEt4SuYK685K8P7jPpRS7iBUs28MBYXX2BF5kv4P9",
+  "server_time": "2026-12-05T22:15:47.384Z",
+  "repo": "bundle:7922ccff417c90fa283fb4bbc6772909858f2c10",
+  "commit": "400ea858f803abfd5dbfb6a452dbc1854b1359e5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
