@@ -2,10 +2,20 @@
   "wallet": 13944,
   "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
   "bounty": "bitcoin",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13944-bitcoin.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T06:15:15Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K9KCH-FHTCM-N5P5G-36DT7",
+  "submission_id": "01a244e7-a7b4-71c9-8c6c-f450fdda8c3b",
+  "title": "Ample Gradient",
+  "payout_wallet": "HHcXBQJVadqNLtj68W5dLvzmoScbPRwZw3PeSdvXsyCH",
+  "server_time": "2026-12-05T06:32:42.150Z",
+  "repo": "bundle:e10b142d191972953f27540830fea5feea370c0a",
+  "commit": "c3012d41f3da542ec3504e2fa403e061c9f0d7ad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
 }
