@@ -1,0 +1,21 @@
+{
+  "wallet": 13769,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M7A01-KXRYS-8160Q-KWYFS",
+  "submission_id": "01a2475b-2a76-7738-94aa-95978d031e22",
+  "title": "Deft Plinth",
+  "payout_wallet": "3kYFCv5MWYBA5YhwQUsmK552bLR5yxct1sKFuYKng41d",
+  "server_time": "2026-12-05T17:58:06.705Z",
+  "repo": "bundle:fb4402ea0c184d4eab028a09cea59cd7a1b64633",
+  "commit": "bfe447811ea8dff84140d3b01195f9c1d2f0fb41",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
