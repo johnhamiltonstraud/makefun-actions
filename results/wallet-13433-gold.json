@@ -1,0 +1,21 @@
+{
+  "wallet": 13433,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SVRE9-8FMNH-7PX8T-B57C5",
+  "submission_id": "01a24883-bb7f-730d-896d-d3844219d626",
+  "title": "Prime Ion",
+  "payout_wallet": "FbUQzP7xqCTqaaZ1SARndEBLBGfbqnPFbPp1ihpvjAf6",
+  "server_time": "2026-12-05T23:22:02.486Z",
+  "repo": "bundle:4bd883c761128797b589da8f4a1677884adc3461",
+  "commit": "65f330c55cc336105cd2c2fa83d41de1f1845aa2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
