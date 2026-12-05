@@ -1,0 +1,21 @@
+{
+  "wallet": 5889,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9J6CF-H2Z4J-8YE6S-8G5KA",
+  "submission_id": "01a24608-885e-7378-974e-f29174f93523",
+  "title": "Modern Mirror",
+  "payout_wallet": "3PUUAUZV7ATw78SHBN4HGrkb7WHYRYG8ahvN8iUrtsXn",
+  "server_time": "2026-12-05T11:48:14.030Z",
+  "repo": "bundle:07487d072fd2165dcf8d5ad8a509b596c1e1ea81",
+  "commit": "3735672ae0ce113ffb7468e84ef88b45223976e0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
