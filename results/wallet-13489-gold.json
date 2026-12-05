@@ -1,0 +1,21 @@
+{
+  "wallet": 13489,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V2NS5-9PXT2-Y5KD7-WDP7R",
+  "submission_id": "01a24859-4668-77d2-9ebb-3432d24772e9",
+  "title": "Novel Magnet",
+  "payout_wallet": "2CcoDuRscZp5DnUJfTdYFYRg6GDdBDDfsaEXj5VLjd9w",
+  "server_time": "2026-12-05T22:35:39.998Z",
+  "repo": "bundle:a09a9505f871b85b357f60945759c521ce8d66f4",
+  "commit": "6fb644bd54f47bb75177064d674823ddacbed2b3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
