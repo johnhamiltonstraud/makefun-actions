@@ -1,0 +1,21 @@
+{
+  "wallet": 13662,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZRW07-4W5Q6-6S6D4-9NK20",
+  "submission_id": "01a2468b-348c-74fd-8117-36dd31b3a89e",
+  "title": "Agile Pendulum",
+  "payout_wallet": "6wsMKK98fH2zBKf9hHHnSUKFBzHuc7vWryJBnqbLrpQs",
+  "server_time": "2026-12-05T14:10:57.798Z",
+  "repo": "bundle:3a6b8924bb290387650f63b44cbc1f39bb644280",
+  "commit": "1fcfdcf37eea046929e5c6c2a9c914db3ae403a3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
