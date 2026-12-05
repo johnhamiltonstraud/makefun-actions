@@ -1,0 +1,21 @@
+{
+  "wallet": 13776,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HXP7N-Z2VDH-XM30S-A62VW",
+  "submission_id": "01a2475e-01ad-70ef-b497-2bdf2c96cc48",
+  "title": "Level Plasma",
+  "payout_wallet": "GLSd9HiMt2D9bVMjLdGNpXU1DonPHiEpiM1dKnhEyVBQ",
+  "server_time": "2026-12-05T18:01:12.869Z",
+  "repo": "bundle:b0f8b06427ee0319204633117816ab30ee179ee9",
+  "commit": "2adc10dba826d7e8c758e152aa51cdf462e46bbf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
