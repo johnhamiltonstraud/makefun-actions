@@ -1,0 +1,21 @@
+{
+  "wallet": 13742,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BCT68-JMX14-XK847-S7CCG",
+  "submission_id": "01a24769-cba9-71a0-acf2-8a0dddf08ae4",
+  "title": "Candid Proton",
+  "payout_wallet": "FhdsFwAGfPccnS2cTmcRgK2aV4rAuCo6uzWsiuMyd3m3",
+  "server_time": "2026-12-05T18:14:05.476Z",
+  "repo": "bundle:75aab3f669ebb016ea1ba8502695581179568d30",
+  "commit": "57b7a4bf47487a08f574dc3b6e836a1fad530b14",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
