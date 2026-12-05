@@ -1,0 +1,21 @@
+{
+  "wallet": 13604,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0D533-NPTQ4-EFSER-Z9A31",
+  "submission_id": "01a247cc-efeb-708a-b9aa-9746f37ef372",
+  "title": "Kind Lens",
+  "payout_wallet": "SJkPb64vHrzwE7HausqKFuVNS44QjAPnXZNqW3mZdPZ",
+  "server_time": "2026-12-05T20:02:22.808Z",
+  "repo": "bundle:6359d58613df4e3222cfe09ec576ff7f3856c5b5",
+  "commit": "6cd6d3ca92068d2e0ebd35d5ed1f7a8ceb45034d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
