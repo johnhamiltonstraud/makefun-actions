@@ -1,0 +1,21 @@
+{
+  "wallet": 14092,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MDZ97-404JS-97555-WM2DK",
+  "submission_id": "01a2480c-4fc7-72fc-9bd9-ad2f902f861b",
+  "title": "Patient Eclipse",
+  "payout_wallet": "2g6U4cmoeUquVxt1F1SuJKZMW1g4V6KcSJegehZKJQuR",
+  "server_time": "2026-12-05T21:11:36.126Z",
+  "repo": "bundle:b10582f9677edd6fd8f3d3f75492329788affe84",
+  "commit": "0f89767efe69b2d1581d27a37cb52eb073637869",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
