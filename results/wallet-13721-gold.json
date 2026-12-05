@@ -1,0 +1,21 @@
+{
+  "wallet": 13721,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6E0A4-BWDSY-S6M03-Y0NMP",
+  "submission_id": "01a24780-6c07-74b0-b5dc-10c3736bc949",
+  "title": "Ideal Delta",
+  "payout_wallet": "5zy7cui3fjXRHcLxkKcXnu6gwXdDtZZJRG6bHvJxffQA",
+  "server_time": "2026-12-05T18:38:48.321Z",
+  "repo": "bundle:9f1ebafaf3462d9680add5e0a01e338c41a43fee",
+  "commit": "11be674a7695deb55f65586ea337c76a09f519d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
