@@ -1,0 +1,21 @@
+{
+  "wallet": 11772,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KS9SQ-V1Q5F-THE6J-R4TXQ",
+  "submission_id": "01a24684-2bdf-7262-b55b-6c570a91ded2",
+  "title": "Boreal Lens",
+  "payout_wallet": "BpjNor3EpgfEjf7t2qemYEfwvNR4fiKWi6u5LrbJD5JA",
+  "server_time": "2026-12-05T14:03:16.825Z",
+  "repo": "bundle:2103baa8543758897c2a1dc0a0bde277877ed439",
+  "commit": "e9f9bca4d6476935b2124df6aec5faf4475d98ef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
