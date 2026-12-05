@@ -1,0 +1,21 @@
+{
+  "wallet": 13653,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5C2YW-0JY5S-ZPFVR-PJJFK",
+  "submission_id": "01a247b3-3728-7399-9a70-00da5d477b1c",
+  "title": "Hale Lever",
+  "payout_wallet": "CrAz3pWHe35LxVPtguQmVK1eHH6M8uSSxCHxkHDR8EGR",
+  "server_time": "2026-12-05T19:34:17.111Z",
+  "repo": "bundle:1ed7936e7ff059c463badb453c3d9f00408d34c6",
+  "commit": "5239b67a26eda96e14542fae8f10a33a615c6e27",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
