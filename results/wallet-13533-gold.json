@@ -1,0 +1,21 @@
+{
+  "wallet": 13533,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AJ8YD-3GT35-CE0KQ-5VXK8",
+  "submission_id": "01a247f0-5e1a-7568-adc1-0236a03d1547",
+  "title": "Fluent Meridian",
+  "payout_wallet": "V2YtcqeaD1j4nXvCVJA9Pc8WMA9pWhvQWsCtkw3uZkv",
+  "server_time": "2026-12-05T20:41:04.788Z",
+  "repo": "bundle:cc0b5d2185ddb6b7bdc904c76a10db45628e1d53",
+  "commit": "bfc65833d4be5f0be28805d1130883e0d45e3c8d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
