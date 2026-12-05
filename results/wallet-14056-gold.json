@@ -1,0 +1,21 @@
+{
+  "wallet": 14056,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X8T7G-5YKEK-2WTJM-TNVGK",
+  "submission_id": "01a24830-21f6-771f-a4e3-1da859a745fa",
+  "title": "Polar Pinnacle",
+  "payout_wallet": "AuDM2kGdNmy9G1SeBQaGaCDB9tmS5Jj7L4Ccv25FeHd4",
+  "server_time": "2026-12-05T21:50:43.692Z",
+  "repo": "bundle:6f072c35bb86ad3ee818a7d26d90fe948a8837b3",
+  "commit": "023c32df76ac4e17d32e6629f641265d3e460e8c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
