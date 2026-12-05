@@ -1,0 +1,21 @@
+{
+  "wallet": 8551,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KVNS8-XFGWP-7PKYR-QHG91",
+  "submission_id": "01a24606-0643-71b6-bdaf-6af27ffa5aa3",
+  "title": "Placid Lens",
+  "payout_wallet": "EAPuVfnCBwnMPUtYthN6cPSFshHzEJbMhMFsa4GtCDyW",
+  "server_time": "2026-12-05T11:45:29.662Z",
+  "repo": "bundle:68216b78c45e133a9b7f638d16b17b2906cf231c",
+  "commit": "e68ef392d57a6c69a8bf99318e604d11c52031f0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
