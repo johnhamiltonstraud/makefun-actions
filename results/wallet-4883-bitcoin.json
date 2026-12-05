@@ -1,0 +1,21 @@
+{
+  "wallet": 4883,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VB1M5-MMSWM-H2PMZ-W79Y6",
+  "submission_id": "01a245d6-93ad-7764-a4c4-2a8bdee71a78",
+  "title": "Native Horizon",
+  "payout_wallet": "6q3uz9UJzMjRdgGsERv14bJK7Qq2fsuWBkqCfwtv7WEH",
+  "server_time": "2026-12-05T10:53:40.133Z",
+  "repo": "bundle:6720cfc28c91dcc5c2da94b7a296828965e56be6",
+  "commit": "f73813d478786bfec67bfe48d37f0e640e59ec1b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
