@@ -1,0 +1,21 @@
+{
+  "wallet": 13713,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WVF13-KYV70-FAMTR-2C15H",
+  "submission_id": "01a2478b-f544-716f-8309-c171ead290da",
+  "title": "Boreal Lever",
+  "payout_wallet": "7cWb4yEjjsE4XmCtpJWR1DkwepsaDqTF7jBueWgjSCpQ",
+  "server_time": "2026-12-05T18:51:24.351Z",
+  "repo": "bundle:1eb64c76f0ee46b7b7185ba33168ef888af6e7d0",
+  "commit": "878ee2c2944413358510fcebe57185006b3b8066",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
