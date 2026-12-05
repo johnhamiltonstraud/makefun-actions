@@ -1,0 +1,21 @@
+{
+  "wallet": 13811,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WT3NW-1QECE-T5Z8H-NK2JW",
+  "submission_id": "01a24737-9f20-7179-9e2e-241a3a318443",
+  "title": "Mindful Equinox",
+  "payout_wallet": "Et5xw9dh4UUS7MN7tdFcyWCmqYe2yHdjryQEYLYY4dy8",
+  "server_time": "2026-12-05T17:19:17.273Z",
+  "repo": "bundle:d4cd4194dc0d63919cef80f2253241b30ec59d86",
+  "commit": "5b5f7629879df2acd8ba233a26b244b31def05ba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
