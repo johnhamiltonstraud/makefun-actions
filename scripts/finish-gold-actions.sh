@@ -46,7 +46,7 @@ with tempfile.TemporaryDirectory() as t:
     if bounty == "gold":
         assert 1 <= nchars <= 140, f"gold chars {nchars} (must be 1-140)"
         assert "\n" not in text, "gold entry must be a single line"
-        assert text.startswith("Gold,") or text.startswith("Bitcoin,"), "gold entry must name its pick (Gold or Bitcoin)"
+        assert "Gold" in text or "Bitcoin" in text, "gold entry must name its pick (Gold or Bitcoin)"
     else:
         raise SystemExit(f"unknown bounty {bounty!r}")
     print(f"VALIDATE OK sha256={hashlib.sha256(da).hexdigest()} chars={nchars} bounty={bounty}")

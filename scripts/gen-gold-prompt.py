@@ -30,7 +30,7 @@ limits = {"gold": 140}
 assert 1 <= len(entry) <= limits[a.bounty], f"entry {len(entry)} chars exceeds {a.bounty} gate {limits[a.bounty]}"
 assert entry == entry.strip(), "entry has leading/trailing whitespace"
 assert "\n" not in entry, "entry must be a single line"
-assert entry.startswith("Gold,") or entry.startswith("Bitcoin,"), "entry must name its pick"
+assert "Gold" in entry or "Bitcoin" in entry, "entry must name its pick (Gold or Bitcoin)"
 
 text = open(a.template, encoding="utf-8").read()
 tokens = [

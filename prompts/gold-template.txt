@@ -21,6 +21,6 @@ SPEED (builds are timed — do not dawdle): Write main.py in TWO steps, no short
 
 QUALITY GATES (do all of these before finishing):
 1. Run main.py twice into separate output dirs, compare sha256 — must be identical.
-2. Check entry.txt: 1-140 characters, a single line, starts with "Gold," or "Bitcoin,", no trailing newline. Nothing else in the file.
+2. Check entry.txt: 1-140 characters, a single line, names its pick (Gold or Bitcoin) clearly, no trailing newline. Nothing else in the file.
 3. REVISION RULE (mandatory): the Step 2 edit above IS your revision — the final main.py MUST take its final content from 2 or more write/edit messages. A file written once and never revised FAILS the kit check (thinking_revised). If you have made only 1 write/edit call to main.py so far, you MUST make another genuine edit before finishing.
 4. README.md: one short paragraph describing the entry (the Gold-or-Bitcoin pick and its reasoning) and how to run (python3 main.py).
