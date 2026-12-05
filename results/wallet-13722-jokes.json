@@ -1,0 +1,21 @@
+{
+  "wallet": 13722,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6RGP4-WHJHE-EC4ZM-YN7JQ",
+  "submission_id": "01a24781-4dd4-748a-90fe-df4ae4b160cb",
+  "title": "Cosmic Pinnacle",
+  "payout_wallet": "9Q7B2MGF2Zaz7dTDLca5E74hXS6WxncNtXkshmQnUrHG",
+  "server_time": "2026-12-05T18:39:46.121Z",
+  "repo": "bundle:26ba21eb77eeaf1a49720eac89a997fafa2b38bc",
+  "commit": "77b67b130521dca8f482d785803bcd4f966415ff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
