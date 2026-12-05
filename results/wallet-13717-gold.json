@@ -1,0 +1,21 @@
+{
+  "wallet": 13717,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JPJG2-165QH-853GZ-22R9C",
+  "submission_id": "01a24783-c1bc-74fc-8dca-b198d63c7cb3",
+  "title": "Cosmic Atlas",
+  "payout_wallet": "EPFcDD9bGGDB4C7xq8UPDbkxJ4oEbVUrpku7uvtszgUQ",
+  "server_time": "2026-12-05T18:42:26.866Z",
+  "repo": "bundle:572bf01c312516b9480097389da94945955faa39",
+  "commit": "2c3a4f0a8fd9947f3dfa50948f592dbb66756b3a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
