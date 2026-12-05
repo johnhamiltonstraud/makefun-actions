@@ -1,0 +1,21 @@
+{
+  "wallet": 13716,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MC7ZK-TB54A-GJ2DK-Z6YFQ",
+  "submission_id": "01a24783-ecad-763d-8096-26c23e6688d6",
+  "title": "Frank Equinox",
+  "payout_wallet": "AXyhrDXutSavXRsX5QtdC8bnZoTM5qTkzdTCoyHCyf6f",
+  "server_time": "2026-12-05T18:42:37.858Z",
+  "repo": "bundle:1f6307f312a2fb49e773e5f607f4cceff75f90e3",
+  "commit": "3140260334e3756c5dbf2efd3e35256fb35d6964",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
