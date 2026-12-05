@@ -1,0 +1,21 @@
+{
+  "wallet": 14057,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RHJZF-ZKA2V-0D5C7-D5GYY",
+  "submission_id": "01a2482f-f707-72dc-bb91-9350634dc5e4",
+  "title": "Frank Glyph",
+  "payout_wallet": "2eLEawUvn8imhQngd5orJsNDcBEMWJfqAxL3haN3fnuR",
+  "server_time": "2026-12-05T21:50:32.704Z",
+  "repo": "bundle:911c6d9137ae6c3bf055961b0394330fb629e1b9",
+  "commit": "c8076ccf0393b0e477b291b66ba483fd2774b19c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
