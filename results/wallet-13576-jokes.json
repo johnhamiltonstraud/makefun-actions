@@ -1,0 +1,21 @@
+{
+  "wallet": 13576,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7K08X-X1YG9-9A644-Y5N9V",
+  "submission_id": "01a247d6-4fb7-763e-80c7-3fdaaff27b61",
+  "title": "Pure Obelisk",
+  "payout_wallet": "AEsfMb9kL1rDeWmGgJGfDMEpW7TYAp8yjww9AS2QjREy",
+  "server_time": "2026-12-05T20:12:37.161Z",
+  "repo": "bundle:0aa96cf7a48b04592cdcd12c574303c9afd0de34",
+  "commit": "65d3aaf587ad5157d19f566194476c83b40d1310",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
