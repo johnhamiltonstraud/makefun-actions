@@ -1,0 +1,21 @@
+{
+  "wallet": 13650,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K4N5G-F6D17-T02BE-T64EM",
+  "submission_id": "01a247b4-7a01-71b0-82f1-1d2aac34bea6",
+  "title": "Civil Codex",
+  "payout_wallet": "HzFU9sr1dLHsuJL6Jn9q6fZZ7tMnBMuqWqvSpUtii4U1",
+  "server_time": "2026-12-05T19:35:39.771Z",
+  "repo": "bundle:0e802eee3d0e6e5ac1e80608cc4c562d426ffe65",
+  "commit": "e426ea4b3f8288f1cab6e7a9f1e965ebec2a5f40",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
