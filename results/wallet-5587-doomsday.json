@@ -1,0 +1,21 @@
+{
+  "wallet": 5587,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EEF3C-K8CYE-M9ERK-EZ7D1",
+  "submission_id": "01a2468b-de1a-7426-95ad-5b10f246c6b1",
+  "title": "Hopeful Matrix",
+  "payout_wallet": "6wDNmfPj7dJQKNULQ2eeURKkcdbTWjgRhRJ8sTubT3pM",
+  "server_time": "2026-12-05T14:11:41.204Z",
+  "repo": "bundle:44bc208a6b9d4ba100707583c5a32bfed02482f4",
+  "commit": "d8e415c90fd255252298b0ec8b1be126f1e9a219",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
