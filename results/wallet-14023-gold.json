@@ -1,0 +1,21 @@
+{
+  "wallet": 14023,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7FCQ4-BPXJY-Y91PJ-YCSKS",
+  "submission_id": "01a24846-a69a-72da-a042-617a1b2aa5c5",
+  "title": "Neutral Photon",
+  "payout_wallet": "GnsWvXJB8qatAUXoMnSoaNmQjXjjmB9DBdqV3d8eF76u",
+  "server_time": "2026-12-05T22:15:19.444Z",
+  "repo": "bundle:a82b81f93747baf39d1883e621c226fdad5c4b01",
+  "commit": "5312e21712a4f9f3608323856e2c31c980fd2185",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
