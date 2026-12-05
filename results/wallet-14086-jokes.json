@@ -1,0 +1,21 @@
+{
+  "wallet": 14086,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RZTEM-P7PP5-X8FK9-798XA",
+  "submission_id": "01a2481a-60d0-7140-acbe-111b3bc81295",
+  "title": "Graceful Ion",
+  "payout_wallet": "3xK6ao2b9pXjKt1ZYP942GTxvMbcoVijB5MNw1A85DXR",
+  "server_time": "2026-12-05T21:26:57.881Z",
+  "repo": "bundle:18855f361526ae00d34c1c19f8b11373b0f6aa69",
+  "commit": "4e96791fb549cc4e9584627a9ec9d0add02ce290",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
