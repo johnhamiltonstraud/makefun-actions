@@ -1,0 +1,21 @@
+{
+  "wallet": 5587,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EP0R9-4NYBR-ECQ9Q-86MP1",
+  "submission_id": "01a24683-d421-70e2-966b-cd7e277cde5e",
+  "title": "Limber Magnet",
+  "payout_wallet": "6wDNmfPj7dJQKNULQ2eeURKkcdbTWjgRhRJ8sTubT3pM",
+  "server_time": "2026-12-05T14:02:54.360Z",
+  "repo": "bundle:92400b7861823b2f3847ef5b8a0d75d6bc3c9ab5",
+  "commit": "e9888f2cce4128f5bebab79f363acee585eb404d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
