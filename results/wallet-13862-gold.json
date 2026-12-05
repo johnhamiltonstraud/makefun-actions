@@ -2,10 +2,20 @@
   "wallet": 13862,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13862-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T16:35:01Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-01BBH-W4NQM-P3N3P-B1S7J",
+  "submission_id": "01a24715-cd6c-720f-a8f0-1f646e9fe8a6",
+  "title": "Adept Codex",
+  "payout_wallet": "AkTExQipJtwhoJ89xLtnMz1GBC4vwKh6HKbnAQZY6tSe",
+  "server_time": "2026-12-05T16:42:20.895Z",
+  "repo": "bundle:9e86f900a1cebf43bb8a3e348780382b0d254c06",
+  "commit": "6d94865f00d10223f42ae4262de2caf09b2783af",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
