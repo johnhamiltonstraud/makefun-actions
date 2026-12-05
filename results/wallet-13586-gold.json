@@ -1,0 +1,21 @@
+{
+  "wallet": 13586,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B761A-DXP59-GPZPM-RMZ7Y",
+  "submission_id": "01a247d8-5521-7796-99f6-01915a037fb2",
+  "title": "Ideal Nexus",
+  "payout_wallet": "9TFgNkoY7zhDULs3iH4DFunezDa6B6JhTZVpSpLHJZcX",
+  "server_time": "2026-12-05T20:14:49.627Z",
+  "repo": "bundle:dc94a935b08e292123f8c70fc888c78771f1b981",
+  "commit": "0c6f32382633e64e7ff342111919e788f1b4ed07",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
