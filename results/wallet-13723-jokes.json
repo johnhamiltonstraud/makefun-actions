@@ -1,0 +1,21 @@
+{
+  "wallet": 13723,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8NW47-EB06M-DE3RR-PKRW9",
+  "submission_id": "01a24781-2e87-70a9-a913-caa8f38c491c",
+  "title": "Fleet Plinth",
+  "payout_wallet": "3fow8Fek4yicGq1GXRjrNKUYAbAH2HC477vSqrntJDPk",
+  "server_time": "2026-12-05T18:39:38.108Z",
+  "repo": "bundle:c42533dd1f80444d4d7cd759356353a5476e1e36",
+  "commit": "3d7e9b95db801c90e7d318e147b096e410a0d95a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
