@@ -1,0 +1,21 @@
+{
+  "wallet": 13999,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HCF33-HZ9NC-1KH7N-484VR",
+  "submission_id": "01a24764-2724-70c1-84f6-6291937cee8a",
+  "title": "Merry Nexus",
+  "payout_wallet": "6AQFCKZ56Skt21sNhrjifNpsgLCjayf9cJXrfFt4kEaB",
+  "server_time": "2026-12-05T18:07:55.661Z",
+  "repo": "bundle:6b32049c7529fff2fd2b1f68997a4f8b588ddf0d",
+  "commit": "bd7670bf57cb848c3faa464590455c91c9522af3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
