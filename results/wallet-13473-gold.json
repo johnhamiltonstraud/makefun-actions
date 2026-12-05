@@ -1,0 +1,21 @@
+{
+  "wallet": 13473,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-370HT-0C290-P6TQM-M6DD5",
+  "submission_id": "01a24869-85eb-7118-b47c-7ab5b7fe6341",
+  "title": "Marine Horizon",
+  "payout_wallet": "BNNMMstdjkwGQRbhTDu9FrXgj5MZKQk1ciooHCRggSHR",
+  "server_time": "2026-12-05T22:53:24.815Z",
+  "repo": "bundle:64d3b2d73ce932d46d8ef6bb4b9d4b0e7b3e4b23",
+  "commit": "d1f233451551b8384f02e901a51167535a737929",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
