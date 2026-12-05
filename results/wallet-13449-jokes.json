@@ -1,0 +1,21 @@
+{
+  "wallet": 13449,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-85VW7-E0CCV-13AMJ-JECK8",
+  "submission_id": "01a2486d-20f5-72b7-b94d-542ae0502b0d",
+  "title": "Patient Lever",
+  "payout_wallet": "AV7bxHRQnLisQPWD9kNJ4tFRKgR2kYdHsZJuGRHLfHyj",
+  "server_time": "2026-12-05T22:57:21.128Z",
+  "repo": "bundle:39217230f6261d50954015992c52bedea6dca91c",
+  "commit": "f4e6d0b8581ec516a7408ddfa0ec152418e87bde",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
