@@ -1,0 +1,21 @@
+{
+  "wallet": 11771,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D9BCZ-GGYN8-GGQFV-6WKVZ",
+  "submission_id": "01a24685-c48d-7560-b55a-2bfcb53ba440",
+  "title": "Exact Quadrant",
+  "payout_wallet": "GMuTCA5ky1YuaakhVAjLrSuvw1hMkuDxrzAjQpazraNH",
+  "server_time": "2026-12-05T14:05:01.445Z",
+  "repo": "bundle:1cd94b09a00df01a201b143f7d1468a22276727a",
+  "commit": "ffbf546496c3964b4f47f0fa29158e960a4e96f6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
