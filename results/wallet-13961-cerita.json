@@ -1,0 +1,21 @@
+{
+  "wallet": 13961,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XVN41-61MDN-XA9K9-MW0QH",
+  "submission_id": "01a24513-f5ae-736e-9f6d-7c2f6da2cd01",
+  "title": "Ardent Flux",
+  "payout_wallet": "2ZmRbkLq6pksiaaSh1ZF6abvT2x9L7vNAkXB2MZK3PPt",
+  "server_time": "2026-12-05T07:21:05.703Z",
+  "repo": "bundle:133c06ca9f6badc499d40fd1e349993011969560",
+  "commit": "9abec815f89579ccb89424c76b109f0c14761868",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
