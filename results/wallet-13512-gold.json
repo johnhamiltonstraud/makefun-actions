@@ -1,0 +1,21 @@
+{
+  "wallet": 13512,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A715J-2N4RW-KBTAE-0EKFM",
+  "submission_id": "01a247f8-82b6-7287-b500-f27eac6054d5",
+  "title": "Novel Lever",
+  "payout_wallet": "CEE1yHVs3NtsKsaiBqSmwGzmT2uy8n7AaBy3PM6x2Qqv",
+  "server_time": "2026-12-05T20:49:58.442Z",
+  "repo": "bundle:48204100a755313de684f33147cd3198af91ae74",
+  "commit": "231926f8efa5459d7f127e38d593938d892f5059",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
