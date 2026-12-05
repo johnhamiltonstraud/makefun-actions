@@ -1,0 +1,21 @@
+{
+  "wallet": 13502,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7QAQA-1D7Z0-26KK7-VDHYB",
+  "submission_id": "01a24800-d39d-7652-9475-06ddb022fdbd",
+  "title": "Graceful Locus",
+  "payout_wallet": "6c1NvZLgg7KKNua3K5KrAuk33J5LhyqDmUVbcXWc7JUo",
+  "server_time": "2026-12-05T20:59:03.446Z",
+  "repo": "bundle:170c1e0c0f2affe8b05bd52368ac9e8496658d52",
+  "commit": "ff431ae9f6c92b299889be9d2e243840ec2892aa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
