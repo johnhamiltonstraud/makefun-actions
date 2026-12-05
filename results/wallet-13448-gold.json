@@ -1,0 +1,21 @@
+{
+  "wallet": 13448,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-331JV-Q51ZN-4BJDE-BZH43",
+  "submission_id": "01a24873-8434-7148-8ea6-7990795af3a1",
+  "title": "Hopeful Plinth",
+  "payout_wallet": "6Ha1pqrDeR9wCnhmzLvPEv3AVku2yGSj3pECxZuCvDbw",
+  "server_time": "2026-12-05T23:04:19.756Z",
+  "repo": "bundle:a6b4b3e130fa8c21560f4e6bb76b71d3b9672e0e",
+  "commit": "fe1d5d4e06cddbb3eab62179579cdb6867008ff6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
