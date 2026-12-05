@@ -1,0 +1,21 @@
+{
+  "wallet": 13804,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J5REP-BGDAV-HSK7F-B6KDA",
+  "submission_id": "01a24738-3ba5-749c-9701-fa1d1e3ae455",
+  "title": "Grand Matrix",
+  "payout_wallet": "ANc4TxG6MPMSPGofJQsYgm5RvApDa9z7ynas9StU7emR",
+  "server_time": "2026-12-05T17:19:57.323Z",
+  "repo": "bundle:5e37a906d289460396668413b52cc22de484c504",
+  "commit": "ced5ff212d19de8f6a2cf1d3b79ab55a889e8f5f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
