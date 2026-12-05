@@ -1,0 +1,21 @@
+{
+  "wallet": 13099,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4G793-F87CV-JQT40-1MNHQ",
+  "submission_id": "01a24683-e9e2-7232-bf8e-569cbfbdba29",
+  "title": "Latent Foundry",
+  "payout_wallet": "FtTsTXmyzVehLPo5XdPzqNbYQsjUAckQ8ebb7xzW4jNs",
+  "server_time": "2026-12-05T14:02:59.931Z",
+  "repo": "bundle:c7f3784b3ad0c1a3ea5ff403c9781267fd1a963c",
+  "commit": "e7fc6a3ff02dab0428327d86363cb2c7723f3d6f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
