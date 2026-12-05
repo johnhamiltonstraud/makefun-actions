@@ -1,0 +1,21 @@
+{
+  "wallet": 13654,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9AJW3-281PS-J3QMT-NQDYT",
+  "submission_id": "01a247ae-2523-72b5-81de-0faf3d1f5fb2",
+  "title": "Modern Eclipse",
+  "payout_wallet": "7KD5gKWXvfJNqh4MTHjT49DnqHzQRwHK7yhk1yDjAP8r",
+  "server_time": "2026-12-05T19:28:44.828Z",
+  "repo": "bundle:8ee80f4461f39af56dfdd05942154d2fdc51ff01",
+  "commit": "fc3096fd371a370088cd74d676a8274975f2b8c9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
