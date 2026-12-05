@@ -1,0 +1,21 @@
+{
+  "wallet": 13801,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YFDFY-A06SE-59144-S46X8",
+  "submission_id": "01a24734-e72e-743f-9ce9-ef1964aa3ede",
+  "title": "Proper Atlas",
+  "payout_wallet": "8n5fg8p36Bz3nKAwrh56irqnDWMqxGPTpGGumHRsTpjo",
+  "server_time": "2026-12-05T17:16:19.107Z",
+  "repo": "bundle:c83542281bc0bde0b382a7a6b0549a90d12bf4a3",
+  "commit": "d6daf40d33197d671a551d400edb4a057a91338b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
