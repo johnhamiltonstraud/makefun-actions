@@ -1,0 +1,21 @@
+{
+  "wallet": 13411,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-543F5-ZFCYQ-QY5R5-8WAE9",
+  "submission_id": "01a2487d-b5ba-7619-b856-ca6f4b93ce51",
+  "title": "Frank Filament",
+  "payout_wallet": "8JYjYQYn9c6RvjFbaHYLiGNhFC3mGxNyFJbUTVdkRBfd",
+  "server_time": "2026-12-05T23:15:27.785Z",
+  "repo": "bundle:ba3c71cb2a39b1c4b3e21d5ffcc839b285ad46d6",
+  "commit": "6466e8323ec9678ced704c5bbce75dda0d9f53fb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
