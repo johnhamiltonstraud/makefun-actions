@@ -1,0 +1,21 @@
+{
+  "wallet": 12524,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1T0RA-BCGKR-B82TZ-EZWS6",
+  "submission_id": "01a2468a-9b70-7130-81f9-d5ce60f19924",
+  "title": "Fluent Vector",
+  "payout_wallet": "BLh15c8PUSYehhdM3emv9TU3BwfCd6CoD2U2qQuf3ZWh",
+  "server_time": "2026-12-05T14:10:18.592Z",
+  "repo": "bundle:67e3c16827093627fc6f5b626ae8e0db04823ee8",
+  "commit": "b0eb412fc6ce984c5df7bc4c60144d2f4f5c63e1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
