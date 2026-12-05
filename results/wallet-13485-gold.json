@@ -1,0 +1,21 @@
+{
+  "wallet": 13485,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SP24V-S4NB2-4MQ5M-FW1FN",
+  "submission_id": "01a2485e-9b9c-7389-99d1-a598d98ec9b0",
+  "title": "Ideal Radius",
+  "payout_wallet": "6GPopSAQYNavjh8yV4gzW2xTxSYqDTcjdRnJDmA4HBbW",
+  "server_time": "2026-12-05T22:41:29.491Z",
+  "repo": "bundle:fc60c269b2e273367c2b2fc88990cf45f633329a",
+  "commit": "c13089e0c45194a411433d065fae73aeefa78f58",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
