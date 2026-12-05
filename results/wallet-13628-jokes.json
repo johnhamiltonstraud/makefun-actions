@@ -1,0 +1,21 @@
+{
+  "wallet": 13628,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1X17R-6AXJ2-ZAGQR-D2BJB",
+  "submission_id": "01a247ba-ffd1-714a-9268-28a643c37457",
+  "title": "Adept Foundry",
+  "payout_wallet": "7q2NJmMNb9qe6hjsvmr8Z1bjf9Z82owhfgkP8KcZRybX",
+  "server_time": "2026-12-05T19:42:47.235Z",
+  "repo": "bundle:310162a451755bbd05737e998c792c1a7662adaa",
+  "commit": "fc78ab323bd034c4deb3954fba10aa176e632739",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
