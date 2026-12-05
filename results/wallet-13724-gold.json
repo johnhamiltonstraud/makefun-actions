@@ -1,0 +1,21 @@
+{
+  "wallet": 13724,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QZ6KM-GFQQR-ABYBQ-CC49C",
+  "submission_id": "01a2477c-4273-76cb-804f-b1903d67f3ba",
+  "title": "Deft Foundry",
+  "payout_wallet": "T83PbUU4wNXcpHybBQtuPkAwXtUecjmjTA8JLsLesBz",
+  "server_time": "2026-12-05T18:34:15.457Z",
+  "repo": "bundle:42b2d0bd452f59106b09a769b0fbc52c1018af75",
+  "commit": "7844fc05e87087b60b33f745e37ef9ea5ecd0219",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
