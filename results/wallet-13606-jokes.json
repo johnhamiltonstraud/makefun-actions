@@ -1,0 +1,21 @@
+{
+  "wallet": 13606,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y9PZ8-8BYN6-0XAA9-D72PE",
+  "submission_id": "01a247cd-295a-70fd-936e-a02f32d98dd2",
+  "title": "Civil Crystal",
+  "payout_wallet": "6Ny1ibUCvT94QkLdQnx32RpG9jL6GeQDdxCLtmTAA9BQ",
+  "server_time": "2026-12-05T20:02:37.518Z",
+  "repo": "bundle:ef9fc22d06c1d15fff16f38982c0147c5105b9e2",
+  "commit": "96c9ac73a196245019be46ea039984c4c2b6679d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
