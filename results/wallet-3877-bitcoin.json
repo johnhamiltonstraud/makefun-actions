@@ -1,0 +1,21 @@
+{
+  "wallet": 3877,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FKG4D-3SAEQ-GY5DV-K8M90",
+  "submission_id": "01a2467e-9eaa-779e-b78f-c3715dfa1f8f",
+  "title": "Polar Lantern",
+  "payout_wallet": "8rTQo5ta6J1QiVC1ZBSnzJ8e55gBYe827vmRSM79bswB",
+  "server_time": "2026-12-05T13:57:12.996Z",
+  "repo": "bundle:36607325b6a215a3acedfed81c6448ef71aeb33a",
+  "commit": "85cbb466176dde7a47e062a418dbe40c510ec60c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
