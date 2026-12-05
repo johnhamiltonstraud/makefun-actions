@@ -1,0 +1,11 @@
+{
+  "wallet": 13647,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "submit",
+  "error": "finish step failed (see finish-w13647-gold.log artifact)",
+  "lanes_tried": "codex",
+  "at": "2026-12-05T19:28:19Z"
+}
