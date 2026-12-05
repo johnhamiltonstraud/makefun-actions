@@ -1,0 +1,21 @@
+{
+  "wallet": 14031,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4RQDP-7QEFN-DFFPM-5NHM3",
+  "submission_id": "01a2484c-e88c-72e6-974a-accda2a987cd",
+  "title": "Modest Meridian",
+  "payout_wallet": "6ThZ1WESkZhYpTbC3s9Fac7sVRKxGeSVkLm1Y2PVJAcX",
+  "server_time": "2026-12-05T22:22:09.525Z",
+  "repo": "bundle:1f34766cb2a917bbc367bced164ab7e231a1b8db",
+  "commit": "58312ed09ff1d9b808fced003dd8f4057fb0ad9a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
