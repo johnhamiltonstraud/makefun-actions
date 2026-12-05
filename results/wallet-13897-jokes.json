@@ -1,0 +1,21 @@
+{
+  "wallet": 13897,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W6A7T-F3ZYM-FV8WT-6621D",
+  "submission_id": "01a2470f-1fcb-7231-9113-a7649bb165da",
+  "title": "Onward Plinth",
+  "payout_wallet": "46wugzp5VUj8zawcmqFa65pEmNP8sDPQEofj9dXM6UU6",
+  "server_time": "2026-12-05T16:35:03.071Z",
+  "repo": "bundle:88bbb298f5d40e9f696a9ed49f932dfc750c99ad",
+  "commit": "aa7e738e182f37b16ca8334d4a51ebd1f1afeeb1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
