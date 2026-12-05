@@ -1,0 +1,21 @@
+{
+  "wallet": 13521,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DPM13-JQFMJ-7KKCW-7XZPH",
+  "submission_id": "01a247fe-57c3-7611-b7c9-c94382703c01",
+  "title": "Placid Crystal",
+  "payout_wallet": "56ModwXypkuPMgsKAZbzPS4xs7H8DQoQ14tWmdHQMvH9",
+  "server_time": "2026-12-05T20:56:20.670Z",
+  "repo": "bundle:7103a50a1034a32bcee42d275bb2d01ea5679e3d",
+  "commit": "84525dd6fd7e39e148486125c028bd9e2cc5977b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
