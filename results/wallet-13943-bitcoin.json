@@ -2,10 +2,20 @@
   "wallet": 13943,
   "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
   "bounty": "bitcoin",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13943-bitcoin.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-05T06:15:48Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FQSC4-YH84Z-KHMPF-HXDFF",
+  "submission_id": "01a244e7-8805-702b-9f6f-7fbeca4c7ddf",
+  "title": "Open Aurora",
+  "payout_wallet": "EkXkhcgSFEprXE673XvAYbQd5syYULdAq5XXe8Eyacvf",
+  "server_time": "2026-12-05T06:32:34.045Z",
+  "repo": "bundle:93676342e442b3da97fac00eee9d95a5630e1b6b",
+  "commit": "bcd23b8de28ae10c8e0646741954348c9247ad8b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
 }
