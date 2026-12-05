@@ -1,0 +1,21 @@
+{
+  "wallet": 13651,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SZ4PP-JVG19-8M4F2-BSA5B",
+  "submission_id": "01a247b3-6d83-7469-bea1-82bb54a51adc",
+  "title": "Cardinal Nova",
+  "payout_wallet": "GTvVqHDWgqT9FNtSJSzQpDY2bbK93TowpRue8wgCkmLY",
+  "server_time": "2026-12-05T19:34:31.037Z",
+  "repo": "bundle:fe04d9df0cd17a556db712b7081d39de201e12de",
+  "commit": "63e4d568d500800d5d76364750db3b6c5fd92489",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
