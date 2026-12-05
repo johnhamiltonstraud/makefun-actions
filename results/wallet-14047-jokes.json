@@ -1,0 +1,21 @@
+{
+  "wallet": 14047,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AZNH3-79C0N-F8WTJ-3YF59",
+  "submission_id": "01a2483d-357d-76f9-be77-904bcb918f41",
+  "title": "Limber Delta",
+  "payout_wallet": "8ktVpHbhbwX5MeujhuKsyaJt934Q5Y4AeahNk3V2Pn1G",
+  "server_time": "2026-12-05T22:05:00.649Z",
+  "repo": "bundle:70a837e76cce8f37e5e51ddc9a978e808e2412c0",
+  "commit": "33604d7a2c94ecece787868306549301ee2d12b2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
