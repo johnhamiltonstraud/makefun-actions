@@ -1,0 +1,21 @@
+{
+  "wallet": 13470,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZE3EV-GTE2Q-CRN4T-79E04",
+  "submission_id": "01a24869-e4fa-7145-8bd1-4e0a3971cd43",
+  "title": "Marine Magnet",
+  "payout_wallet": "B7qowiN1PFUnbET5HCSwZA3TMLbjKDVg6WJw4GZwXzbv",
+  "server_time": "2026-12-05T22:53:49.170Z",
+  "repo": "bundle:007401c799c18a1e0f68e54524c69dfcca4373ef",
+  "commit": "8842efc89d329c27ac0e374d207b7200905a082d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
