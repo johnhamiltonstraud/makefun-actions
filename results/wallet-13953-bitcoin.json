@@ -1,0 +1,21 @@
+{
+  "wallet": 13953,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6NJ0P-QKEC3-SNT18-DCR3W",
+  "submission_id": "01a244fd-0a3a-77c9-a134-b3eeefff1add",
+  "title": "Patient Pixel",
+  "payout_wallet": "VhZQ4GkLQpdp77XK7UbHPBVcxCVkNE1uPvSXoQ3hvsC",
+  "server_time": "2026-12-05T06:56:03.635Z",
+  "repo": "bundle:8e20daece119cdf46bf119439967b7887b4267f8",
+  "commit": "133bdd8a9f25287ef7e8a6f08cbcc1743d5d96d2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
