@@ -1,0 +1,21 @@
+{
+  "wallet": 13724,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TV83P-HB0DF-H28Q8-1AH9S",
+  "submission_id": "01a24781-1c30-76b6-be76-44b60d59db1b",
+  "title": "Native Ember",
+  "payout_wallet": "T83PbUU4wNXcpHybBQtuPkAwXtUecjmjTA8JLsLesBz",
+  "server_time": "2026-12-05T18:39:33.416Z",
+  "repo": "bundle:0099c95a382923960993a2bb3d4e3a8afeaa0b01",
+  "commit": "6fe0c2bf702e83ac044376a7a495365326dfe361",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
