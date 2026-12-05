@@ -1,0 +1,21 @@
+{
+  "wallet": 13947,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BH6WD-HTC8X-TGS3W-A3686",
+  "submission_id": "01a24527-472d-73cb-a151-b8d241a67358",
+  "title": "Bold Pendulum",
+  "payout_wallet": "9sNLnecYd6rhEWynJ82qjcHMACcqqMVtinZWJb5j8Gkd",
+  "server_time": "2026-12-05T07:42:11.748Z",
+  "repo": "bundle:e2ece398d6de2ff1db3a1bfa88a865d3c283cdaf",
+  "commit": "7c9a3deeef59c44e31784475d372aab9eaae9e04",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
