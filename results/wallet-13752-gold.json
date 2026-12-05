@@ -1,0 +1,21 @@
+{
+  "wallet": 13752,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JFRSK-MZR2M-JP7R3-7S6R9",
+  "submission_id": "01a24766-dd95-70ca-9227-9971413fc310",
+  "title": "Open Magnet",
+  "payout_wallet": "3tnSNkZi3wnEQtDLPJKrbKw4YGsTScp8R29e4Qc6JE46",
+  "server_time": "2026-12-05T18:10:53.427Z",
+  "repo": "bundle:d4fc00971554ddf3a45d881e75c0eafe76b2bd04",
+  "commit": "5471afe230f9642df36563c584fe7257ef141b12",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
