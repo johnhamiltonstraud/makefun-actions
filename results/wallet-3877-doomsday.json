@@ -1,0 +1,21 @@
+{
+  "wallet": 3877,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1XAEN-6BFXP-P9S1Q-ZYBE6",
+  "submission_id": "01a2468b-4311-72d1-bd67-f927b9bd08e8",
+  "title": "Boreal Corona",
+  "payout_wallet": "8rTQo5ta6J1QiVC1ZBSnzJ8e55gBYe827vmRSM79bswB",
+  "server_time": "2026-12-05T14:11:01.515Z",
+  "repo": "bundle:74433bc23088c3e39f20c1717171cde707639cc5",
+  "commit": "7a2cc5994d81d1172a1788aff1537faa22d30ae8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
