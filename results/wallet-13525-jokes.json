@@ -1,0 +1,21 @@
+{
+  "wallet": 13525,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VV8MY-JD7C0-Q627F-VB8BG",
+  "submission_id": "01a247f9-0b97-70f7-af5e-3803488bcc6e",
+  "title": "Cardinal Lemma",
+  "payout_wallet": "8gEfCmy9w2jWSLjm2v9rhkcZ9NTgAPCR5Bf2aAV44Qrg",
+  "server_time": "2026-12-05T20:50:33.392Z",
+  "repo": "bundle:a0dcb5134fb3724f0ca796f59c69e5ade23eebdc",
+  "commit": "0ad566fb34db23e6473c23c7c911990f7b678588",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
