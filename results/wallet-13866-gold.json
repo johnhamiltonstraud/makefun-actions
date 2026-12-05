@@ -1,0 +1,21 @@
+{
+  "wallet": 13866,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K2YZ7-XNCXN-P70B8-YPXDH",
+  "submission_id": "01a24718-72a2-7670-b013-8d788a456319",
+  "title": "Boreal Resonator",
+  "payout_wallet": "AWEdgcv7d8YMb2GuPtY6Vib4mrr1hWrg4FZEGLepWNZw",
+  "server_time": "2026-12-05T16:45:14.253Z",
+  "repo": "bundle:a7c0982247f074645246e7d121943557e75fc463",
+  "commit": "677e20227847875f614ec3574f2090c9b073b59f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
