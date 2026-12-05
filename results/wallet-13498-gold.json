@@ -1,0 +1,21 @@
+{
+  "wallet": 13498,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9423T-RK2ZE-DKAS5-5T5PG",
+  "submission_id": "01a24802-30f2-760c-89c1-0a9d9e1377fd",
+  "title": "Merry Delta",
+  "payout_wallet": "72wvBQNfYFyZVDCgFPSsEaQ3ufuxqje7VTnx5jDBEWBE",
+  "server_time": "2026-12-05T21:00:32.876Z",
+  "repo": "bundle:873330475e568a3742e70c058db0c4b17360a597",
+  "commit": "2e819f34a32bfd14f46d69380ae7b0e3b3b03db0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
