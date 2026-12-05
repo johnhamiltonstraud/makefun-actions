@@ -1,0 +1,11 @@
+{
+  "wallet": 13970,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "init",
+  "error": "makefun init failed (see init-w13970.log artifact)",
+  "lanes_tried": "",
+  "at": "2026-12-05T23:47:12Z"
+}
