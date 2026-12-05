@@ -1,0 +1,21 @@
+{
+  "wallet": 14048,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GJPW0-2DYA0-HKQP7-TB1QY",
+  "submission_id": "01a2483d-0c7f-73c6-b148-bf87b6ccca53",
+  "title": "Onward Pixel",
+  "payout_wallet": "bd9Koibx8CTFKSPEaqHXuhvkgD21kr7yeUJihBXoXup",
+  "server_time": "2026-12-05T22:04:50.144Z",
+  "repo": "bundle:1d58995a617383b5e87484d618e9c5b4a2160da8",
+  "commit": "08052c2dc33f5b59ee2809ed30496195f3b4921f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
