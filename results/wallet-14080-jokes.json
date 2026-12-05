@@ -1,0 +1,21 @@
+{
+  "wallet": 14080,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YSJ37-PD2K6-FRRTZ-9N86V",
+  "submission_id": "01a2481f-0c74-7761-bfbe-f632d4474bd3",
+  "title": "Blithe Pinnacle",
+  "payout_wallet": "CAyLgq68AjoLynjkMpBabbXvn21jSNqBJyZP99GGJSiJ",
+  "server_time": "2026-12-05T21:32:04.054Z",
+  "repo": "bundle:7ba6b0255d8392b9358c2faadb8662538673895b",
+  "commit": "8f40dbad136bb9c994b41efccf49d1322fe3ffab",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
