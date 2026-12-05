@@ -1,0 +1,21 @@
+{
+  "wallet": 13951,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8D0JS-4WKZT-C8MB3-4VT2Y",
+  "submission_id": "01a24511-31e3-7208-8740-2dbfbcd83c16",
+  "title": "Azure Vector",
+  "payout_wallet": "F6hwY72us59Q1D4hmoAKq93TRPQgtHkMYZTGH4UMbAdF",
+  "server_time": "2026-12-05T07:18:04.510Z",
+  "repo": "bundle:bfdd6d658d59b33ba513045f4e3cde5d62082b85",
+  "commit": "a2047bcdc78a9fac8f4d883a43090830b4764f13",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
