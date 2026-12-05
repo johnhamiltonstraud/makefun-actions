@@ -1,0 +1,21 @@
+{
+  "wallet": 13436,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8GJDJ-ESYG3-H5AVG-XFMAH",
+  "submission_id": "01a2487e-86d9-7377-a51f-40a06338b313",
+  "title": "Patient Magnet",
+  "payout_wallet": "4jBFcEVf3A8U8nY2vLgnYecqBRGyNGvzEnEazypwZTBu",
+  "server_time": "2026-12-05T23:16:21.332Z",
+  "repo": "bundle:39956672e08f70058eb37851c67673d9aef36277",
+  "commit": "839304014f74c8e2c92f2f2796619876a8535592",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
