@@ -1,0 +1,21 @@
+{
+  "wallet": 13099,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-678GV-K034G-KG0JW-1SVDB",
+  "submission_id": "01a2468a-25e9-7465-b37b-c6cd0edc1ecc",
+  "title": "Civil Pixel",
+  "payout_wallet": "FtTsTXmyzVehLPo5XdPzqNbYQsjUAckQ8ebb7xzW4jNs",
+  "server_time": "2026-12-05T14:09:48.514Z",
+  "repo": "bundle:ff439857cea3b04b78ea8faee438f715e1295070",
+  "commit": "362c04047cda43142f0a2e08b7215edac183f38e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
