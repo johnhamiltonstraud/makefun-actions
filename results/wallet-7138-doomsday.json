@@ -1,0 +1,21 @@
+{
+  "wallet": 7138,
+  "competition": "u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b",
+  "bounty": "doomsday",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2HE35-4DWGN-2H6T0-47M63",
+  "submission_id": "01a24607-20d1-7556-8002-e61de76ffd1e",
+  "title": "Modern Axis",
+  "payout_wallet": "Buh4DQHdH2upJ3ayb4GMrFFyNjbFTxQRsyKPxmJMWw98",
+  "server_time": "2026-12-05T11:46:41.993Z",
+  "repo": "bundle:01f922badcf5e2a1ced0bd4abb7ed5bf67fa023a",
+  "commit": "8c6a4a8f6677262bb659f13af68b0ab7601e08fd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
