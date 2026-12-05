@@ -1,0 +1,21 @@
+{
+  "wallet": 14003,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D1MKS-ERQTV-XW0AZ-EMS23",
+  "submission_id": "01a24761-bcf4-71f4-b40d-36b7f26ca4fd",
+  "title": "Bold Aurora",
+  "payout_wallet": "FFgRTWCKV2XUWdkZ3HHKz9jrQB9MWGU2MjSS29dRD9o6",
+  "server_time": "2026-12-05T18:05:17.413Z",
+  "repo": "bundle:83f2c8a62a05afdd4c28f5cf06bf22f6460b7328",
+  "commit": "2b5888ef0ec89701886b9f40f4a1c0ebf081ff02",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
