@@ -1,0 +1,21 @@
+{
+  "wallet": 13540,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EFJV2-KF85R-0RGS1-E17TY",
+  "submission_id": "01a247eb-ee89-749d-95cc-02f9b4ef5380",
+  "title": "Constant Foundry",
+  "payout_wallet": "4NhGTL2P9pa5bB5W6fxKRMJZffdaciGJ1dHbE3miPwQG",
+  "server_time": "2026-12-05T20:36:14.082Z",
+  "repo": "bundle:9a51eb8882cf2b2700c525f531b73675b4dac1fa",
+  "commit": "9f9e8757c9bbda9b56fcdcce3788150be1ee7d02",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
