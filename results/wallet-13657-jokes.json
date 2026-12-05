@@ -1,0 +1,21 @@
+{
+  "wallet": 13657,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-90GFS-5WBH5-7AXFW-AZ2AF",
+  "submission_id": "01a247ad-e1f4-71f4-96ae-81e555faf36c",
+  "title": "Level Lattice",
+  "payout_wallet": "4AhroPxyg2DzJgCGY6S6YY65egrQKhGMxo2ceFdeCYv5",
+  "server_time": "2026-12-05T19:28:27.429Z",
+  "repo": "bundle:543a9bd3d7e474baa9679cfd5ec1bfc886775dc2",
+  "commit": "c9ac77c6815c77c32ab37ba3ef96831e1aee5f42",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
