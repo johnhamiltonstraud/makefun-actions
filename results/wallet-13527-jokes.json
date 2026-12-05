@@ -1,0 +1,21 @@
+{
+  "wallet": 13527,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MVWVK-474K9-WXBWE-RYS8G",
+  "submission_id": "01a247f8-5b11-7605-9bf4-c14d177c73d3",
+  "title": "Mindful Lattice",
+  "payout_wallet": "EoWUMnFyPgXeMoFjGszbndGL1b4odgQS7ndtpiM5rU6X",
+  "server_time": "2026-12-05T20:49:48.299Z",
+  "repo": "bundle:65cd0902b1aec020e5a8e6d0bc3988a2fb95a272",
+  "commit": "156d7db765223e67f21431293cf0898051a69bbb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
