@@ -1,0 +1,21 @@
+{
+  "wallet": 13795,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4ARAN-A1FE2-TJND7-0KQ66",
+  "submission_id": "01a24736-ab0e-72f1-aee0-c00ec6c34f0d",
+  "title": "Luminous Filament",
+  "payout_wallet": "EecXVQSdD7Zmq7GoHkwabNm62J8oPFaqcSza7P3a8Y2c",
+  "server_time": "2026-12-05T17:18:14.786Z",
+  "repo": "bundle:06c2f0fda792cf11672e432016c8e56097672cc4",
+  "commit": "586ba0b80c92da9ceb9d2929f1a603938c9d2cda",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
