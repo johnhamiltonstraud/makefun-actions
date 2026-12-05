@@ -1,0 +1,21 @@
+{
+  "wallet": 13686,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MVH0N-QW3NR-DG14C-G8GG8",
+  "submission_id": "01a247a0-8be1-7540-840e-e9eff7de49f9",
+  "title": "Merry Aurora",
+  "payout_wallet": "AAHmagH6NxRzpPd4w6GmJZvvaY9gap5zKdavgBuY3U5h",
+  "server_time": "2026-12-05T19:13:53.627Z",
+  "repo": "bundle:51223e8fd460f55a404d1a8a98b24168355514f9",
+  "commit": "d0b936ddfed16520b93cf26d11a85ddc78869f70",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
