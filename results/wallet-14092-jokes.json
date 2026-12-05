@@ -1,0 +1,21 @@
+{
+  "wallet": 14092,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y6CHF-7PC88-7NJMF-D5SAR",
+  "submission_id": "01a24810-0c78-7008-8ad6-4f6a6ffee5a5",
+  "title": "Bold Ion",
+  "payout_wallet": "2g6U4cmoeUquVxt1F1SuJKZMW1g4V6KcSJegehZKJQuR",
+  "server_time": "2026-12-05T21:15:41.043Z",
+  "repo": "bundle:56f8cd261ac9b466ca4b99f6d8f4bd8c8266c0a3",
+  "commit": "b0290188fc86a4c2353252fc25c11db24ea04597",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
