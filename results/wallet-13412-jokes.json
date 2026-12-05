@@ -1,0 +1,21 @@
+{
+  "wallet": 13412,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2BERA-GJS81-96HZB-WBMNT",
+  "submission_id": "01a2487e-77ec-7369-9388-ab28ae62657e",
+  "title": "Modern Flux",
+  "payout_wallet": "6coxM6qG8UnrTMfKh5VcVYpzTiVSsRmXqWyHEenmSBq4",
+  "server_time": "2026-12-05T23:16:17.505Z",
+  "repo": "bundle:20b216cb5b114602aadadc7996f48fd41fc1dde2",
+  "commit": "bfd76294c1748a8c8c47021b52317ced98134f56",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
