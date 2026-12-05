@@ -1,0 +1,21 @@
+{
+  "wallet": 11374,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VHVYS-446TV-ZHB1X-YECV1",
+  "submission_id": "01a245cf-5ad6-7128-a168-720951665bc9",
+  "title": "Marine Atlas",
+  "payout_wallet": "8eHjKNCvEm8CzcMMLiZeWmybLQ96jEqfie84FzC3FLNZ",
+  "server_time": "2026-12-05T10:45:46.830Z",
+  "repo": "bundle:4bed1bbece861da6dc7bf839c607fc53d3328dac",
+  "commit": "c6a368ff724ffcb432f432aee152cc8d7d467b9a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
