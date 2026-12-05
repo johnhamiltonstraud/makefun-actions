@@ -1,0 +1,21 @@
+{
+  "wallet": 13496,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ESEKX-041BW-4V99Z-FNJB4",
+  "submission_id": "01a24805-7f69-75d3-8474-68565c22e410",
+  "title": "Cardinal Mosaic",
+  "payout_wallet": "DUe4irQ5bX1LXppwrcdr6bYZYxcugPWW8RvAyUy7F5xY",
+  "server_time": "2026-12-05T21:04:09.572Z",
+  "repo": "bundle:d561ad84c78b4e742d329417883258ecfe07c097",
+  "commit": "8c61b4b275331449460e890f52ac8819839f9e77",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
