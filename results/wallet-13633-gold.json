@@ -1,0 +1,21 @@
+{
+  "wallet": 13633,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BTB9H-N4GJN-BCJTN-1JFZE",
+  "submission_id": "01a247be-581b-742a-96eb-c2f7f9e216ca",
+  "title": "Poised Locus",
+  "payout_wallet": "2eLiTda8nSjiWVwVF8YXQZRB9eMreLqXS9fCfBYePgD6",
+  "server_time": "2026-12-05T19:46:26.452Z",
+  "repo": "bundle:3588c280adc6f6498cdba658c67916758965a3ea",
+  "commit": "0e1b6e6872f016325c24f4b65302b46fde73a821",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
