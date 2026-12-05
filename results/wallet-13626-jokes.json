@@ -1,0 +1,21 @@
+{
+  "wallet": 13626,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YGJEG-MMJQT-XJ785-P9PPN",
+  "submission_id": "01a247bb-687c-7419-a1b9-8df9522763c8",
+  "title": "Mindful Aurora",
+  "payout_wallet": "j3FoqjGKQ7Xuv5eVYd3SKznK2h8JTUAGDmWXUPd2uDT",
+  "server_time": "2026-12-05T19:43:14.009Z",
+  "repo": "bundle:5b550b2358da4cf0115fdfc1d03661798d66e225",
+  "commit": "46e3a951ccac71da1f8794ddd48cdf29141fad82",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
