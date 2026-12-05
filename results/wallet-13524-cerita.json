@@ -1,0 +1,21 @@
+{
+  "wallet": 13524,
+  "competition": "u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6",
+  "bounty": "cerita",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N8FTE-MK0S3-MRRD1-WEJPB",
+  "submission_id": "01a24684-e545-76d5-ac3c-af1842825fe0",
+  "title": "Graceful Pinnacle",
+  "payout_wallet": "E4b5xf4ixeqDFvEYSit3TiVsB18oC4XGV9Soq8mhXFG",
+  "server_time": "2026-12-05T14:04:04.281Z",
+  "repo": "bundle:3ef6856f7bcda309942cb1f1c6c8ade6b42c16c8",
+  "commit": "9333a045bd6aa522f61089c5be9a6fc823478f5d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
