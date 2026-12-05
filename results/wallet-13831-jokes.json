@@ -1,0 +1,21 @@
+{
+  "wallet": 13831,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2RAMY-647QW-DK7VG-NHWRN",
+  "submission_id": "01a24732-b984-7364-8cf4-e55eab7ad3df",
+  "title": "Cogent Helix",
+  "payout_wallet": "FLAVDx4EMCr7C3jYHdaFrMqUjQ7p71qfpW8Wk96iSzQx",
+  "server_time": "2026-12-05T17:13:56.342Z",
+  "repo": "bundle:958dc594238284875193399e0a47a7bdef1119d9",
+  "commit": "37438d13dd47ce89a5bbff516613d0df48cc6f1d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
