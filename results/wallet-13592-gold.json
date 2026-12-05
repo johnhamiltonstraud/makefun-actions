@@ -1,0 +1,21 @@
+{
+  "wallet": 13592,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RWCH0-KARJ5-ZQZNC-M9SGT",
+  "submission_id": "01a247d5-13c3-7448-aa92-0e3eb9988910",
+  "title": "Hopeful Magnet",
+  "payout_wallet": "59R1oYTZp3EJAH5qLejRPHtDue1qteo5oBBjX79EJEtz",
+  "server_time": "2026-12-05T20:11:16.283Z",
+  "repo": "bundle:8f9fc6ed0bc267dde9d2033f2cccad8f9c90f284",
+  "commit": "d26d10a0b77e0488fb35177118fbe9c2ed3785f3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
