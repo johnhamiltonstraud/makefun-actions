@@ -1,0 +1,21 @@
+{
+  "wallet": 8551,
+  "competition": "u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe",
+  "bounty": "bitcoin",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XAZJ0-7NG63-S0475-MHP2E",
+  "submission_id": "01a245d4-bdec-7502-8c46-f0337fd61480",
+  "title": "Fluent Helix",
+  "payout_wallet": "EAPuVfnCBwnMPUtYthN6cPSFshHzEJbMhMFsa4GtCDyW",
+  "server_time": "2026-12-05T10:51:39.877Z",
+  "repo": "bundle:ad996dcb65cf2b99147c4d95383778a6cda36ffa",
+  "commit": "aa7d63a31ab36dbdd2892bb9648e174d573afd1e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "slogan-kit-fresh-download"
+  }
+}
