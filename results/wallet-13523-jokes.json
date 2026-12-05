@@ -1,0 +1,21 @@
+{
+  "wallet": 13523,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y5VCM-Q36WK-QVRG9-E3VHJ",
+  "submission_id": "01a247f7-dd67-73f9-bd76-d58f9db7f45e",
+  "title": "Blithe Matrix",
+  "payout_wallet": "EXHNRykcfKZit8ZpcF8Hup5jXFKnfZaKbFP3rpqMpvLw",
+  "server_time": "2026-12-05T20:49:16.129Z",
+  "repo": "bundle:9961de66845df1d9b62ea6f9b20f8e8f16a080bf",
+  "commit": "2d881b3287c229afe7a55796a6af6d3202aa8d7e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
