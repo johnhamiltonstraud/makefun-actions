@@ -1,0 +1,21 @@
+{
+  "wallet": 13572,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F20H2-8NP89-AS3K8-P3RM4",
+  "submission_id": "01a247de-636c-7717-b642-cba4982bc13c",
+  "title": "Fleet Apex",
+  "payout_wallet": "AwwJqzvu7aoTWgjCigeeefhMm32YbH2QzP9XxzsjPPnN",
+  "server_time": "2026-12-05T20:21:26.503Z",
+  "repo": "bundle:ae2002d74baee44296c7ea2c36cdc859de5494be",
+  "commit": "09352bee40f52b965afc937dabe996cce387a280",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
