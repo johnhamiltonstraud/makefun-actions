@@ -1,0 +1,21 @@
+{
+  "wallet": 12811,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K8EDN-DZ7BG-G0YXY-TYHTG",
+  "submission_id": "01a24a6a-5d1c-71f9-bf3f-9899cb254944",
+  "title": "Neutral Lattice",
+  "payout_wallet": "GnDDnSZFWN2m2iQvvvZbV3TNAJEW5E8KDEGxFmMm27vb",
+  "server_time": "2026-12-06T08:13:33.984Z",
+  "repo": "bundle:465ab99293a06586e307c1007eab29dc58247e5a",
+  "commit": "6ca6e0b74f804063bce01721f5309501b7f5985f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
