@@ -1,0 +1,21 @@
+{
+  "wallet": 11404,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q9CEB-288HQ-FEF3Z-T086C",
+  "submission_id": "01a24b77-7b50-7407-b695-ef4c0a99e18d",
+  "title": "Placid Parallax",
+  "payout_wallet": "8pxdBJLDV1Xp1ogfwD6ZJf6Drydpt3SBdSXAoZaADRKA",
+  "server_time": "2026-12-06T13:07:31.261Z",
+  "repo": "bundle:bdd13fa450872cfb2f586d3521b949c21135f6ed",
+  "commit": "6d64f448fae893dbcbea1add475081690f002553",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
