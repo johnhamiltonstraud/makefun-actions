@@ -1,0 +1,21 @@
+{
+  "wallet": 12772,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M2PFM-2GMK0-XEERN-8D07T",
+  "submission_id": "01a24afd-616d-7313-9b3c-428b464968fd",
+  "title": "Plain Codex",
+  "payout_wallet": "6nAT78VKzbWj1UQcTzanm7oAZ2hBDL6NAMAULhKezkmr",
+  "server_time": "2026-12-06T10:54:09.246Z",
+  "repo": "bundle:38b97fc95e125ad11ff05c44ead5d9a49416f9b4",
+  "commit": "078a016b5b9431fe916a134b5071139a96d246ba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
