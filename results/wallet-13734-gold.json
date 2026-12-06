@@ -1,0 +1,21 @@
+{
+  "wallet": 13734,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NCETZ-CFRGQ-XEPVR-D36SS",
+  "submission_id": "01a248f4-2b95-7330-bad7-7fce939f2ef8",
+  "title": "Prime Pixel",
+  "payout_wallet": "B8GMxi2A6k4FUabqDmXUJB91igWsRoPLC7TH6VfT9JiS",
+  "server_time": "2026-12-06T01:24:51.200Z",
+  "repo": "bundle:830ba6fca47e964271815bb413bd90abe4efc8a5",
+  "commit": "01df36809ddcc452c1a9c47321276b607ead6d10",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
