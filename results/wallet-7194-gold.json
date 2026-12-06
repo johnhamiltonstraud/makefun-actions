@@ -1,0 +1,21 @@
+{
+  "wallet": 7194,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J8H9A-DK456-9PH0X-P8HA2",
+  "submission_id": "01a24b08-5d0f-722e-80c8-5eee0cd6a63a",
+  "title": "Honest Forge",
+  "payout_wallet": "9rnW38x83mqRHwnCxyJJfAwrJwzZKJmc2BW8CCxpXAe4",
+  "server_time": "2026-12-06T11:06:09.018Z",
+  "repo": "bundle:4d3ef66e22bb6ac4f143f79171c1e4ec07e8c12b",
+  "commit": "601fa09a7d8aa2163b6e051e162e3a3c771316de",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
