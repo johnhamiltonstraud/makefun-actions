@@ -2,10 +2,20 @@
   "wallet": 13307,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:31Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8C7T2-K99T8-D4RVZ-G0JR2",
+  "submission_id": "01a249d3-b0a0-7268-94d1-da84f2b54df8",
+  "title": "Pure Galaxy",
+  "payout_wallet": "HMM5ZDymaWwsENffKcXQHuy7v36Ux92ArbxqbRQMPdhn",
+  "server_time": "2026-12-06T05:28:59.800Z",
+  "repo": "bundle:abb07fcbf253d95b6be3bd9e5d334bc2b9b50b29",
+  "commit": "800020a809c2b9aa0b6eedd82ef092b4e5482bad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
