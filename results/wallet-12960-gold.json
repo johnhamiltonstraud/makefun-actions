@@ -1,0 +1,21 @@
+{
+  "wallet": 12960,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TV1GY-RKN2A-7Q58G-SGWX2",
+  "submission_id": "01a24a33-7d64-7517-a650-35d33fd1362a",
+  "title": "Poised Lever",
+  "payout_wallet": "6u6AHJHR4R9QAsTzRym258vMJfzJS4M2uzWDHm1oCFop",
+  "server_time": "2026-12-06T07:13:38.126Z",
+  "repo": "bundle:ad04509d308a91b7310ae7a75745cc43c8c11e0e",
+  "commit": "5afe954b12d9ce58af1439c099b075d0a67a4fa9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
