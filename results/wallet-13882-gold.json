@@ -1,0 +1,21 @@
+{
+  "wallet": 13882,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9ZG7C-WC81H-79SNF-2D2C0",
+  "submission_id": "01a248be-0937-72e5-a8de-c11e59406ec6",
+  "title": "Modern Nova",
+  "payout_wallet": "3oPHnfuDF3LPtWEUGNrMJpvzB1Kpo9xADwEMf8Bqs7fp",
+  "server_time": "2026-12-06T00:25:43.439Z",
+  "repo": "bundle:ed087f26f8a946a9bcef0d17772895ed154ea2e9",
+  "commit": "75f02b3fcf113c8991810f01f5585f3cb7206865",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
