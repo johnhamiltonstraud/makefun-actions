@@ -1,0 +1,21 @@
+{
+  "wallet": 12550,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C7RFJ-M2DZN-W3T52-9568W",
+  "submission_id": "01a24b0c-2e64-7381-ad96-a5a2d50f0e40",
+  "title": "Incisive Sextant",
+  "payout_wallet": "5ZLvaSDFivG1ibBLJAzu3roGaj5v4RkKZZdKZEZTgncm",
+  "server_time": "2026-12-06T11:10:19.218Z",
+  "repo": "bundle:1b7983ba04600229912c8590491a85ff6ea2997f",
+  "commit": "6292189cbeda99c54222a3d46e21e36da74ce819",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
