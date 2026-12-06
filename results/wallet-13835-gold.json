@@ -1,0 +1,21 @@
+{
+  "wallet": 13835,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EKT4E-DNB82-2JYDY-3GJK1",
+  "submission_id": "01a248c3-42a0-767e-af51-b557ae224572",
+  "title": "Austere Galaxy",
+  "payout_wallet": "6vnvXnBZcKk7v3rmU3TSQmzjKK3gZjJbxKZ3urwWc7Sq",
+  "server_time": "2026-12-06T00:31:25.841Z",
+  "repo": "bundle:5d9fc283cba15280c3ba66939d03657b9a4d2481",
+  "commit": "63591194b86d2568358ddbca0002dfabc5663fb8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
