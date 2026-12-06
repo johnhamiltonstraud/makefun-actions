@@ -1,0 +1,21 @@
+{
+  "wallet": 8575,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GBKG7-M4Y93-1JC7Z-10Y1J",
+  "submission_id": "01a24bc7-bbc5-73f4-9909-cce362c2e500",
+  "title": "Merry Atlas",
+  "payout_wallet": "AtrHr5pvgbsfPK2TMwStUc8m7eUfqwwta8wS6Pd5WP8e",
+  "server_time": "2026-12-06T14:35:10.655Z",
+  "repo": "bundle:1ee2f656d4ece45e1ee079fabe6f7244577c8c86",
+  "commit": "b93661a78f5161013122d39b2804de1cd7b8e354",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
