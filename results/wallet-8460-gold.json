@@ -1,0 +1,21 @@
+{
+  "wallet": 8460,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-84RV2-K4TNX-EJ9S5-35GG0",
+  "submission_id": "01a24bfe-f0b4-745e-845e-0fb05aaa2687",
+  "title": "Acute Nexus",
+  "payout_wallet": "3dPdUP56Y31qXusab2LXcY9PXGLm393w1iHmoferZDqL",
+  "server_time": "2026-12-06T15:35:28.665Z",
+  "repo": "bundle:c01452ec96772cab39e64518621276abfb00d07e",
+  "commit": "8bf75429d297afb8a820aeccde48c84d65302060",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
