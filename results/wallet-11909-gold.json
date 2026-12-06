@@ -1,0 +1,21 @@
+{
+  "wallet": 11909,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0KTSG-4KBZC-KTE9Q-CAAXC",
+  "submission_id": "01a24ad6-5abc-700d-bc69-51c5f18a8cd3",
+  "title": "Modern Obelisk",
+  "payout_wallet": "Duvnftxod5sqTRSUzEHendwVrizzUGyeLM7oVJAQkPzr",
+  "server_time": "2026-12-06T10:11:31.631Z",
+  "repo": "bundle:bda2f4f22497c6afcd3a053b7b4cd6cd6ceddb30",
+  "commit": "725259d5554c6aaa91a5b29c45ccc96fd190064f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
