@@ -1,0 +1,21 @@
+{
+  "wallet": 13321,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XWSDA-EDKPQ-S7FAJ-C3FQ5",
+  "submission_id": "01a2490b-9f22-7600-8285-232b725ea23d",
+  "title": "Fresh Delta",
+  "payout_wallet": "3ypKwReJUfpmEw2Kpc3FTvZLX66hznzno6KWnaXRsWLr",
+  "server_time": "2026-12-06T01:50:28.108Z",
+  "repo": "bundle:19df7b7f5e95db0a9980c6e2d15758b3c3dfe97e",
+  "commit": "b090013e716e976ae85a4502863514078ba389cd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
