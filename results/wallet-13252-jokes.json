@@ -1,0 +1,21 @@
+{
+  "wallet": 13252,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0GDAS-0P46P-DFDVJ-FJXNH",
+  "submission_id": "01a2492d-02db-7031-b26f-75c68a5106ab",
+  "title": "Azure Filament",
+  "payout_wallet": "EywNyb7QQN6z1VrDDGUFXrj4M4LSngwxNsUMGeR77Wvc",
+  "server_time": "2026-12-06T02:26:56.334Z",
+  "repo": "bundle:11f6fe550081c789115328ced73595907eefd01a",
+  "commit": "6ffa0f32017c01db8517b47cb281ad9563aaddf1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
