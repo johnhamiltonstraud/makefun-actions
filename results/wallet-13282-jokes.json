@@ -1,0 +1,21 @@
+{
+  "wallet": 13282,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3YAGW-STHG0-AC53W-JANW4",
+  "submission_id": "01a24927-e56e-72f5-9711-f9f10b011bfa",
+  "title": "Cosmic Apex",
+  "payout_wallet": "AphJfLkP3RUquqVXJJ4smaTT3azYET5vB2T85MQDgRDA",
+  "server_time": "2026-12-06T02:21:21.120Z",
+  "repo": "bundle:943ae42cdb8d2ac8afd1ba321d95563f34ac7b1e",
+  "commit": "98b2cae127e9dafac87c23658fbdc49d6e34640c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
