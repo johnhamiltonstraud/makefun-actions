@@ -1,0 +1,21 @@
+{
+  "wallet": 13053,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7B91K-69Z9R-0SS38-6MNHC",
+  "submission_id": "01a24a65-f59a-7081-8b0a-545408e1aa98",
+  "title": "Acute Magnet",
+  "payout_wallet": "22uz6hCJww5RR9rEQq1NU3T9B1U3gmi1XZz6nLkrEJS1",
+  "server_time": "2026-12-06T08:08:45.714Z",
+  "repo": "bundle:2ea6893cee82b26447ee128c6bc6b3ae5f0d9b9e",
+  "commit": "16942d5dc214cb5b565115b09dd9658d9607cf6c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
