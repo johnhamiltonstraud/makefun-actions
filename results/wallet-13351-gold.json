@@ -1,0 +1,21 @@
+{
+  "wallet": 13351,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3VJAK-Z7TW1-XJSZ4-P3FDW",
+  "submission_id": "01a24979-a280-7434-8e2e-d0582498c3ce",
+  "title": "Fluent Nova",
+  "payout_wallet": "2JvbzJDuwaXDceSdKGTmE5nfYf1qqc4mYVBTjn2agtgV",
+  "server_time": "2026-12-06T03:50:37.942Z",
+  "repo": "bundle:2aacb8b8d6310dbb44644db4a3d68fdaef1653fc",
+  "commit": "5dd38047eb5fc438b2409c90179fc7807ea368e7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
