@@ -1,0 +1,21 @@
+{
+  "wallet": 12973,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TMYGK-52F7G-S5J3M-9EB58",
+  "submission_id": "01a24aa2-8eec-75aa-9b67-33bfbad4b223",
+  "title": "Marine Zenith",
+  "payout_wallet": "AEusTxihpRnaXd7RZcUM5GxULkxFQ8jZWRYq8ZqZEXEC",
+  "server_time": "2026-12-06T09:14:57.125Z",
+  "repo": "bundle:c1b7fd902e8f6e935e5777bf090db45ab41858ad",
+  "commit": "06dfc3ce6e8d5f38476e0974ed92a81ed1f1db06",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
