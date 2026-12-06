@@ -1,0 +1,21 @@
+{
+  "wallet": 11395,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FGFZB-K32TR-GT86X-KANPT",
+  "submission_id": "01a24b91-3c4a-72b3-8d4e-ba23e1591b15",
+  "title": "Immense Echo",
+  "payout_wallet": "9gp2Qa3FaqAXwZJcYd5fvFghkNVDn9ZsPi8JHkz8Fbm6",
+  "server_time": "2026-12-06T13:35:39.069Z",
+  "repo": "bundle:9b37fd3421b39e8187abd7eb7cd2c79ec77bcc0f",
+  "commit": "85c1b2dfc59dfccac12a65c57373ddf4c46f475a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
