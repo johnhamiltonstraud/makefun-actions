@@ -1,0 +1,21 @@
+{
+  "wallet": 13155,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BDY4X-W3RB3-GEV4D-7GJ0D",
+  "submission_id": "01a2494f-eec0-756a-80fd-dcfafcff3958",
+  "title": "Azure Parallax",
+  "payout_wallet": "Cc1NpbkoPSG3C6eT3smQgAzdX3oMVXzEoDo47gcH91z6",
+  "server_time": "2026-12-06T03:05:04.951Z",
+  "repo": "bundle:7464f02a0c221c112d0b69e14505f20a8b5263d0",
+  "commit": "8422d1eb47245a5954541886efa6cf272b89f504",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
