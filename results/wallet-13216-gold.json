@@ -1,0 +1,21 @@
+{
+  "wallet": 13216,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R6QXS-KR7FW-M9YYV-4782S",
+  "submission_id": "01a24b91-fd0c-7406-ab16-1b0fb2745598",
+  "title": "Oceanic Pinnacle",
+  "payout_wallet": "7EKaajSWZfqPbwsSScFJyH5dXts6xK1Mdtr2KQ7AT6Ea",
+  "server_time": "2026-12-06T13:36:28.330Z",
+  "repo": "bundle:ad664e52352558ee0523424c7a5193f7a9bef670",
+  "commit": "0962610211622394696e6d1abaed8f94851c138c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
