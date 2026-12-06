@@ -1,0 +1,21 @@
+{
+  "wallet": 13322,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C0E47-WYMAE-S4FM4-MDP21",
+  "submission_id": "01a24984-a1dc-762c-bff6-19448d796fb5",
+  "title": "Level Obelisk",
+  "payout_wallet": "ZnzCjnMPR46WJNz23XSQPExYLwyiMPPLoRQxoEQC1ut",
+  "server_time": "2026-12-06T04:02:38.674Z",
+  "repo": "bundle:7abcfd9ee3be0aedfe35f106e0009c95a558078d",
+  "commit": "d7ef6578e9b2160c6d541bfe33cb9848c668c9c5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
