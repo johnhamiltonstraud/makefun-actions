@@ -2,10 +2,20 @@
   "wallet": 11322,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w11322-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T15:18:22Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MDC3J-92CVN-1FPBT-XNBYG",
+  "submission_id": "01a24bf4-14ad-750c-a01d-08da00244b27",
+  "title": "Oceanic Matrix",
+  "payout_wallet": "8rRaF8ehbbXhWaUHLgPBikE8DEMxDYhLJQdbSe8tXZhD",
+  "server_time": "2026-12-06T15:23:36.989Z",
+  "repo": "bundle:dae4df458ba13e28de1afbfc63bcfca87c844066",
+  "commit": "aadf41fa9333efe7cecac9c030a7f5b719841850",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
