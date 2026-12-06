@@ -1,0 +1,21 @@
+{
+  "wallet": 13385,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6T9XR-HREZ6-81JEK-8EPB8",
+  "submission_id": "01a2496b-55c0-7498-9331-51f8df544a50",
+  "title": "Hale Obelisk",
+  "payout_wallet": "3UGD5ifpHv5KSTK8rNuaCK9oKbtsXoRMg2FPANP82sC3",
+  "server_time": "2026-12-06T03:35:00.794Z",
+  "repo": "bundle:10a3fbf7755a9e1034e13accef3a39698b38f2d4",
+  "commit": "08207f3f37b376d480faf640b1b5f21ea5f84771",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
