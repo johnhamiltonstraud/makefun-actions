@@ -1,0 +1,21 @@
+{
+  "wallet": 13441,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4EP17-ZR59J-0C92S-41TPG",
+  "submission_id": "01a248ed-755b-7161-bdfe-8038a7ccc9c6",
+  "title": "Onward Palette",
+  "payout_wallet": "DXgZENK6HfqwHRqW9Hgxc2apw4VYsR6QaV8ryu3BBrf9",
+  "server_time": "2026-12-06T01:17:31.339Z",
+  "repo": "bundle:30abf11d8be66fbacfc61b7e3ab681da820bbe16",
+  "commit": "8cdc5e25e411933808475136cc926fd6647f6aa6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
