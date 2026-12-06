@@ -1,0 +1,21 @@
+{
+  "wallet": 12750,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J9Q8F-ZMS5K-VCKR9-NAQJY",
+  "submission_id": "01a24a7d-89c8-7405-8583-d1ad6d0d7eba",
+  "title": "Candid Forge",
+  "payout_wallet": "uHckXBgsQHqUZXa5ChGrJvbEzY9FXGSEBqRkcyUXXVH",
+  "server_time": "2026-12-06T08:34:30.969Z",
+  "repo": "bundle:f99fee8f318223f2f435ceb44a7bdb5c31ee7b04",
+  "commit": "fbe82c470fb86ade7f9d1a37c59d31d9aceb029d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
