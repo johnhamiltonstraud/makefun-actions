@@ -1,0 +1,21 @@
+{
+  "wallet": 11326,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6T3DN-JP31Q-C07SG-1AY52",
+  "submission_id": "01a24baf-759d-71c3-8e18-52a6c4332a84",
+  "title": "Cardinal Mirror",
+  "payout_wallet": "AxKtLoGTqFacht5CmbYRaCj6szKN51qrdeeMdnfqMJFh",
+  "server_time": "2026-12-06T14:08:39.782Z",
+  "repo": "bundle:1119685edd2a385e1ceea38a8e24cc1e60b131a0",
+  "commit": "9c4f44f333de0979ff4ec64e2888568be1000f8c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
