@@ -1,0 +1,21 @@
+{
+  "wallet": 8419,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KD5NN-V2ETZ-76CZ4-K06R2",
+  "submission_id": "01a24c02-3e09-7086-9b78-d3968ad159f5",
+  "title": "Fresh Helix",
+  "payout_wallet": "7fhzayCR7xRsUWwRJfEPtfJ9onA8r6MkfiXspXUSNknK",
+  "server_time": "2026-12-06T15:39:05.087Z",
+  "repo": "bundle:ea67c8286b395629920fb86acb5a68594e9c0836",
+  "commit": "d944d82e82143efb1a1a93d2a4428f976c255d3a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
