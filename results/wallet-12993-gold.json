@@ -1,0 +1,21 @@
+{
+  "wallet": 12993,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A7TNT-K0M4Z-6WHZZ-EJ91A",
+  "submission_id": "01a24a1d-9220-7278-9d84-f50c3d8e031a",
+  "title": "Fervent Lantern",
+  "payout_wallet": "3hdkJXaaQvNzgo4H3uR9zpscVRiFfPu73jop8jCqHqBE",
+  "server_time": "2026-12-06T06:49:41.456Z",
+  "repo": "bundle:f68f04e92c42151b9fd1d885738046eb2609f779",
+  "commit": "4f6d48eaac5f67741761bcd7e247d824319290c8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
