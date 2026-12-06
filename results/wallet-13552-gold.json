@@ -1,0 +1,21 @@
+{
+  "wallet": 13552,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SJ11D-FQNMX-62WSN-9VPNN",
+  "submission_id": "01a2492c-aa82-7635-9874-ddef569c50f3",
+  "title": "Fleet Photon",
+  "payout_wallet": "CvokEYknQD37V2gfA2Z6NnyCzjd2cT55Sktid8jCufh5",
+  "server_time": "2026-12-06T02:26:33.720Z",
+  "repo": "bundle:19dc1510c720c8341e1deec9fad7a79a757bdcc1",
+  "commit": "322bf47f68ce79b46d6ae5763216f168f9f53470",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
