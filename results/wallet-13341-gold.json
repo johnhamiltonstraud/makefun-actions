@@ -1,0 +1,21 @@
+{
+  "wallet": 13341,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EXR9B-XWHEZ-0BVDE-BMXMT",
+  "submission_id": "01a24980-49f9-70b4-a3a0-0a3282eedbd9",
+  "title": "Cosmic Relay",
+  "payout_wallet": "2LDZB14M1b4SmRK1he5JstHDBw2UsSfgF7akBSVojjpN",
+  "server_time": "2026-12-06T03:57:54.024Z",
+  "repo": "bundle:5db133599dbd03cf7c59f476c31d8c7e80d1817d",
+  "commit": "a1807c936384f494f6eb6dac7026b78b5d5cb772",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
