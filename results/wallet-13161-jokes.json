@@ -1,0 +1,21 @@
+{
+  "wallet": 13161,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8GK8V-PTAVS-GB251-S9PNQ",
+  "submission_id": "01a2494a-bfd9-7315-8b69-a39ea9ad1eca",
+  "title": "Modern Proton",
+  "payout_wallet": "FBrrPaYxLUJEtLnmzpAGbtYpfm1D8KMse6NtQ4zqDnTP",
+  "server_time": "2026-12-06T02:59:25.261Z",
+  "repo": "bundle:857d9eba5a726a3581466fcb9888b0ceb94a7ebd",
+  "commit": "582b4560fd7cde238d5e66781b3e8e1c0516abd0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
