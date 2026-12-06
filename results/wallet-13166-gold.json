@@ -1,0 +1,21 @@
+{
+  "wallet": 13166,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-66TY5-VMW9W-EVV9H-X6H0F",
+  "submission_id": "01a24a07-15d1-752d-8f36-20a936fe9dda",
+  "title": "Cosmic Lantern",
+  "payout_wallet": "A7SHXmvcP6UpiFiTqLUp2NPKJZRRu2o5cMfX2vsKaYoc",
+  "server_time": "2026-12-06T06:25:08.032Z",
+  "repo": "bundle:769175933185b132efe929c89431eba79712bbf3",
+  "commit": "2f26aa21154d6d29fb48be99e4c3c9baccc30a3e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
