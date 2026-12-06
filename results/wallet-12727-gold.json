@@ -1,0 +1,21 @@
+{
+  "wallet": 12727,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VXS43-04965-VQVKG-SFFMY",
+  "submission_id": "01a24b33-2ee6-706c-8a80-281c5e7e964c",
+  "title": "Ardent Signal",
+  "payout_wallet": "DtDrxYE4RTYpT4YY85Q4nzGrgfM41UoEKEubyob45FjM",
+  "server_time": "2026-12-06T11:52:55.262Z",
+  "repo": "bundle:d30850d62cb09e5de5dedfc4d2ea4bbd35e0d0ea",
+  "commit": "4de7733a2704426fb26d3658442c4ec6cfddc3a8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
