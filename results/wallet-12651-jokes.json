@@ -1,0 +1,21 @@
+{
+  "wallet": 12651,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-786VH-KD1DF-TK35S-59KJX",
+  "submission_id": "01a24aaf-1df1-7308-9c6d-7364da3ebd97",
+  "title": "Bold Signal",
+  "payout_wallet": "H8T6gubCQ97WoJBnjieHDGqaWx6crwReMyyAE83U523p",
+  "server_time": "2026-12-06T09:28:40.167Z",
+  "repo": "bundle:5fda895fbf39cca5105076d41b31d80610205714",
+  "commit": "90d1de1ec1b7cc4745c75fa980a0f34af38b0d8a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
