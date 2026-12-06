@@ -1,0 +1,21 @@
+{
+  "wallet": 13615,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4JVXG-T70R7-EMZYR-Z8ECJ",
+  "submission_id": "01a24b52-9638-7472-bca3-a1bf9e09ef71",
+  "title": "Elegant Pixel",
+  "payout_wallet": "6rEuMUj5K6cZAHZCJsikdBKeG1EtZLn8UuCqQ7JvDrrR",
+  "server_time": "2026-12-06T12:27:13.323Z",
+  "repo": "bundle:b10f51a5a506d3212f8b47b3516f01dae648d2f0",
+  "commit": "62b86d9eec9fe6b24a2ea86209c059e2a3e0a835",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
