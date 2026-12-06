@@ -1,0 +1,21 @@
+{
+  "wallet": 13172,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YYK36-NPB7W-CXR0Q-GJC3H",
+  "submission_id": "01a249f6-9ec8-75ad-b8d9-2189127402a7",
+  "title": "Firm Orbit",
+  "payout_wallet": "9grz4sneFXtqK7DTHvzdX6kEdEoSKZ4C7aUoJdB8ag6y",
+  "server_time": "2026-12-06T06:07:08.994Z",
+  "repo": "bundle:66c08ae904b2a79d1fa1a21d12d8f1f22c7e4998",
+  "commit": "1f5e20a22dc1ccc1f3d63f2ac3711f9ce5f73c62",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
