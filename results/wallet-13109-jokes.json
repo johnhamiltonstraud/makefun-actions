@@ -2,10 +2,20 @@
   "wallet": 13109,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13109-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T03:56:24Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5ZDQZ-RWSG9-EER4F-MT29Y",
+  "submission_id": "01a24982-bf9e-72a9-9190-b9ba10f8de90",
+  "title": "Fluent Eclipse",
+  "payout_wallet": "42mHtKwXi7HsNn6QNoWUXY6uXvATVWhcxTU6Wdw2DXWi",
+  "server_time": "2026-12-06T04:00:35.209Z",
+  "repo": "bundle:c05b16f85033f1a469c827ede93e0094a14ee152",
+  "commit": "0821fb7cd86970c157808e4be12af13844097e44",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
