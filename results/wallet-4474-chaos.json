@@ -1,0 +1,21 @@
+{
+  "wallet": 4474,
+  "competition": "u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b",
+  "bounty": "chaos",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CEJAN-6SX5Y-7W82D-XHSMX",
+  "submission_id": "01a24c73-4d1b-706b-878f-fa2b9a016f21",
+  "title": "Placid Sphere",
+  "payout_wallet": "4qL4F2iJGyzRB5gfAcUeDfttbx5KatbwhjiAhLVVm3XA",
+  "server_time": "2026-12-06T17:42:34.509Z",
+  "repo": "bundle:13602f1edecd8a9147dc350517416dc037a6b703",
+  "commit": "2f0503b84c4e175c37e64aa6ca4c52858a0dcfb4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "chaos-kit-fresh-download-level-141"
+  }
+}
