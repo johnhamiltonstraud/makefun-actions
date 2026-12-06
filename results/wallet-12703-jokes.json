@@ -1,0 +1,21 @@
+{
+  "wallet": 12703,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0R20Y-JFQ8P-TX0D0-AN57D",
+  "submission_id": "01a24a9b-4ffe-7288-8ca3-d00f8bdf3c50",
+  "title": "Fresh Galaxy",
+  "payout_wallet": "6H7d5eKiiYF83Cd9vDSguTG1aJQpoauVBJxZRt5p1f9t",
+  "server_time": "2026-12-06T09:07:02.246Z",
+  "repo": "bundle:77e21e1ce0022821c78737a51d47c73ded2cc032",
+  "commit": "00ec7d15b328ff2441a06610997ba841fcebb456",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
