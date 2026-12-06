@@ -1,0 +1,21 @@
+{
+  "wallet": 12958,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TXTGZ-9TEJ8-ZCPWB-CGREF",
+  "submission_id": "01a24aac-3ba1-71ad-88ac-3403cdd49d50",
+  "title": "Cardinal Vector",
+  "payout_wallet": "8UqgfEBG8eKxqLphj383vGWYfF45zD1T4vm3r8dwsXgu",
+  "server_time": "2026-12-06T09:25:31.159Z",
+  "repo": "bundle:6ec6e3597ea8d55d6c2d8b6a74b3041784d4e053",
+  "commit": "6a943bbbc9386928ca48e51f5877d673cf5ff362",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
