@@ -1,0 +1,21 @@
+{
+  "wallet": 3628,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7JGAT-Z12TQ-6G8T6-9C3PX",
+  "submission_id": "01a24baf-da16-766f-be72-e0b4a0c61c3b",
+  "title": "Limber Lemma",
+  "payout_wallet": "FzXyMEe4AvmizogxMLFbjo2G5MorjrnW6Z7Doa3fGzHb",
+  "server_time": "2026-12-06T14:09:05.536Z",
+  "repo": "bundle:705291d7cb0e2e154f7081963b53f6dfec336b67",
+  "commit": "b1a5e7f60d8bf37d9d5817f94f613341b727bf3f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
