@@ -1,0 +1,21 @@
+{
+  "wallet": 13560,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WBYFH-0J387-14SCK-F5QCW",
+  "submission_id": "01a24929-df22-77b9-b384-73aaafe93ceb",
+  "title": "Cardinal Lantern",
+  "payout_wallet": "6tsSLSW9eXz2FZntC429H9U9QpybSW8tNmbgqFWBhX13",
+  "server_time": "2026-12-06T02:23:30.578Z",
+  "repo": "bundle:5bfd564e89a46ccf67f042933f7f47235e5d00d7",
+  "commit": "e91b238889a893bc13f784f2e29ae95b79f14ea0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
