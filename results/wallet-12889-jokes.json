@@ -1,0 +1,21 @@
+{
+  "wallet": 12889,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-42TGW-4NMN3-0VJEG-Z5PD7",
+  "submission_id": "01a24a41-49d0-729c-a5e4-13ad7601d6d5",
+  "title": "Frank Plasma",
+  "payout_wallet": "E462bQ62RH6nVQJA8n9uAX8K8jKE9EmsR85ZycGMtk3K",
+  "server_time": "2026-12-06T07:28:42.436Z",
+  "repo": "bundle:6ffc8f3ecd00075e75844f2a05df5cf289acab2a",
+  "commit": "ce308615c9095843b71335a3878531a0da3fb1a4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
