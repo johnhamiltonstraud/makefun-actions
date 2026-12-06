@@ -1,0 +1,21 @@
+{
+  "wallet": 12762,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SGKYE-H2D6A-ZWVWB-NNC8M",
+  "submission_id": "01a24afd-17a6-762a-9b5f-87ad5a1f37cd",
+  "title": "Civil Index",
+  "payout_wallet": "QeXUArrev2qcsY2gQ56kneV6WzxVXEY563UgFUEvGq2",
+  "server_time": "2026-12-06T10:53:50.369Z",
+  "repo": "bundle:38d551ac305699a17d34242cf01b6d5bad5219f0",
+  "commit": "5e960d4f786c85357250e336d39ccbd50d0b4e38",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
