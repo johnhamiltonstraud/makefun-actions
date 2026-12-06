@@ -1,0 +1,21 @@
+{
+  "wallet": 11309,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YE6RD-A6BM2-R117H-29APA",
+  "submission_id": "01a24baf-4e9a-703d-a4b4-98b599cc7c3c",
+  "title": "Neutral Nexus",
+  "payout_wallet": "C4qoR3DxcmC6t5sC2dT9i7u9uFX7eHQpYpvkehWtJxFN",
+  "server_time": "2026-12-06T14:08:29.838Z",
+  "repo": "bundle:2f498bcbb571691747bccab862fb7c1bf8e68e57",
+  "commit": "ab91bc3359b1606b37c62b9db3beedba0d5a6f0d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
