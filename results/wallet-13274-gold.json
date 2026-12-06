@@ -1,0 +1,21 @@
+{
+  "wallet": 13274,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E770W-TTTPQ-TJCJN-WE4RS",
+  "submission_id": "01a249f2-91b1-7679-8a30-1b6d753ffc3a",
+  "title": "Cosmic Pulse",
+  "payout_wallet": "HUFp2ed4jZY1JeUwh6DLkNiEaMpVyaqTe69iACSHNxfo",
+  "server_time": "2026-12-06T06:02:43.498Z",
+  "repo": "bundle:40b067d5688e44249b650ccc9eae745f014e8a63",
+  "commit": "a397502430abc7c5d15cd9386f9b39261f7cd2f7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
