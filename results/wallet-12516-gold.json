@@ -1,0 +1,21 @@
+{
+  "wallet": 12516,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-61TX3-8FMEH-WRFT7-CGPMV",
+  "submission_id": "01a24b46-5fb0-713e-a6ca-62849b42cbaa",
+  "title": "Prime Obelisk",
+  "payout_wallet": "HfVyDmqHU3EYeBHJJWB2cKBRPxE8FfLKTfoeWjRftUHY",
+  "server_time": "2026-12-06T12:13:52.936Z",
+  "repo": "bundle:8f22748dab544991db60bc7aef8cc5d4237844e0",
+  "commit": "91a902113542fc2d84eaf18d3a809d53c0ed0f0c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
