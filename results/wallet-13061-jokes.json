@@ -1,0 +1,21 @@
+{
+  "wallet": 13061,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S901C-WY2FH-220N8-D89BY",
+  "submission_id": "01a249d7-7b29-77ae-b545-8ef688e13b74",
+  "title": "Frank Pulse",
+  "payout_wallet": "Ds7mrbYkTEnTuXHT4U5L6Y37yZSTZ3TJF3pXrrvfQTHW",
+  "server_time": "2026-12-06T05:33:08.260Z",
+  "repo": "bundle:6a2b0bf6469bfd6a64355b7937cf9177beb28112",
+  "commit": "63f83f35ee476453128cb753b068d9133c3f04d4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
