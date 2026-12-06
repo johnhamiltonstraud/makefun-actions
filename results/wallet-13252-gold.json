@@ -1,0 +1,21 @@
+{
+  "wallet": 13252,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T8B40-0KW93-9QTBQ-AY75C",
+  "submission_id": "01a24a18-cca9-7085-bf3c-ba0602d83623",
+  "title": "Frank Palette",
+  "payout_wallet": "EywNyb7QQN6z1VrDDGUFXrj4M4LSngwxNsUMGeR77Wvc",
+  "server_time": "2026-12-06T06:44:28.941Z",
+  "repo": "bundle:b838e00334ce94796c2ff1bc560c575566927eb7",
+  "commit": "3c6d556aa3a9f5b512ecd13686d9350e9b464c9d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
