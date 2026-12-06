@@ -1,0 +1,21 @@
+{
+  "wallet": 12899,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y3G6C-QA0ST-XQZGA-3N1T7",
+  "submission_id": "01a24a37-7362-7331-b706-0659dca9cc10",
+  "title": "Limber Atlas",
+  "payout_wallet": "HG8wJnHtuyzTBE7KFTA8mFY38nsPUav6oeqGKm7LWG4B",
+  "server_time": "2026-12-06T07:17:57.717Z",
+  "repo": "bundle:be6e32b02a977a0d26e7e4dce56de5086019bc66",
+  "commit": "2efe6f9668da88154705e6ff7f021516bf51b719",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
