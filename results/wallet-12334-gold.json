@@ -1,0 +1,21 @@
+{
+  "wallet": 12334,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NFPHM-Y3VWV-KCQTS-THTYB",
+  "submission_id": "01a24b92-2a25-72a5-973f-76e7a9dbadf9",
+  "title": "Boreal Radius",
+  "payout_wallet": "2eRZ1pfkw9MjdouinSq4ZtH3NV8xVwaRMV4jGA3Jw1B4",
+  "server_time": "2026-12-06T13:36:39.903Z",
+  "repo": "bundle:dc586d03e442d3990c37254cc22b7bf7783149cc",
+  "commit": "121b75ee1dc045358023c87bdeef201dfc91185f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
