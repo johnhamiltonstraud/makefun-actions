@@ -1,0 +1,21 @@
+{
+  "wallet": 8484,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2YNFD-72BW7-3YSRA-6B0Z8",
+  "submission_id": "01a24c07-271b-71c2-8bba-bb970e466ba3",
+  "title": "Bold Magnet",
+  "payout_wallet": "sVVpTqdsyisb5MLVxCxuQth86MnYzuWYZ2sesz6WW9t",
+  "server_time": "2026-12-06T15:44:26.890Z",
+  "repo": "bundle:ba7e5b090da33f5b557b6e1a47b9f2a8b662fb80",
+  "commit": "e1540a8b432a4cce6b24cd8cb479e47ffbfd5e65",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
