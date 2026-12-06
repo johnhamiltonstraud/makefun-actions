@@ -1,0 +1,21 @@
+{
+  "wallet": 8557,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WFXCV-0FD7R-FEHXZ-QCY66",
+  "submission_id": "01a24bd5-829b-7243-9ed8-12dc0c5f4b4a",
+  "title": "Placid Sphere",
+  "payout_wallet": "HQLeVSYjYvoWn8G2Jfys7ktr5TbcfsxdZMgUsE1jueaj",
+  "server_time": "2026-12-06T14:50:13.524Z",
+  "repo": "bundle:92df9587a9cfcbb6ea7590a9be140124c9dee7ac",
+  "commit": "5aec08f5c9eb03f7c7f252096fec1574fdbda3f7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
