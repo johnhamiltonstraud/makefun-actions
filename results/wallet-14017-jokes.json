@@ -1,0 +1,21 @@
+{
+  "wallet": 14017,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EMVJY-CSQZF-CSC3D-09MQJ",
+  "submission_id": "01a24c2a-c9fc-72ef-810d-b8d8f8210d64",
+  "title": "Lucid Apex",
+  "payout_wallet": "3YHNSyFf8P87nBQyAgChXnTxez7KREoTG8VNZkrtXXWP",
+  "server_time": "2026-12-06T16:23:22.354Z",
+  "repo": "bundle:5c66f3810b868425a6acdb3f3433cfa9238c4d97",
+  "commit": "5d546093c3344b8bc529a53fa60f14b0d27d66bf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
