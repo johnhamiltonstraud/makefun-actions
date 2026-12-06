@@ -2,10 +2,20 @@
   "wallet": 13303,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:46Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1TA8Y-171QY-H9XZR-6SH8X",
+  "submission_id": "01a249d3-6324-7042-95f3-9f6594ff1fb5",
+  "title": "Polar Lantern",
+  "payout_wallet": "6mRsg4S8trR1Z4iZWGaWQAFVkJNM7uTM3QQ2Ac7i7BGd",
+  "server_time": "2026-12-06T05:28:39.965Z",
+  "repo": "bundle:d067b0b04525c7666d983c92ce59e706b69bb94f",
+  "commit": "30fb0849fc6069564c0d0f4a7d0dde9cf4f083d1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
