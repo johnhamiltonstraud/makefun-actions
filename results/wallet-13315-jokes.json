@@ -1,0 +1,21 @@
+{
+  "wallet": 13315,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RWWGQ-V3978-K9W8N-G6KY5",
+  "submission_id": "01a24917-6e05-7721-aabd-b20b3f0fef63",
+  "title": "Fervent Crystal",
+  "payout_wallet": "EegQ9bp1VZuHWwtbwxtFnA423RwACWoZ9B9nbBDLXBQW",
+  "server_time": "2026-12-06T02:03:21.505Z",
+  "repo": "bundle:3c5d131b2f3b31d2fb9e53459caa106512212194",
+  "commit": "033dd5aee8c02da8d59e61012aa597ad0164f0c3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
