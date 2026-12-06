@@ -1,0 +1,21 @@
+{
+  "wallet": 13444,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-STHD2-0CXRP-JJR2T-HADKY",
+  "submission_id": "01a248e4-fc39-7233-afd6-df1f1b696a8f",
+  "title": "Latent Photon",
+  "payout_wallet": "4G2W7dX4QaF3x1YaUwc5CMAivdYHMDEaE3Tnwo1yox6s",
+  "server_time": "2026-12-06T01:08:16.046Z",
+  "repo": "bundle:dbc1f2753c9a2e568593b98204ee43192e3c9a4f",
+  "commit": "7536f5deca838a62e1dd9c0dfe2a400aa71b3f91",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
