@@ -1,0 +1,21 @@
+{
+  "wallet": 13795,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y66D2-XEE21-Y51EN-SACE6",
+  "submission_id": "01a248e1-72b9-751c-8ac4-e0e01a513d8f",
+  "title": "Marine Nucleus",
+  "payout_wallet": "EecXVQSdD7Zmq7GoHkwabNm62J8oPFaqcSza7P3a8Y2c",
+  "server_time": "2026-12-06T01:04:24.231Z",
+  "repo": "bundle:13fd3000e3c7788ff083f335e7bbb38c1236b340",
+  "commit": "3bc91741f40757822f497e745158545fde08a275",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
