@@ -1,0 +1,21 @@
+{
+  "wallet": 12448,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AE49Z-KZ3RM-6MNA2-VKZAW",
+  "submission_id": "01a24ad6-606c-743b-9e38-22f8becdeba2",
+  "title": "Neutral Sextant",
+  "payout_wallet": "GeJ6K9g3MeWxACW4rRX6y9UvGNo1Ht5wYSKsSdd7zAqz",
+  "server_time": "2026-12-06T10:11:33.089Z",
+  "repo": "bundle:aaff4a87c31bb7cf0e5dceeca96a00046bfd6808",
+  "commit": "323ceb4d139c1dc91c1b21680ef7977a2def355b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
