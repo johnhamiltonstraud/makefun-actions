@@ -1,0 +1,21 @@
+{
+  "wallet": 11423,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YPS7R-6A5H6-NN6BS-7358V",
+  "submission_id": "01a24b65-0f85-735f-ace0-ea77f437746c",
+  "title": "Merry Ember",
+  "payout_wallet": "4579MapLa7ZqzJCbaUp9kciNcbcCh4Nm1eSmNMjnGeQk",
+  "server_time": "2026-12-06T12:47:24.023Z",
+  "repo": "bundle:639b92b1d076745940577a5d5d7fde05f5743989",
+  "commit": "7be0ba9c1c0559fa0e26081382924c702cd9c35e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
