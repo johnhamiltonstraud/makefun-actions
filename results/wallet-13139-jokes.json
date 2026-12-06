@@ -1,0 +1,21 @@
+{
+  "wallet": 13139,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BKTT3-7C9KA-3DX3S-N4ZP9",
+  "submission_id": "01a2496b-89e9-7169-962b-c21a743a9579",
+  "title": "Blithe Gradient",
+  "payout_wallet": "Eqanz6jF9bGWHhXdrU8ATQj1zuEBxTByKR6BZqXqCvZu",
+  "server_time": "2026-12-06T03:35:14.139Z",
+  "repo": "bundle:c40f8e2ac64e865351f77e4e65353399df40aaa0",
+  "commit": "c744b58304c75e7c6ff0ffea325fb7562b4c1deb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
