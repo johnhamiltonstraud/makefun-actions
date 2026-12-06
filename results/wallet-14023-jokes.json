@@ -1,0 +1,21 @@
+{
+  "wallet": 14023,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2NDS3-1PXKF-S8P1A-MNVBS",
+  "submission_id": "01a24c0d-4434-716a-9b74-6358054aceeb",
+  "title": "Civil Corona",
+  "payout_wallet": "GnsWvXJB8qatAUXoMnSoaNmQjXjjmB9DBdqV3d8eF76u",
+  "server_time": "2026-12-06T15:51:07.560Z",
+  "repo": "bundle:9398812816ccdb982f195dc5d69492bf48f90542",
+  "commit": "6773180cd19dbbd21312870b02d3d28a0b1f36b7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
