@@ -1,0 +1,21 @@
+{
+  "wallet": 12289,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-65MBH-3JG7V-B08FP-FK7GQ",
+  "submission_id": "01a24be8-caa6-738d-b4c6-5d593deb97de",
+  "title": "Fleet Pendulum",
+  "payout_wallet": "DbSq3SUBAkWvSUQdXZhr91PMg3nZCqUNwvcvWVttkjAv",
+  "server_time": "2026-12-06T15:11:17.150Z",
+  "repo": "bundle:9fb1d68e0b74491b69db278bc9a06b9df3a57959",
+  "commit": "5c00db1010fd35e9ad63a5b5735a31cc254f93fb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
