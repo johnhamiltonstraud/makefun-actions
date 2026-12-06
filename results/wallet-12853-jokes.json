@@ -1,0 +1,21 @@
+{
+  "wallet": 12853,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8132S-RC1D8-VJT9H-1X2M4",
+  "submission_id": "01a24a55-95f1-7007-abaa-3c1c2c97442e",
+  "title": "Fleet Photon",
+  "payout_wallet": "945oUnHUgGycKZQndvHgNviCtbC3k3skRFQXcQkaziMw",
+  "server_time": "2026-12-06T07:50:52.649Z",
+  "repo": "bundle:c9ae3d2a4b1266c7988286481e45baf6252e5544",
+  "commit": "97b9d38140afadbb50d0e38a21f5742cabbd0584",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
