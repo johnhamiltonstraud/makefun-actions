@@ -1,0 +1,21 @@
+{
+  "wallet": 12755,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-955ET-9N865-P501N-AMVXA",
+  "submission_id": "01a24a76-f402-7639-86aa-7aa8fb16a093",
+  "title": "Plain Flux",
+  "payout_wallet": "9zviDFK2fmQjCBKZTY9zet7eTTi49xnQCT7oZ7FbjCQF",
+  "server_time": "2026-12-06T08:27:19.415Z",
+  "repo": "bundle:5e7ec2993063f9ae1c7a87775825828f9482ff85",
+  "commit": "fc1ae5165a7a4a83d37e199d7a4c315b9ec3eb8c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
