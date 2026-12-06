@@ -1,0 +1,21 @@
+{
+  "wallet": 13665,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FEQ7C-D17MF-2RRHS-N62NH",
+  "submission_id": "01a248f5-0276-73fe-bb9e-789b00b2c449",
+  "title": "Native Equinox",
+  "payout_wallet": "Bu8L8uekHZbT8LFr4D7LjjpYmEWNWG4fPGQW9GtaVS67",
+  "server_time": "2026-12-06T01:25:46.194Z",
+  "repo": "bundle:2aadb24da2b4318e54864db738b805522e3e1ba8",
+  "commit": "46423d612628e1ec79a08992d1a9b0ae97ae50d2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
