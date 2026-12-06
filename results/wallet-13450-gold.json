@@ -1,0 +1,21 @@
+{
+  "wallet": 13450,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SX3SM-5ATW3-RHFBY-7FYM0",
+  "submission_id": "01a24949-daae-734d-85f4-ad8eed6a9962",
+  "title": "Honest Photon",
+  "payout_wallet": "FBeQ3wPvoJ956aPWdqZoD3r616zy1hxfsNqSraMfwhxY",
+  "server_time": "2026-12-06T02:58:26.273Z",
+  "repo": "bundle:fa2da67eaefc6faf1cf4cf9abf70385a7844eec5",
+  "commit": "ec1be55dad700cea3cf4311d48a9d6784678788b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
