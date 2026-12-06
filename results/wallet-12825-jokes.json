@@ -1,0 +1,21 @@
+{
+  "wallet": 12825,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-94B8A-6KYVS-EP4FT-TN6H6",
+  "submission_id": "01a24a5e-fe42-73a2-be9a-5cb6af37b463",
+  "title": "Plain Horizon",
+  "payout_wallet": "2BqFMmDznqAs1ZWNF7rKnqWeSbJ5bUj9bAwLE8KqbDXM",
+  "server_time": "2026-12-06T08:01:09.171Z",
+  "repo": "bundle:8603541f2858f792583f67624144f28d759ee61a",
+  "commit": "2217ded0491928cc67e30c90325c6f9d22a4d663",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
