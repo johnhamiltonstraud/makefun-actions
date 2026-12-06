@@ -1,0 +1,21 @@
+{
+  "wallet": 12926,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-217TK-FF57P-S0Z62-RQFZX",
+  "submission_id": "01a24a2d-7726-7028-b530-c25509396bb6",
+  "title": "Mindful Corona",
+  "payout_wallet": "DUN64JrfUKgTN9Kp8PushYjsumAGiUxcfRy77SHrPGEF",
+  "server_time": "2026-12-06T07:07:03.303Z",
+  "repo": "bundle:cde1a4513fed99f005c756c825a5f40af5f3f655",
+  "commit": "a9c0ab1e4046cd44f8185ae41ce74f75a31ac8e0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
