@@ -1,0 +1,21 @@
+{
+  "wallet": 12664,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8X1K4-XA96M-WBQAB-GV9T9",
+  "submission_id": "01a24aae-6e8e-7640-be07-a450ef22c1c1",
+  "title": "Constant Helix",
+  "payout_wallet": "BG7LUJLMS37f6ddtiTjTTQ6DusBfoAidiB4sVEvR4wwj",
+  "server_time": "2026-12-06T09:27:55.261Z",
+  "repo": "bundle:edae8ba5d012088c2f879362591fb238249a080e",
+  "commit": "8071d51d3a5c15bb6617fe4f55fe51ec559c35c5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
