@@ -1,0 +1,21 @@
+{
+  "wallet": 13165,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EKJCC-HS4Q8-X7VFN-EKY40",
+  "submission_id": "01a24a07-89f4-7107-b924-fda3def14f11",
+  "title": "Oceanic Radius",
+  "payout_wallet": "Ags9zwfb4wQexAqUysAwFjbSafy9nZ6Y7U9emx6WPioS",
+  "server_time": "2026-12-06T06:25:37.765Z",
+  "repo": "bundle:487980e0cef8030eacdf25179d2cf4d40e9211cc",
+  "commit": "02cd4554a2fee24f863dfdb2de92842f32614c03",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
