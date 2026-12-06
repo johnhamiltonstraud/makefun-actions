@@ -1,0 +1,21 @@
+{
+  "wallet": 12611,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TM686-BXQPB-0J4HK-APTQ0",
+  "submission_id": "01a24ad8-adc1-72d8-b1af-c88b3f1295e2",
+  "title": "Placid Gauge",
+  "payout_wallet": "5ieYgAbU9yGFnP3xzjertC7wXugVNn2bftPN4yRmT5Gd",
+  "server_time": "2026-12-06T10:14:03.944Z",
+  "repo": "bundle:44102c2721c83d460ee109fea1c18dab7f340dfb",
+  "commit": "42b4f04e44e60b7b9b54f6dcd7ed00b1143647c9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
