@@ -1,0 +1,21 @@
+{
+  "wallet": 3023,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HRNCE-5NGWM-9Q4ZR-X43F4",
+  "submission_id": "01a24bf5-1eb6-7723-af74-ced0411d2560",
+  "title": "Kind Horizon",
+  "payout_wallet": "3wTrZ3AUtvFdth1Cjga97XAkGoucHMHivztN9JDFJDqM",
+  "server_time": "2026-12-06T15:24:45.100Z",
+  "repo": "bundle:cb262e4eed4a2e96db39591f4b321a8695f45dc1",
+  "commit": "ca54688110e860bf399fdc7f79fc72fa0b87eb41",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
