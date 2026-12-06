@@ -1,0 +1,21 @@
+{
+  "wallet": 12666,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RC35N-GGJ4A-89P1T-40BBB",
+  "submission_id": "01a24aab-1edb-77b2-b4ca-9ed0ca621906",
+  "title": "Modest Lemma",
+  "payout_wallet": "BBdoBtceWDLgXGwji3wKmx8gsxW3Zy5y5WXApNKhp5y7",
+  "server_time": "2026-12-06T09:24:18.229Z",
+  "repo": "bundle:4a1ba0795288dd6c826154250b01699067c63507",
+  "commit": "318c6965fff21c60a3f6f1136d19c17c420a38e4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
