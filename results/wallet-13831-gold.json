@@ -1,0 +1,21 @@
+{
+  "wallet": 13831,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4XDKS-WQDRG-128PQ-DXFNQ",
+  "submission_id": "01a248ce-9c83-77a3-9be7-3b692ab053fa",
+  "title": "Cogent Signal",
+  "payout_wallet": "FLAVDx4EMCr7C3jYHdaFrMqUjQ7p71qfpW8Wk96iSzQx",
+  "server_time": "2026-12-06T00:43:49.751Z",
+  "repo": "bundle:878502dfbb843da17418ff36768f0d489d6bfc32",
+  "commit": "2c0aa8f1769b38ed927dc3785d86373d37846e29",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
