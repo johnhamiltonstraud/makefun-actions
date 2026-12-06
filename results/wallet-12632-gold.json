@@ -1,0 +1,21 @@
+{
+  "wallet": 12632,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MK4GB-715GP-039DQ-FCNHH",
+  "submission_id": "01a24ab6-b697-77e0-929b-0b76c06d26c4",
+  "title": "Kind Ion",
+  "payout_wallet": "48ECD2duTDnqJXxcZLVKFNxCbZDU4W9iBLJAXWfiYCq8",
+  "server_time": "2026-12-06T09:36:57.994Z",
+  "repo": "bundle:61ac0dc7473189859536a2d707558e971b1307e3",
+  "commit": "3963199d7d757872dc8778381a491f7288c612ae",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
