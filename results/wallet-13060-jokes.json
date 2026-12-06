@@ -1,0 +1,21 @@
+{
+  "wallet": 13060,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DDZMF-7ARV4-3N3MH-1E9SF",
+  "submission_id": "01a249d7-c188-77b5-abc6-6619ef9fa3f6",
+  "title": "Kind Meridian",
+  "payout_wallet": "6ceTDb1VyjHRYSSdKWH3f657wqspsJNBR9Vc1zzTNEhZ",
+  "server_time": "2026-12-06T05:33:26.262Z",
+  "repo": "bundle:959d7626926d0c730aea7e9f17b196719238ef46",
+  "commit": "ae815f564753d398d8bbcd0e1a368d5dce217c93",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
