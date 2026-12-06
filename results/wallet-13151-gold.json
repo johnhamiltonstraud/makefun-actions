@@ -1,0 +1,21 @@
+{
+  "wallet": 13151,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XZ9J3-T56D8-3377F-Z1B22",
+  "submission_id": "01a24a0c-a82b-74f4-8a0e-facbedf0f73c",
+  "title": "Polar Lantern",
+  "payout_wallet": "9sqqk5kPE7SWhmQetVzmY4QGqqjhwUnYTiHkRRrYAt2j",
+  "server_time": "2026-12-06T06:31:13.186Z",
+  "repo": "bundle:724efeba6f03902e847749a53fd47919a0fa34b0",
+  "commit": "f405ef07fb101257da248a5a2354b7393693a134",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
