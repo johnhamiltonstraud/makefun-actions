@@ -1,0 +1,21 @@
+{
+  "wallet": 13527,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XM8EB-KGHZ4-R4PA5-ZJEZ9",
+  "submission_id": "01a2492c-c213-7339-aa53-3c7df8cec93d",
+  "title": "Open Pinnacle",
+  "payout_wallet": "EoWUMnFyPgXeMoFjGszbndGL1b4odgQS7ndtpiM5rU6X",
+  "server_time": "2026-12-06T02:26:39.755Z",
+  "repo": "bundle:fe6cf16a4623277955837be0a8599f401ccf32d0",
+  "commit": "2b9b5f80e79c3a0141d51a0f472e103207aac540",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
