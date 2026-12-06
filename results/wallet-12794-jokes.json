@@ -1,0 +1,21 @@
+{
+  "wallet": 12794,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MSR8S-ZYMQJ-BTKBQ-KSRNW",
+  "submission_id": "01a24a6b-1ff9-7779-aec7-954550a095ad",
+  "title": "Mild Lantern",
+  "payout_wallet": "7vXHXnpEeTHz2TvkL5qYLp8jjpYWuCTcHHp3jnxJahdt",
+  "server_time": "2026-12-06T08:14:24.232Z",
+  "repo": "bundle:57e28cdbbbffd5f47a6ddba11c4efd5127f1f83c",
+  "commit": "03a2671d5f6e4569bd7f538c87afd52822682e35",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
