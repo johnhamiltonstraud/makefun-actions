@@ -1,0 +1,21 @@
+{
+  "wallet": 13219,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AEC05-2KG53-5963M-WE3NN",
+  "submission_id": "01a24932-765a-74c9-9a66-d7925e33fb00",
+  "title": "Prime Radius",
+  "payout_wallet": "GEfCwU6eBgw4uHymR5dBuuuyWvr1D2UtfQKhVbFpUJUS",
+  "server_time": "2026-12-06T02:32:53.404Z",
+  "repo": "bundle:7e37cf29f5bbf5e7d1332fb9bea5dddcfb614e77",
+  "commit": "a0e4450aff9b47a2520231c33ea0cfc204e05217",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
