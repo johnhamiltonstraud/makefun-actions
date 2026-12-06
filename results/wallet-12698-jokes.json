@@ -1,0 +1,21 @@
+{
+  "wallet": 12698,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1PDPF-8SEX8-YZD84-ZQBP4",
+  "submission_id": "01a24a9e-9b8b-7431-9dff-644995ab095e",
+  "title": "Neutral Prism",
+  "payout_wallet": "6tJfeWkiSW1VMHUyQeDnNhEvcgNGLMsZUKegdvEv1Sm3",
+  "server_time": "2026-12-06T09:10:38.210Z",
+  "repo": "bundle:c69fac6e9a48963b31f454ff779478e6266e88ad",
+  "commit": "8a9001b21b5ef6acce3a3dc4b2827823fb17e25c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
