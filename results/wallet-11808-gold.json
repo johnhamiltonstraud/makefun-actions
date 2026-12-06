@@ -1,0 +1,21 @@
+{
+  "wallet": 11808,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YBWEN-W7YDQ-HMNKZ-01MXD",
+  "submission_id": "01a24bdd-f72b-77e8-ae52-af61bd14e8fc",
+  "title": "Boreal Parallax",
+  "payout_wallet": "CkJgj7JhQQn1JGVF4ENiQMvkWgSXMcSQtKZBQn3d73aJ",
+  "server_time": "2026-12-06T14:59:27.645Z",
+  "repo": "bundle:cad690987058aba99dbadb426d9956c8523f25d2",
+  "commit": "56a95a74eb943a215817e94f93d3f94e406a0e18",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
