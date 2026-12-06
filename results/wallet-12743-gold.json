@@ -1,0 +1,21 @@
+{
+  "wallet": 12743,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-74GCD-SWMJ4-R93T9-5DV9R",
+  "submission_id": "01a24a76-a0e9-70ee-aa78-8d9317358711",
+  "title": "Limber Index",
+  "payout_wallet": "8wVNMTPtLJHsrEyzvXUzHfDa2NBfpZcw92E8ymQnuLSQ",
+  "server_time": "2026-12-06T08:26:58.138Z",
+  "repo": "bundle:a324b4e67b30a3be8b50505d30b4b75be62858b6",
+  "commit": "fff2219a066dd7d52bd5803b341b548b51d2f759",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
