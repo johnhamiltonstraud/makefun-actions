@@ -1,0 +1,21 @@
+{
+  "wallet": 12615,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DFZD5-7TH0S-B06EP-Q4T4T",
+  "submission_id": "01a24c36-f9c3-75cd-99b2-036ad2b52034",
+  "title": "Incisive Crystal",
+  "payout_wallet": "BSuU87b3o39UioEDBNpNDGDSKvSji7chJH4RyqjAKyn7",
+  "server_time": "2026-12-06T16:36:41.020Z",
+  "repo": "bundle:1247771d77beb5c0a2fa61699a0a5e5f644a8329",
+  "commit": "8c32d2d219153ab145c5c78c7fd3eb977de384c0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
