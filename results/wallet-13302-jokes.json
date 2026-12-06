@@ -1,0 +1,21 @@
+{
+  "wallet": 13302,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MDPSE-SAKQB-9H3XK-7N7GD",
+  "submission_id": "01a2491c-a9d9-766a-84df-66ef5277ff69",
+  "title": "Lucid Lattice",
+  "payout_wallet": "Au6U7udvnWZPavxU1zPMCLULWZRUDN5ASKd9oACmnfVL",
+  "server_time": "2026-12-06T02:09:04.755Z",
+  "repo": "bundle:a197e655717eeb6a5addc842ce314f638f70c71a",
+  "commit": "88b72a25be6cb1bf5c105cd57cd5d40f5f0ddcef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
