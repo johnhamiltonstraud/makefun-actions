@@ -1,0 +1,21 @@
+{
+  "wallet": 7264,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SETJ5-CAZ94-W8NXW-00D23",
+  "submission_id": "01a248cc-91ed-7550-af06-279a92837cdf",
+  "title": "Merry Obelisk",
+  "payout_wallet": "B4g289dwrPRiAMDENFCennMPyTyR8CtAD7mDxJ7rnfoH",
+  "server_time": "2026-12-06T00:41:35.810Z",
+  "repo": "bundle:0e9814405d224f74f79fb7021eeb74c98279d37f",
+  "commit": "a7aa8994412a64d9ac376b9b50d42f5c8b8fe60a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
