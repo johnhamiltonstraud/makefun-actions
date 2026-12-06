@@ -2,10 +2,20 @@
   "wallet": 13081,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:20:04Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BV2Z5-ED857-1XTCX-ZYTAZ",
+  "submission_id": "01a249c9-6a53-7098-b364-613cd0e40a22",
+  "title": "Neat Quill",
+  "payout_wallet": "GtAymXMNpTeYQq2JWizhzGnVsX6pdZUbd1zZEc7kpNU8",
+  "server_time": "2026-12-06T05:17:46.439Z",
+  "repo": "bundle:2d65bb13ba681cb19d3e7fb712745a4ad97e619d",
+  "commit": "3f047beaaad569a0dd7b09b3c95cd8d9a7d4aa40",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
