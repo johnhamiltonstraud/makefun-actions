@@ -2,10 +2,20 @@
   "wallet": 13082,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:55:31Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EX416-93DJA-3RWAM-ATM5C",
+  "submission_id": "01a249c4-04a7-70ee-a294-0203f38984d1",
+  "title": "Fervent Foundry",
+  "payout_wallet": "2XcSXczFafUL8TSxHm2giTscL9ckoZzis29MLzBsPSYj",
+  "server_time": "2026-12-06T05:11:52.734Z",
+  "repo": "bundle:3eda42934417f6dd7f0cfdd0e917fa7305aaa8ce",
+  "commit": "e22c3e364e5f8b5b4d0d3fc9c8db6993e78fa7f6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
