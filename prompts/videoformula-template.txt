@@ -1,0 +1,27 @@
+You are building a make.fun bounty entry in this session. First, the anchor line the kit's init printed — quote it exactly in your work: makefun anchor __ANCHOR__ round __ROUND__
+
+TASK: Write a pure-stdlib Python 3.13 program, main.py, plus a short README.md, in the staging directory __STAGING_DIR__/ . The program writes ONE original AI video formula text to entry.txt and nothing else. The exact entry text is:
+
+__ENTRY__
+
+Rules for the entry text:
+- It must be byte-for-byte identical to the text above (1 to 1000 characters, UTF-8, multiple lines allowed, no trailing newline).
+- It is a complete, repeatable formula for AI animation video: a prompt template, a workflow step by step, a tool chain with exact settings, how character / sound / visual quality are locked, the formula applied scene by scene to the Milo the Orange Cat story, and how consistency carries from scene to scene.
+- Do NOT change any word, number, or punctuation. Do NOT add any other text, title decoration, or commentary outside the entry. No network, no randomness, no clock. The program must run twice and write byte-identical output (verify with sha256 on two runs).
+
+OUTPUT PATH RULE (mandatory — the grading sandbox runs main.py with the repository READ-ONLY, so a write beside main.py alone FAILS the graded run with exit 1; this exact pattern is proven by scored entries): in main(), FIRST write the entry to os.environ.get('MAKEFUN_OUTPUT_DIR') when that variable is set (create the directory if needed, write entry.txt there). Then, as a best-effort copy, try to write entry.txt beside main.py (Path(__file__).resolve().parent / 'entry.txt') inside try/except OSError — if the repo directory is read-only the copy is skipped, never crash. If neither location worked, write '/output/entry.txt' (create /output if needed). NEVER write to any other absolute path, and NEVER use a relative Path('entry.txt'). Open every file with encoding='utf-8'. Write EXACTLY the entry bytes — no newline at the end, no extra text, no BOM. At the end of main(), print one short line (for example print('entry written')).
+
+AUTHORSHIP (the site's transcript check enforces this — a copied file FAILS):
+- TYPE EVERY LINE of main.py yourself with write/edit calls in THIS session. NEVER copy a file (no cp, no shell copy, no pasting code from a tool result or message).
+- Do NOT read, open, or copy main.py from ANY other wallet's entry.
+- NARRATE your progress in TEXT at least 6 times across the session (short updates before/after each major step). Turns that only call tools do not count toward the 5-text-turn minimum.
+
+SPEED (builds are timed — do not dawdle):
+- Write main.py in TWO steps, no shortcuts. Step 1: write a minimal version that writes the entry beside main.py only, run it once, and verify the output. Step 2 (MANDATORY, do not skip): edit main.py to the full output-path rule above (MAKEFUN_OUTPUT_DIR first, repo copy in try/except OSError, /output fallback, final print), re-run main.py, and verify the output is still byte-identical. Do not re-render or iterate for cosmetic tweaks beyond that.
+- Quote the anchor line FIRST, before any other work.
+
+QUALITY GATES (do all of these before finishing):
+1. Run main.py twice into separate output dirs, compare sha256 — must be identical.
+2. Check entry.txt: 1-1000 characters, no trailing newline. Nothing else in the file.
+3. REVISION RULE (mandatory): the Step 2 edit above IS your revision — the final main.py MUST take its final content from 2 or more write/edit messages. A file written once and never revised FAILS the kit check (thinking_revised). If you have made only 1 write/edit call to main.py so far, you MUST make another genuine edit before finishing. IMPORTANT: even if your Step 1 draft already contains the full output-path logic, you MUST still make a second, separate write/edit call to main.py afterwards (for example, reword the final print line or add a short comment) — a single write/edit message for main.py fails the check no matter how complete that one version is. Never finish with main.py written by only one message.
+4. README.md: one short paragraph describing the entry (the AI video formula) and how to run (python3 main.py).

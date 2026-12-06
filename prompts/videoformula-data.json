@@ -1,0 +1,5 @@
+{
+ "videoformula": {
+  "6204": "MILO FORMULA — Kling 2.1 + ElevenLabs. Sheet (paste verbatim each scene): \"Milo, small orange tabby, big green eyes, blue knitted scarf, Pixar-style 3D, soft fur, warm rim light.\" Seed 424242 fixed; ref image = Scene 1 still, IPAdapter 0.65 each scene. Template: \"[CHARACTER] + [ACTION] + [LIGHT] + [CAMERA], 9:16, 24fps, smooth motion, no text.\" Workflow: 1) stills in Midjourney v6 (seed 424242), 2) Kling image-to-video 5s, creativity 0.35, relevance 0.8, 3) ElevenLabs \"Warm Storyteller\" stability 0.5, 4) CapCut assemble, rain -18dB, piano -24dB. S1: Milo walks alone in drizzle, lantern unlit, push-in. S2: lantern glows warm gold, rain turns to sparkles, close-up. S3: Milo shares light under one big umbrella, friends gather, wide. Sound: same rain loop + piano all scenes; Milo meow = same voice clip. Quality: 1080x1920, 24fps, one Pixar style, smoothness 0.7, no shake. Consistency: same seed + sheet + ref image + audio bed copied scene to scene; check each scene vs Scene 1 still."
+ }
+}
