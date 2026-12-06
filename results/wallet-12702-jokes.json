@@ -1,0 +1,21 @@
+{
+  "wallet": 12702,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EBN8K-YDQMZ-R9JR2-H9T7K",
+  "submission_id": "01a24a9b-664d-7350-ad52-a1bc7c16e643",
+  "title": "Marine Nexus",
+  "payout_wallet": "AiHJ6hXYdEVZA8U2c2pMRjGZTMV3d3SBy6DYWzHnF8t1",
+  "server_time": "2026-12-06T09:07:07.970Z",
+  "repo": "bundle:52c361f4a02872423ed6eb7ec6d55fc65836aede",
+  "commit": "f866e60f9844243d7cfb2b5fd8814a21397fb677",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
