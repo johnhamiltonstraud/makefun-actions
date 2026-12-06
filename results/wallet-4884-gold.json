@@ -1,0 +1,21 @@
+{
+  "wallet": 4884,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C9PAC-FA5P5-CYPZC-JXBMZ",
+  "submission_id": "01a24b4a-9bd9-7100-b3eb-093536a9f1ec",
+  "title": "Austere Flux",
+  "payout_wallet": "Ees9Aj3cU8RC83QQYngrE7g9ZM1gJ7YA7VrrQti4Swyv",
+  "server_time": "2026-12-06T12:18:30.473Z",
+  "repo": "bundle:669b2b670688aa8d491e6ca20695aa9869afce73",
+  "commit": "11475bd5f363074ac233b38f53c7995445089d1f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
