@@ -1,0 +1,21 @@
+{
+  "wallet": 13911,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0WV2S-AWA8Q-0WKN6-C9HS8",
+  "submission_id": "01a248b0-5342-7329-bd34-1f1ceee6139a",
+  "title": "Adept Resonator",
+  "payout_wallet": "3xk4u8VfYsWuY5ZzYcxoKPfi5acqa2rsJ3eZHHaLYqwJ",
+  "server_time": "2026-12-06T00:10:44.917Z",
+  "repo": "bundle:b3f8814f0e169314b9fc7ac303b69727dba91ac3",
+  "commit": "5c1a23b960a4883adfd6ad86ee732e6c2dad8d36",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
