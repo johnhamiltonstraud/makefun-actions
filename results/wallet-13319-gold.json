@@ -1,0 +1,21 @@
+{
+  "wallet": 13319,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SCA43-QMJP3-Q2AVH-7HMPB",
+  "submission_id": "01a2498b-6d68-7620-8f46-3cbfb509bb7b",
+  "title": "Candid Lens",
+  "payout_wallet": "Ar7RejEgyvjxqaWAbRPRdacL3QknfgnockxLZNFJitpZ",
+  "server_time": "2026-12-06T04:10:04.001Z",
+  "repo": "bundle:9be465a96e12414fff315d7239256a268ff11f85",
+  "commit": "6fb31894f2495630faffa138937758df7126eb74",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
