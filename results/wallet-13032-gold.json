@@ -1,0 +1,21 @@
+{
+  "wallet": 13032,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5AYEF-5CV5F-Y5FCD-21ZVN",
+  "submission_id": "01a24a72-a711-7413-a530-a39d91585255",
+  "title": "Deft Lantern",
+  "payout_wallet": "44LUzAxWzuU2iZVpGpXbg4sCv6fdk1CKFYRHSs2z3uVP",
+  "server_time": "2026-12-06T08:22:37.564Z",
+  "repo": "bundle:7fad2266775b16002219d91400526531bcf21a62",
+  "commit": "7d8dd4c347e7210f0eca5516e391e11f4e830361",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
