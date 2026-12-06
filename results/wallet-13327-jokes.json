@@ -1,0 +1,21 @@
+{
+  "wallet": 13327,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-32MCN-G0PFT-TWG63-7RVH3",
+  "submission_id": "01a24912-63bf-7070-a33a-1e79c9c20c12",
+  "title": "Civil Apex",
+  "payout_wallet": "9WvzX8NYUF5H2Wt8DDeBEJ59rPdUNmVSnUC3FQDCSCXj",
+  "server_time": "2026-12-06T01:57:51.634Z",
+  "repo": "bundle:d5151e04a1984ed74301f5c298bd5573e6ab5227",
+  "commit": "3d33f3dd0589a7c437880c00fab3bd2e0314d7c8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
