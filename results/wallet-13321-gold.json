@@ -1,0 +1,21 @@
+{
+  "wallet": 13321,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MJHVC-3SYZY-C76AQ-M83XG",
+  "submission_id": "01a24984-efe9-763a-9863-38502ecf145d",
+  "title": "Native Lantern",
+  "payout_wallet": "3ypKwReJUfpmEw2Kpc3FTvZLX66hznzno6KWnaXRsWLr",
+  "server_time": "2026-12-06T04:02:58.658Z",
+  "repo": "bundle:ef7c88fcc4dee6f5d726050348d563fac4088ec7",
+  "commit": "b675bcb61d5b216808bcb3937039139e9365a709",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
