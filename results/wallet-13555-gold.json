@@ -1,0 +1,21 @@
+{
+  "wallet": 13555,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WXFKS-X7P5K-AXSZ9-714RV",
+  "submission_id": "01a24929-a31d-70ae-95b0-ab54df1df8cc",
+  "title": "Ardent Relay",
+  "payout_wallet": "Bgwh7Fev5dvk3PcWGtx1t6ZcX1agi9yVFLfyu7yUtt4e",
+  "server_time": "2026-12-06T02:23:15.211Z",
+  "repo": "bundle:bb17e53848b43f0c2aac809a44a4f2ddea182895",
+  "commit": "fef2b0809534ed7f38d9ef9e00cbc6ae64c0efeb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
