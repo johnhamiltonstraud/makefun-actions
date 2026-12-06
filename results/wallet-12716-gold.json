@@ -1,0 +1,21 @@
+{
+  "wallet": 12716,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DFXEF-FQC7M-HPJKM-E1FM4",
+  "submission_id": "01a24a92-e5fa-70a0-8fae-fec280b1add4",
+  "title": "Fervent Eclipse",
+  "payout_wallet": "4zAWVzW9hpCMbifri8KWPW9CDESdLT2KJqjzyLi11vyn",
+  "server_time": "2026-12-06T08:57:50.787Z",
+  "repo": "bundle:9e8456d3ce80520bcc9fd30a61a55e120236ef7a",
+  "commit": "e6b8dd06fe7ee2b36634cd95ddbe22b39df7dc6e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
