@@ -1,0 +1,21 @@
+{
+  "wallet": 13372,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JTFC3-RZ6GT-1GQ66-4HDM1",
+  "submission_id": "01a24970-86d9-7628-9818-f4577d55dbc6",
+  "title": "Civil Flux",
+  "payout_wallet": "B7aSSrHcbVQug4Bodogj7PFijJvwNvEsJ5S2YxWWNYBc",
+  "server_time": "2026-12-06T03:40:41.030Z",
+  "repo": "bundle:246c9156ea934a29c1c82928ac4c30d907aa0e4a",
+  "commit": "42ed84126216b1ce3757e7dd56b25f7db9bef7fa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
