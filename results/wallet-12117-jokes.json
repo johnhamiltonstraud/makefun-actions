@@ -1,0 +1,21 @@
+{
+  "wallet": 12117,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H4XBD-22XEY-HZRCC-2HX84",
+  "submission_id": "01a248c6-da9f-7757-98ec-022efa0ed4e9",
+  "title": "Marine Node",
+  "payout_wallet": "Fj1HitHMquLTSsRHtS7FD1L7bokC5MZNdMQQfhCgfedW",
+  "server_time": "2026-12-06T00:35:21.364Z",
+  "repo": "bundle:619a6f714c350742b380b64385b831c7734db31a",
+  "commit": "cbf993cda87195e7a8ca46e1f013f6b4d7a5299c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
