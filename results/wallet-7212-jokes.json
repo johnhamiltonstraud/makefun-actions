@@ -1,0 +1,21 @@
+{
+  "wallet": 7212,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1PRZV-RZYKY-VE7Z9-1MGQ0",
+  "submission_id": "01a248cb-9509-71d4-82ae-de1ee1c9bd39",
+  "title": "Frank Magnet",
+  "payout_wallet": "LZ1FbLawEuDW5Fwfd3D4iHHessZWSNLZH58tnyiSe5S",
+  "server_time": "2026-12-06T00:40:31.198Z",
+  "repo": "bundle:6b045906fd083dbd9eaba1f4ab07ad57210bb6a1",
+  "commit": "453030096d811d8312174ffc37445149f1e19e6d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
