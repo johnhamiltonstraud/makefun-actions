@@ -1,0 +1,21 @@
+{
+  "wallet": 13565,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5AXJC-ZSW11-3BRA9-SAJN3",
+  "submission_id": "01a24924-86e0-755a-b46a-9dac9a263849",
+  "title": "Neat Parallax",
+  "payout_wallet": "CBc6tWRugqzjDhcDD4ERYsTNUcxXidrizQ4Uq4H77JSr",
+  "server_time": "2026-12-06T02:17:40.304Z",
+  "repo": "bundle:31431a939db55738a799ca42e116ea112d56626d",
+  "commit": "932a3748b45f94dcf941aa010d45d5c238e20ca2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
