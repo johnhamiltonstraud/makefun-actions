@@ -1,0 +1,21 @@
+{
+  "wallet": 12693,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TZHPC-J5JEB-2PRPZ-JYDYD",
+  "submission_id": "01a24aa2-864e-7316-aad3-244df9da7602",
+  "title": "Mindful Plinth",
+  "payout_wallet": "HN2CwpDWS63NVzVca8CSroHyV99zRqHPxnTcv66rF1Ph",
+  "server_time": "2026-12-06T09:14:54.920Z",
+  "repo": "bundle:6070356f65097ceea4398606c408904ba6f55fc2",
+  "commit": "684acc4675880e82f63ed20ddecd65c9c0fbf2e0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
