@@ -1,0 +1,21 @@
+{
+  "wallet": 12005,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K4NQ6-AYDZ4-S4B4J-3536B",
+  "submission_id": "01a24bee-3672-718a-9c03-0f662320d387",
+  "title": "Modern Obelisk",
+  "payout_wallet": "3fXck3GpX7KssQyhVCVoPZajBDK2vXnoUWGbCRK7Rc3B",
+  "server_time": "2026-12-06T15:17:12.421Z",
+  "repo": "bundle:a7d915aa7d326546276c9f5be5e0e615db96b8b5",
+  "commit": "66b1c881ff259fe26adad545d502ba7f6020440d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
