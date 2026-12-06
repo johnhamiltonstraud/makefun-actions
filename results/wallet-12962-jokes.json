@@ -1,0 +1,21 @@
+{
+  "wallet": 12962,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1AJ03-F3BGW-MH0RB-2079K",
+  "submission_id": "01a24a2d-5f39-72c5-9f91-a988ba84356f",
+  "title": "Constant Palette",
+  "payout_wallet": "HWLAnTvVsPXgcBysqaHmjsSa831ax9zbVkm9vRNShqc4",
+  "server_time": "2026-12-06T07:06:57.137Z",
+  "repo": "bundle:0d4dac0c13f9c64177c94f5dfa9adabde94a4d74",
+  "commit": "d367fcbaa4919543d25aa319f7df0f6a508bc72f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
