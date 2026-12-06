@@ -1,0 +1,21 @@
+{
+  "wallet": 13874,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7JGWC-ESGTN-8CM6C-GVNPH",
+  "submission_id": "01a24c0c-b471-773d-b552-53131e2340d6",
+  "title": "Honest Nova",
+  "payout_wallet": "CLZCrfR5AB8yy3Rzcxtqr3hJYQxv25awTj9bPX98vyd8",
+  "server_time": "2026-12-06T15:50:30.764Z",
+  "repo": "bundle:73aa6a0c31e8d12055592bed3ff8de6e39e0e705",
+  "commit": "5cba005a0cdfce4fd29d4c1f36f76801ff07a615",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
