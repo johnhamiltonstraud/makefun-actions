@@ -1,0 +1,21 @@
+{
+  "wallet": 13202,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VV7FP-WR5E7-SQ2KY-73B8N",
+  "submission_id": "01a249e8-85b8-7319-a4a3-11d18b35e150",
+  "title": "Cardinal Corona",
+  "payout_wallet": "HaqWozti2f6DUKnMQCy8NZ8Th8PaQaeD1VbgxN54gViY",
+  "server_time": "2026-12-06T05:51:45.071Z",
+  "repo": "bundle:834b308ca36e3f052a8d306c70931e9309752096",
+  "commit": "8d93eeb3cdcb2e892418b4a9e141822ff0094e87",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
