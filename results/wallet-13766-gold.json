@@ -1,0 +1,21 @@
+{
+  "wallet": 13766,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-89MMV-R0XW2-2HA39-K9GTC",
+  "submission_id": "01a248e5-c69d-7049-b2fb-5df97b419f01",
+  "title": "Adept Crystal",
+  "payout_wallet": "FT7zCK8sbQhRSprLVdfan8zGFmaqgVuXWe6NPF3arZbF",
+  "server_time": "2026-12-06T01:09:07.855Z",
+  "repo": "bundle:241614283acc97dfe4aba963559e0f9aa5ffbfed",
+  "commit": "3703302528e23c88cba922b8117829f2b80d645f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
