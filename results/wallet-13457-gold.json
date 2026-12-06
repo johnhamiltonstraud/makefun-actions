@@ -1,0 +1,21 @@
+{
+  "wallet": 13457,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BMSAR-5RZ67-8S2VX-P51AX",
+  "submission_id": "01a24945-0ff1-7632-a634-bd8245ac5434",
+  "title": "Onward Echo",
+  "payout_wallet": "E35Us513wfUf7hFDziuyen3YC1AzNq9uGFaNREkegkz8",
+  "server_time": "2026-12-06T02:53:12.141Z",
+  "repo": "bundle:53676172644ecd634903175b2a7bfda5822ef111",
+  "commit": "0a6d7df5169b80bac2ec11110c116c7910f60981",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
