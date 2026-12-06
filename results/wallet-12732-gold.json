@@ -1,0 +1,21 @@
+{
+  "wallet": 12732,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E7NV7-S0J36-43V8F-E9FXH",
+  "submission_id": "01a24a86-2914-70f6-bc87-9d6867d14d03",
+  "title": "Incisive Signal",
+  "payout_wallet": "ERbqbS1BuPr3MoBkU5iovTZiQst3AY9NYVCTmVtDJGdE",
+  "server_time": "2026-12-06T08:43:56.045Z",
+  "repo": "bundle:bb7fba88b8b4e9b173df6a3ceaaa2a6079a8c87e",
+  "commit": "a1a37806376e7b951d4b3539b3e2d84d5241350d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
