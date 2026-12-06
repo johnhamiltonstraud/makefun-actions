@@ -2,10 +2,20 @@
   "wallet": 12772,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w12772-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T15:46:52Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KJ4TV-TAMYC-S7RDP-45DYC",
+  "submission_id": "01a24c1a-22fc-7756-9011-4f17d1575b2b",
+  "title": "Onward Prism",
+  "payout_wallet": "6nAT78VKzbWj1UQcTzanm7oAZ2hBDL6NAMAULhKezkmr",
+  "server_time": "2026-12-06T16:05:10.892Z",
+  "repo": "bundle:95444ebed162251c43caa7053fa90eb249672df6",
+  "commit": "14a12d5b701c8d335300e9c62dc9bbaf79efd8ca",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
