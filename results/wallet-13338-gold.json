@@ -1,0 +1,21 @@
+{
+  "wallet": 13338,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BHZR4-6V85Z-MERJD-DW6WP",
+  "submission_id": "01a2497f-f3d1-74c9-b74e-63acc7f39924",
+  "title": "Modern Sonar",
+  "payout_wallet": "7z22fqDmAAQg7t6GYD7PBrnwRcEFRTV6q9xsYQpnuNfP",
+  "server_time": "2026-12-06T03:57:31.973Z",
+  "repo": "bundle:ed75b096cc1613986c03827b1836072d66f58816",
+  "commit": "e937aa6712e9fed16006f780dad324f98f33aecc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
