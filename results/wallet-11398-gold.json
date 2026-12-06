@@ -1,0 +1,21 @@
+{
+  "wallet": 11398,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z1677-RDJFK-VY17C-N75XW",
+  "submission_id": "01a24b8f-0478-771a-a94c-8b9726304f10",
+  "title": "Ample Ember",
+  "payout_wallet": "Dqnixn77rmuXw4rvsqzUWHRasroiErfAALHuFhjBzCh8",
+  "server_time": "2026-12-06T13:33:13.711Z",
+  "repo": "bundle:094b23cc51266da8d25fa73e367f8c35ad2de279",
+  "commit": "50d3bad409015fdf8236315ef7ebbb2fc11e35a0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
