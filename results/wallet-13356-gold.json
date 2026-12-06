@@ -1,0 +1,21 @@
+{
+  "wallet": 13356,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SGSKN-GHPKR-TTENM-HBC6S",
+  "submission_id": "01a24979-8084-752f-88f9-dbca1945308d",
+  "title": "Onward Galaxy",
+  "payout_wallet": "EPFN5oi9oyPu3XLBVxgfF8QbaC5MZDJYYXtvZzNyXJXc",
+  "server_time": "2026-12-06T03:50:29.202Z",
+  "repo": "bundle:09f354ac4a45bad44394eb064ad18232596b14ce",
+  "commit": "ba8418be0fef88305271b37694b5d325299edbc0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
