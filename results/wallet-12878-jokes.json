@@ -1,0 +1,21 @@
+{
+  "wallet": 12878,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AQK9Y-GSRZ0-AKCYZ-BD0G0",
+  "submission_id": "01a24a45-952d-76ca-a6f2-760af7a5b457",
+  "title": "Lucid Eclipse",
+  "payout_wallet": "5s8a48EBti2L3Yd3AdN8XjQu8BWDbvbCDrpWDB1vmUt4",
+  "server_time": "2026-12-06T07:33:23.873Z",
+  "repo": "bundle:be595c004dabc21e310c225ece5029aba2d9700c",
+  "commit": "530c0c772f0bd8e940f976a5234e4c8c9536bbff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
