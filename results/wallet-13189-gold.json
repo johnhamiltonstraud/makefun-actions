@@ -1,0 +1,21 @@
+{
+  "wallet": 13189,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y4613-59ZJQ-YVNNB-HSBYH",
+  "submission_id": "01a249f5-f61c-7320-b1d7-0bf6fe3c2082",
+  "title": "Neutral Forge",
+  "payout_wallet": "5NzirAQEKSLN7kNPKHdJfTvuNf5UFLX5fz2oZgGxXmU3",
+  "server_time": "2026-12-06T06:06:25.809Z",
+  "repo": "bundle:835e617caab0b5d8670cdde3aafba9d2a23653b6",
+  "commit": "231963b2e5474d71729d9a609313613c389f353f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
