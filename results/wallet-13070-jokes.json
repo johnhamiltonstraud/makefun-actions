@@ -1,0 +1,21 @@
+{
+  "wallet": 13070,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HD588-YPCP5-H6Z1C-VJQ4T",
+  "submission_id": "01a249c9-e57e-70df-afba-e38389597372",
+  "title": "Mild Horizon",
+  "payout_wallet": "7M7N8Ex1oA4sK6SU7eDwphbyck6XLN4y1A3QjnSdWxTC",
+  "server_time": "2026-12-06T05:18:17.950Z",
+  "repo": "bundle:b073c0599ef232cd418fd7a92001808657d482c3",
+  "commit": "5267fd307b7fa2d29a17fa2b109c63664561cca0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
