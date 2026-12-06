@@ -1,0 +1,21 @@
+{
+  "wallet": 12724,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AMH6F-3R95W-EBZ3E-7469N",
+  "submission_id": "01a24a8b-f3f4-718a-a787-d484b10a9e43",
+  "title": "Fervent Foundry",
+  "payout_wallet": "CcENxd6gaSGupRma2ui6NNzGcxH4wUnHqecbsEMrpvy9",
+  "server_time": "2026-12-06T08:50:15.656Z",
+  "repo": "bundle:d2180983bedef856d411a22f1ecd3f7753213188",
+  "commit": "2a58427c1ede499d2969f8980eab4077fa916554",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
