@@ -1,0 +1,21 @@
+{
+  "wallet": 12904,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KAZP9-WKZSY-JA7PQ-9H6Z4",
+  "submission_id": "01a24a3d-18e0-7300-b708-885d9450180b",
+  "title": "Ardent Magnet",
+  "payout_wallet": "Ho7rqEBFJHq4jPhDTaDCPDyNKH7dhnTHrYQNXRyPUNBi",
+  "server_time": "2026-12-06T07:24:07.761Z",
+  "repo": "bundle:6cf1a3230051396b005fb77172d6afdfd88c524e",
+  "commit": "6a0061d083fcb4bf539a5cabe15f4e70a02e741c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
