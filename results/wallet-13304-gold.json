@@ -2,10 +2,20 @@
   "wallet": 13304,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:50Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5E607-RG0PZ-CRJVE-W1DFP",
+  "submission_id": "01a249d3-c7d9-76d5-9895-24a09a877561",
+  "title": "Proper Quill",
+  "payout_wallet": "GYA8XGNJP4hzLvqa5oU7LQjsusiwcQbTub1ycKk9zeUS",
+  "server_time": "2026-12-06T05:29:05.747Z",
+  "repo": "bundle:95f16cfa4d0ed7e48dbb33af17f83d0ed8565cca",
+  "commit": "946743db829258a616f438d910c722f3a0d72986",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
