@@ -1,0 +1,21 @@
+{
+  "wallet": 12588,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YHTDW-DNZ22-13TR3-KJA5N",
+  "submission_id": "01a24ade-4282-7753-bd7b-0dfd9b63e711",
+  "title": "Clear Forge",
+  "payout_wallet": "6rbJUqD5Qs1zWgJ4pbTgL6NnREwTkGK3vLBkVqLiADse",
+  "server_time": "2026-12-06T10:20:09.723Z",
+  "repo": "bundle:20efd9b83ccfff118d5df05910c95d8e7361f995",
+  "commit": "93e71f53f781d824fc9d7a55662a5273057b1c32",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
