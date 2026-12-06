@@ -1,0 +1,21 @@
+{
+  "wallet": 13820,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6SJDF-MNBJC-2VRCB-VZ6SS",
+  "submission_id": "01a248c4-24b1-7681-97c8-5d2ea5bbba3a",
+  "title": "Fresh Sonar",
+  "payout_wallet": "3gXsBZe15TJkrCs1xonHTxhJGA7dsHpCskW1L9FE3L3v",
+  "server_time": "2026-12-06T00:32:23.678Z",
+  "repo": "bundle:269320538f3b708c667cb7edd4ad60d6a67708e9",
+  "commit": "f6752c1b4851eb5ddc526105ee67effc6b38fe61",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
