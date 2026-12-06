@@ -1,0 +1,21 @@
+{
+  "wallet": 12832,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D8FHZ-ZZ9PV-QPYXG-1SRSR",
+  "submission_id": "01a24aec-aac3-712a-8066-6e7f1107dc2c",
+  "title": "Marine Locus",
+  "payout_wallet": "EPczTfLr7a7xGbxKhjiuFWWwsykDRVPShUZFWENKdtWr",
+  "server_time": "2026-12-06T10:35:53.905Z",
+  "repo": "bundle:40eb03ea7e82bd88837be833140f5e26ef4a5442",
+  "commit": "4cd7595c190dea889a18a7cf0d43e9bf448f52ff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
