@@ -1,0 +1,21 @@
+{
+  "wallet": 12536,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-272BW-2YEY6-TRH2G-JY9M1",
+  "submission_id": "01a24b10-043d-77b3-af58-edf382f3eeb8",
+  "title": "Cogent Kernel",
+  "payout_wallet": "CHYrMyWZeNyjzzaTGzDaXUsg7FozPp5oRP2VnjSiH4aB",
+  "server_time": "2026-12-06T11:14:30.583Z",
+  "repo": "bundle:15f2fe28f6339108d9aeefbb04bd46df70bb8d6e",
+  "commit": "ac913b1baf3af995430e43eadeb106549490bdc0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
