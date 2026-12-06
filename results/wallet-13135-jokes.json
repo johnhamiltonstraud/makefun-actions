@@ -1,0 +1,21 @@
+{
+  "wallet": 13135,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TTKEM-F1B0Z-JKNQS-H6Q1V",
+  "submission_id": "01a24976-3372-72c3-b6c9-2335632b5212",
+  "title": "Neat Radius",
+  "payout_wallet": "7snga8vWuNJuqHbaVYAVi4uZ6U5wUVV5wKuMGNcXQvUv",
+  "server_time": "2026-12-06T03:46:52.905Z",
+  "repo": "bundle:da0fa480d4d1d52ed9caaa3f746c84fcc40fb840",
+  "commit": "5b53d150bc40308317933da37d2c92cc2b601b8c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
