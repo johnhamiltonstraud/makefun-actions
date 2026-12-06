@@ -1,0 +1,21 @@
+{
+  "wallet": 8434,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CMCC3-49BT8-20MF3-KZN6B",
+  "submission_id": "01a24bfe-7ee3-7546-abbd-862cc4952f52",
+  "title": "Fleet Crystal",
+  "payout_wallet": "2pGhPKovGQLxS2mXbLkmrBwroxKE2GPnuvvjVDVhLuMu",
+  "server_time": "2026-12-06T15:34:59.544Z",
+  "repo": "bundle:0406dc8cd348e156752c540027157853ce3cbe37",
+  "commit": "747e9f141d788f208aa48f9dd869a7dc01871d8f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
