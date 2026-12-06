@@ -1,0 +1,21 @@
+{
+  "wallet": 13461,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7ATDY-4Y9CQ-8P1H6-KBZ11",
+  "submission_id": "01a2493d-2d33-73a3-b003-c6e7cce12095",
+  "title": "Limber Locus",
+  "payout_wallet": "H74UrHa9dS61t5GXNqR3aDjJuGUM8bk7E8GNAdVUC9Xm",
+  "server_time": "2026-12-06T02:44:35.749Z",
+  "repo": "bundle:a0da6aeb83fd1a1aeba455ef350552ca9b353fcb",
+  "commit": "19c2a160689450c9f9a72b6ded18828129e00ebc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
