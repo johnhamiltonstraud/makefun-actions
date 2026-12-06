@@ -1,0 +1,21 @@
+{
+  "wallet": 7222,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2KMW5-VF45V-5N33W-HMGKJ",
+  "submission_id": "01a24bc8-b355-76b5-835b-fde97f4e7f19",
+  "title": "Mild Ember",
+  "payout_wallet": "43t3twdTAzXhC5F7kMG9ugzQdZWWjYNUMf72ioQ3d7x4",
+  "server_time": "2026-12-06T14:36:14.018Z",
+  "repo": "bundle:5f28a9901430fffa01bd2e67d250ceaa49d1d654",
+  "commit": "d599b05a27538107dd740c51f6395a31b3255036",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
