@@ -1,0 +1,21 @@
+{
+  "wallet": 12961,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VJZQT-3J01J-C4B2X-G7WCY",
+  "submission_id": "01a24ab3-14f6-735e-aae9-d823b4567323",
+  "title": "Grand Lemma",
+  "payout_wallet": "Ff3vCcUFmyFnSMymLwmM8uhqdgrjVNfPzuYJwhHNKx4K",
+  "server_time": "2026-12-06T09:33:00.015Z",
+  "repo": "bundle:6065d7d238ca2558b502535b95f524231d3f6e76",
+  "commit": "f431b1b4780594138bb5e2c1a9c83494c253b376",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
