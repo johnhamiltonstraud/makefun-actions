@@ -1,0 +1,21 @@
+{
+  "wallet": 13001,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SZC1V-EYA9J-ZYV4D-WVS1Z",
+  "submission_id": "01a24a9f-d3bf-734c-9112-8b7672d94a36",
+  "title": "Fair Lens",
+  "payout_wallet": "Cp8VQ48N6w2fwSvevwKFx9FCJPhvhoKTWzXx4qipUue7",
+  "server_time": "2026-12-06T09:11:58.132Z",
+  "repo": "bundle:6de056c958e7c06b06e947a65324c95b22954ef4",
+  "commit": "0cb91bc95a00ec9ecd451b46588f071a071ab8de",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
