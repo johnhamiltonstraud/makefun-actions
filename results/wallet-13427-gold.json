@@ -2,10 +2,20 @@
   "wallet": 13427,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13427-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T02:58:47Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1WM32-ZF762-A7FRE-HBD9A",
+  "submission_id": "01a2494e-bfd7-718e-afc9-decdfa337650",
+  "title": "Fresh Axis",
+  "payout_wallet": "9BC8xJo3hsEkLKFnHd5wB58itNYytvmijnskBvs9PSYq",
+  "server_time": "2026-12-06T03:03:47.405Z",
+  "repo": "bundle:4ec5c286ef26d8b5b6b18c467cb1ae53f5709431",
+  "commit": "d582aefd2b1b37dc523abe22ba3f33bfadaab50a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
