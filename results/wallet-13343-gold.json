@@ -1,0 +1,21 @@
+{
+  "wallet": 13343,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-G8Y9N-1MFFF-37W7V-W76WP",
+  "submission_id": "01a2497a-71fc-762f-b78c-329452646f6e",
+  "title": "Hopeful Equinox",
+  "payout_wallet": "2nuQgE58c4dxJNymMpFnqh2hLGjjTYVwek3hmzC6Ef3k",
+  "server_time": "2026-12-06T03:51:31.051Z",
+  "repo": "bundle:0f63d8cd2f30000a608386abd1a17bf077b36a3a",
+  "commit": "fea8574048317687d91ae8187bb3ff40c5d3de96",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
