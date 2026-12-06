@@ -1,0 +1,21 @@
+{
+  "wallet": 6601,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KZW3C-4Z624-2SC4Z-CY9RS",
+  "submission_id": "01a24b4a-c3ca-76c8-a88d-312d19c7205b",
+  "title": "Native Galaxy",
+  "payout_wallet": "GKC2bi1pqegDGgJXpZ8hLJYj6A9DnGwDRpg8P6KguPtp",
+  "server_time": "2026-12-06T12:18:40.707Z",
+  "repo": "bundle:b20c43ceeea8472d88412eef02a904b8fea9b5f4",
+  "commit": "444f69ab154ae75eafacfe3664aa752d4941e6fa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
