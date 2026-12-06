@@ -1,0 +1,21 @@
+{
+  "wallet": 13374,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6WWQN-TYK1R-VRP54-CJXRE",
+  "submission_id": "01a248c6-183c-767d-aaed-8e57d9fe3816",
+  "title": "Honest Gauge",
+  "payout_wallet": "FTRpuCnkzbDurf3uksAAHhRQergbpytoMfPDMLhkv4zi",
+  "server_time": "2026-12-06T00:34:31.604Z",
+  "repo": "bundle:21feb1bdfa8e7a7a9fa90108ea770fa5479729cb",
+  "commit": "7d94f8de32625d86b3ce21f8953ced7d72a0fba9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
