@@ -1,0 +1,21 @@
+{
+  "wallet": 8414,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SJPYS-K3KBA-WBBPQ-HNVCP",
+  "submission_id": "01a24c01-d783-7616-9200-1b390a6a10e7",
+  "title": "Oceanic Mirror",
+  "payout_wallet": "4JJqB5auKFmEoHjwji1M6ZwsXqABtZ8hib2WfTG7UHBu",
+  "server_time": "2026-12-06T15:38:38.831Z",
+  "repo": "bundle:4da228aef99e803b977f7aaefe11b036f7689ed7",
+  "commit": "e59b3c0bb020e571f0e6eefdae74de992a55e535",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
