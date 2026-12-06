@@ -1,0 +1,21 @@
+{
+  "wallet": 13658,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8ZNRS-H4PMA-NV69H-G1FPB",
+  "submission_id": "01a24904-ed2d-742d-bb4d-4c7480e8208b",
+  "title": "Grand Atlas",
+  "payout_wallet": "B94byT6azZBs87Yg6nhRffU9VirpRVzdoLKAsqjTpVs3",
+  "server_time": "2026-12-06T01:43:09.344Z",
+  "repo": "bundle:5a55d3a06e1171a8190f3bbda60ef7555ff8e91a",
+  "commit": "e8ba306feaf51d634be997866693aa8579e7329a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
