@@ -1,0 +1,21 @@
+{
+  "wallet": 13013,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E89Q2-EE5QM-EGECG-VQZMD",
+  "submission_id": "01a24a0a-6bff-77b2-a45c-d2952021a214",
+  "title": "Mindful Matrix",
+  "payout_wallet": "5SPVufsqvo1ngDYvA9gdvCfLDSGdZDmg3vchQkA9jcNy",
+  "server_time": "2026-12-06T06:28:46.703Z",
+  "repo": "bundle:ac90e2780b21cb97758d52bb009aee72d6d942e2",
+  "commit": "a4ba90879dd9bbc4c11f34863b94fc5b2c3b4caa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
