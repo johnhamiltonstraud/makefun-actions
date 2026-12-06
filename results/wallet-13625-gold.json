@@ -1,0 +1,21 @@
+{
+  "wallet": 13625,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ABM65-FJB11-CWXMX-3D4B7",
+  "submission_id": "01a24909-05bf-7477-ac22-b79a04bdbe53",
+  "title": "Limber Galaxy",
+  "payout_wallet": "54YDtydhgsTwUkQLfKz2wk7dgjWSvgpcBqbMVkTHYbzw",
+  "server_time": "2026-12-06T01:47:37.776Z",
+  "repo": "bundle:f50857769f43a5d719b62db97075f1fd44c601a1",
+  "commit": "e23d5376b32e77177a3348a6c69a1e38f14a3315",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
