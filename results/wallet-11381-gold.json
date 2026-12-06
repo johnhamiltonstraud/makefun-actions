@@ -1,0 +1,21 @@
+{
+  "wallet": 11381,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DQ3PJ-4H1C5-N3MXD-9R94F",
+  "submission_id": "01a24b91-776c-735c-ad36-a494fdd5c75a",
+  "title": "Prime Cipher",
+  "payout_wallet": "4t7j9MfjWx8Z6iYqcorfCEnBcSyiAgpPw2ecWR8z8Zi7",
+  "server_time": "2026-12-06T13:35:54.213Z",
+  "repo": "bundle:6ba38e77193d1e0963f6bc70f8677fdf824dda48",
+  "commit": "7d284a4b94d8fcce1a0c6a72bc91d727f8308bef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
