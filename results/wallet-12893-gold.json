@@ -1,0 +1,21 @@
+{
+  "wallet": 12893,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4EJZK-YM9YN-FEP57-2B8TP",
+  "submission_id": "01a24a45-b845-7538-a640-9296db7a54b2",
+  "title": "Cogent Obelisk",
+  "payout_wallet": "2nZet8uspGShZwhe5zapw4iQ3HDFBRRWdduETpc8TgwU",
+  "server_time": "2026-12-06T07:33:32.863Z",
+  "repo": "bundle:7d8b51dfbbd4388f13c58fd165a624f8da74598b",
+  "commit": "8364037e914ae8839e9237cba673063171e9c7fb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
