@@ -1,0 +1,21 @@
+{
+  "wallet": 11920,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2K92Q-3YRQP-S452Z-KDN4V",
+  "submission_id": "01a24ad8-6d6b-7578-ac2f-092992bcb4e5",
+  "title": "Mindful Resonator",
+  "payout_wallet": "9P5KUo1DgaBjAPdQhCVy4DtneDZwWTARqmqLXQCP15ar",
+  "server_time": "2026-12-06T10:13:47.488Z",
+  "repo": "bundle:8379ae0b6a7cac1b1b768e63a7a95cbb71c1b881",
+  "commit": "344535f6bf2a28a78299b9882e9736a24f426953",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
