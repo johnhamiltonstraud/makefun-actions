@@ -1,0 +1,21 @@
+{
+  "wallet": 13201,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5YM3M-1YSFD-DDNXF-7ZJJN",
+  "submission_id": "01a2493f-fd1b-7105-8420-6be2d26811bc",
+  "title": "Firm Relay",
+  "payout_wallet": "UjL5Eib9CqkEthoJG7twDNzajk9k8rjiAV2F3j445AK",
+  "server_time": "2026-12-06T02:47:40.041Z",
+  "repo": "bundle:e4b25981c0b65bbd630bc42ce7f4cb789a80bd23",
+  "commit": "18990ce2470ccc8fa0d3a8d3394b449f3188c3e9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
