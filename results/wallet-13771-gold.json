@@ -1,0 +1,21 @@
+{
+  "wallet": 13771,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JAP45-R68FH-0G1VV-XSNBF",
+  "submission_id": "01a248e5-590c-71e7-a521-054878c71cf3",
+  "title": "Agile Atlas",
+  "payout_wallet": "GNvepeaJdg9eQts65ja4HLrxcxxyKGm2zySB2VnUoBDo",
+  "server_time": "2026-12-06T01:08:39.787Z",
+  "repo": "bundle:2672ee6b9a78855bdc67e67cdd276ac3e987c41d",
+  "commit": "bc10a9cfd6e96ead1f45135998f2083e4ae8e455",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
