@@ -1,0 +1,21 @@
+{
+  "wallet": 13124,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q0P84-84FYB-14YB3-ZZ8XF",
+  "submission_id": "01a24a11-7030-71a5-9f76-f90b5f26a01b",
+  "title": "Modern Flux",
+  "payout_wallet": "FPZPaexJvspuXV4iXnjSqi9S4gfiZ9JScTXiTKmyc8na",
+  "server_time": "2026-12-06T06:36:26.531Z",
+  "repo": "bundle:edf5ecbc8fa763516eb22a007ea70209edd08589",
+  "commit": "1328b832da9874adcfd4c03abac6b0e6f631ed58",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
