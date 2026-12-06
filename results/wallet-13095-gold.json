@@ -1,0 +1,21 @@
+{
+  "wallet": 13095,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KRFDE-7R97A-WBRZ4-608VC",
+  "submission_id": "01a24a1d-5231-73d0-ab19-a7cf0fcad035",
+  "title": "Native Plasma",
+  "payout_wallet": "G9rrLZ5piNmGYCoRHouRiJXBPLdC3Rnw46EJc8cngkKc",
+  "server_time": "2026-12-06T06:49:25.284Z",
+  "repo": "bundle:7a82af8fabe828a19b02fd6d8927df36c9f637c5",
+  "commit": "a7e59d931c4db653d93f345b1d0e96682d335c4f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
