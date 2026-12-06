@@ -1,0 +1,21 @@
+{
+  "wallet": 13139,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N97QH-B57WX-96VEV-58BJY",
+  "submission_id": "01a24a11-32ca-7476-9696-ac1adf4d55b2",
+  "title": "Cardinal Palette",
+  "payout_wallet": "Eqanz6jF9bGWHhXdrU8ATQj1zuEBxTByKR6BZqXqCvZu",
+  "server_time": "2026-12-06T06:36:10.779Z",
+  "repo": "bundle:0f97157c1bbf07a0c362289de150c1b6a83e5d2f",
+  "commit": "a2e8ef3d716c54380c3343145229b053a356aea2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
