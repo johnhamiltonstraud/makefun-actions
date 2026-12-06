@@ -1,0 +1,21 @@
+{
+  "wallet": 12514,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M3HQP-P6VSK-Q0JYS-WQ6EB",
+  "submission_id": "01a24bba-e4ee-7692-a005-1ca13ecba8c6",
+  "title": "Kind Zenith",
+  "payout_wallet": "BdkJdv9zEwDRbJoUdPHByeAfscjeMY1giP9UJdtNNw44",
+  "server_time": "2026-12-06T14:21:09.213Z",
+  "repo": "bundle:8e1039c1a9fc08b9ccfabbcc6b44c81184d8130f",
+  "commit": "27e1911d58bc8b1b2a34e73c8f518f018b5c155d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
