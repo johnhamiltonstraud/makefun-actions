@@ -1,0 +1,21 @@
+{
+  "wallet": 13283,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PJY81-TTQDC-9AD7N-9CHH2",
+  "submission_id": "01a249e9-828a-7486-9d2d-395d649b22b0",
+  "title": "Neat Aurora",
+  "payout_wallet": "TdRqAjnKphzfdAMzdJXWeReaTYQQZaMsKAxj1s2VG9J",
+  "server_time": "2026-12-06T05:52:49.766Z",
+  "repo": "bundle:e31ee3b51cc98e73e162a70c0feda78670c8848c",
+  "commit": "420320f8bc46a009860b563f19065392b7698651",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
