@@ -1,0 +1,21 @@
+{
+  "wallet": 12971,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1N2CX-CN2TB-4MY9C-1M3K5",
+  "submission_id": "01a24aa8-d0b6-75f5-a09c-24d39ab9b3fc",
+  "title": "Cosmic Apex",
+  "payout_wallet": "4qHhBRMrSYUrfxFmgyYBx7ucvdb1owpaRYLUxeGd6adr",
+  "server_time": "2026-12-06T09:21:47.182Z",
+  "repo": "bundle:6b9e94fe792c23fe66882af27019bef1c6042c61",
+  "commit": "45d77eef74a50698b4b0e643f292a240869c9f46",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
