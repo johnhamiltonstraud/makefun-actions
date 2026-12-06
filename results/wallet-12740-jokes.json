@@ -1,0 +1,21 @@
+{
+  "wallet": 12740,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7S5GE-301KQ-6XRQ3-XVE5M",
+  "submission_id": "01a24a7e-9aac-731f-9943-c5c5da497bf0",
+  "title": "Cogent Nexus",
+  "payout_wallet": "3wNkeRPqVxDNEMm4QqTyAD6zPjP9nQCajNEArtT4w7fJ",
+  "server_time": "2026-12-06T08:35:40.833Z",
+  "repo": "bundle:b615874e41b5163cf697e2bf3a04c1e40e7e5a95",
+  "commit": "84a934ef5a8570cb86fd367fe1e66d8273432864",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
