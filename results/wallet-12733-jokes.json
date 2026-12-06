@@ -1,0 +1,21 @@
+{
+  "wallet": 12733,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-91FQK-B49HS-JR0BZ-FHBTC",
+  "submission_id": "01a24a84-3616-769e-a2a9-184922fcfc63",
+  "title": "Latent Proton",
+  "payout_wallet": "6srVbb918YP6Li35wfgbbBQye6zzfrmgzJYVKVpZDZfp",
+  "server_time": "2026-12-06T08:41:48.305Z",
+  "repo": "bundle:a4106a8c56ba9c939f7be86f4b3f70c3c5cf1851",
+  "commit": "9343f159e765c6c576f3deb429e978dbe215b51f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
