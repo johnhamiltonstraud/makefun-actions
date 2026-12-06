@@ -1,0 +1,21 @@
+{
+  "wallet": 12615,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HJDPW-8ZS5D-5RYYV-TVKCA",
+  "submission_id": "01a24ad7-7d50-74d4-8abb-a23995018148",
+  "title": "Frank Aurora",
+  "payout_wallet": "BSuU87b3o39UioEDBNpNDGDSKvSji7chJH4RyqjAKyn7",
+  "server_time": "2026-12-06T10:12:46.026Z",
+  "repo": "bundle:660decda56b33a5aaaa4bae8d0579ae216f4c244",
+  "commit": "d131664ebd1a54841aca11873fe91454ec0a2c69",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
