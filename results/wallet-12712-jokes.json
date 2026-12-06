@@ -1,0 +1,21 @@
+{
+  "wallet": 12712,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N1XJM-STWR0-JQFW9-AJZ7C",
+  "submission_id": "01a24a96-b065-737b-85d8-3396c08716ee",
+  "title": "Ardent Nucleus",
+  "payout_wallet": "4cfrGnVqECreuKme9a7aoBGAJiQSHR6bmsNHQBCCwMJN",
+  "server_time": "2026-12-06T09:01:58.888Z",
+  "repo": "bundle:cbb42dbfd8a784e50d3350bc4ae821ed22173485",
+  "commit": "335794c4c82ed9469a331e8f0e0aa4d22181798d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
