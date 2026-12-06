@@ -1,0 +1,21 @@
+{
+  "wallet": 11529,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1WYZ3-PNWQC-KJNP0-669NF",
+  "submission_id": "01a24c2e-ac42-724f-b52e-a07712db99d4",
+  "title": "Certain Mirror",
+  "payout_wallet": "2Wj37jDS6PvqyMY9MEiWJ7dWsaK4bWXJhoaP7BCaens6",
+  "server_time": "2026-12-06T16:27:36.872Z",
+  "repo": "bundle:43c3f3c5e9cab4af6d3c07782b5b0a674dd25175",
+  "commit": "ef3f522d8e94ee2a2cb6dea956b297cc8487d811",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
