@@ -1,0 +1,21 @@
+{
+  "wallet": 12964,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MXPQT-RV5JA-XNDJY-7TCYX",
+  "submission_id": "01a24a42-4f21-746e-8748-52d93cd8ac85",
+  "title": "Luminous Pinnacle",
+  "payout_wallet": "Gbr5dHsAHxUM8fPJgmhfS3AbKL6QgvXNkq9dcXqTurh7",
+  "server_time": "2026-12-06T07:29:49.332Z",
+  "repo": "bundle:e66ba27a801100330f579514cfb8eb234701a13c",
+  "commit": "af546b9ee38368f759b215aea949f4f39c08069f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
