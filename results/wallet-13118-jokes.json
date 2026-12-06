@@ -1,0 +1,21 @@
+{
+  "wallet": 13118,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FQC4T-YCPV7-NWJEY-R3YSW",
+  "submission_id": "01a2497a-12cc-7078-ac39-cbea8d9c7b18",
+  "title": "Frank Signal",
+  "payout_wallet": "DUkRBt6wrVmNqCn5L1E2iUSuTiwy1HTziaKSowKzUBdi",
+  "server_time": "2026-12-06T03:51:06.689Z",
+  "repo": "bundle:4c10dee23e7c509352a11cfad1fb8cb09259bf5c",
+  "commit": "bd1e73bdaf45a3e15148616b890b2f97b8e48a67",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
