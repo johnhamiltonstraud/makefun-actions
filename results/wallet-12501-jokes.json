@@ -1,0 +1,21 @@
+{
+  "wallet": 12501,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-160P7-Q6F0H-62PWE-A531C",
+  "submission_id": "01a24bc9-620c-767b-bf9c-fd837178229f",
+  "title": "Fresh Orbit",
+  "payout_wallet": "BaAw6Y99UvPXh75L21amUmaFejsEdot1FrLMcBY7HTGL",
+  "server_time": "2026-12-06T14:36:58.751Z",
+  "repo": "bundle:a3209a23daf39e90493a39a2e4229392f6364def",
+  "commit": "00bb63d6b98b946c3a63495f9573842f5f8713e6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
