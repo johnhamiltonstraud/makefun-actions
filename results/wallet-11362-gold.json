@@ -1,0 +1,21 @@
+{
+  "wallet": 11362,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6M39C-W6HRD-HAGN3-KHTGT",
+  "submission_id": "01a24c07-1d8c-77f0-843c-011c9e6de6f8",
+  "title": "Fair Crystal",
+  "payout_wallet": "915VosSmWeVYC9m3V9fGoVHVvKofqCtEK3dUJWnFu1X4",
+  "server_time": "2026-12-06T15:44:24.452Z",
+  "repo": "bundle:be6fc642587352e34f6eda678c4903146c28172e",
+  "commit": "3faed00189d58cdb126435d4c63ab2b1a3ef04d0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
