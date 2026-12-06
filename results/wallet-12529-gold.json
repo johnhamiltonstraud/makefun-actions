@@ -1,0 +1,21 @@
+{
+  "wallet": 12529,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HHFZA-7Z9MV-HVNR2-RWMK9",
+  "submission_id": "01a24b1b-5110-730b-b17c-bd0bb1d79274",
+  "title": "Acute Prism",
+  "payout_wallet": "GDGFQ3YYqM2edhmUCqNMA63nbNZ5WJFZaeEMqZ2FKsGE",
+  "server_time": "2026-12-06T11:26:51.139Z",
+  "repo": "bundle:b9c683c3433a26917ea79affc319398e05fde91c",
+  "commit": "170fe4a020e8c8c18b43e48a6f7b8495080b27ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
