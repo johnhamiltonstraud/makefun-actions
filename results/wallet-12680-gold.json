@@ -1,0 +1,21 @@
+{
+  "wallet": 12680,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SAGJ8-CN785-A58TH-5YDRS",
+  "submission_id": "01a24aa3-14a4-7368-ab65-9522b3b4a963",
+  "title": "Modern Nucleus",
+  "payout_wallet": "7Nuxvf6WuHpPrd5GSvPqf1Y5TDGtMH48xdyYo3D8cdyZ",
+  "server_time": "2026-12-06T09:15:31.329Z",
+  "repo": "bundle:7acc24cc5c9543ee3fd84c1e3035b40b72d7f18c",
+  "commit": "a59dbaeb5600337cf4e1c9f18ce832b1b05ffbbb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
