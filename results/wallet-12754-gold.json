@@ -1,0 +1,21 @@
+{
+  "wallet": 12754,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RVH7M-CHNQE-8TRD1-D2YYG",
+  "submission_id": "01a24b04-58f0-74a1-a4bc-f423e15941cc",
+  "title": "Fluent Atlas",
+  "payout_wallet": "HxFC8LqtsnXrfxVEYxaCdZp9Q3DBLT8H4GmAUqaTcwXs",
+  "server_time": "2026-12-06T11:01:45.825Z",
+  "repo": "bundle:f404533bb408c6ff0bb10de7b062236318005410",
+  "commit": "afb055767fe87717c4a9582e6fd17fa1cded541b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
