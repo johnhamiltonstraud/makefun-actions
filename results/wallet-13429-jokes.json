@@ -1,0 +1,21 @@
+{
+  "wallet": 13429,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CWKSB-QX9AA-XVY9E-4JK0P",
+  "submission_id": "01a248f7-e0fa-7483-9df5-83ae69433a4e",
+  "title": "Kind Foundry",
+  "payout_wallet": "7rgBLLXDiKVcyjYBSZwcafgJdsd78Fh79onvqDeN1HgF",
+  "server_time": "2026-12-06T01:28:54.234Z",
+  "repo": "bundle:45b16e8a10d5a05798fb05c7085a70691f863505",
+  "commit": "35cda5e816807e5249e6d1e5ada2dff468e9d210",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
