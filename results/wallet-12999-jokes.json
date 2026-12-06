@@ -1,0 +1,21 @@
+{
+  "wallet": 12999,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E0MQ8-5Q5QY-NB71H-E9EJC",
+  "submission_id": "01a24a14-6a2a-708a-8576-bd2bb1343639",
+  "title": "Ardent Prism",
+  "payout_wallet": "DNkhqfBEgvc6Y8Gr2FLGU3KvMqryPtM1bDEC1WD9apJs",
+  "server_time": "2026-12-06T06:39:41.586Z",
+  "repo": "bundle:7ff20d79a5bfdcf2b43b7064e7001436d1b4a2c2",
+  "commit": "fde6e8864913fb902acabf218839f33db28829e6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
