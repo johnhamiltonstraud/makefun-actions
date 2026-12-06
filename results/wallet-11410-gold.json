@@ -1,0 +1,21 @@
+{
+  "wallet": 11410,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W05P1-SPRX0-GEJ8H-HB1CD",
+  "submission_id": "01a24b6b-b889-773f-96fe-2695b64d5863",
+  "title": "Adept Ember",
+  "payout_wallet": "CceQNMeUGR3cKprEGpoFKFYsXnmF187RgPRxJFwD9B9Z",
+  "server_time": "2026-12-06T12:54:40.508Z",
+  "repo": "bundle:4f50e37ce70ab683da8803cee2edd471a8f928b3",
+  "commit": "17e41ac0c09c12ced4ff8450d0ab544cfaa95ce7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
