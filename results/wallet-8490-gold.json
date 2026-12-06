@@ -1,0 +1,21 @@
+{
+  "wallet": 8490,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XG0X6-FK7WT-QKHFT-FE4ZD",
+  "submission_id": "01a24bf4-cb2f-77cd-86e2-0839b7d805f8",
+  "title": "Frank Codex",
+  "payout_wallet": "Gim35QN4QLA5LqZsTUX5S3frLkmzrhN2wEWGMaKVapRu",
+  "server_time": "2026-12-06T15:24:23.706Z",
+  "repo": "bundle:2369a0dbcf923e78fe5484d02c76159890988bde",
+  "commit": "31bf28a64f0db1492cba2e8515bcc2ab91fe1a2f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
