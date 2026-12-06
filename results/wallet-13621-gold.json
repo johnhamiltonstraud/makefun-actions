@@ -1,0 +1,21 @@
+{
+  "wallet": 13621,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5WJAA-5KCPF-K85EX-VQXNG",
+  "submission_id": "01a24909-a584-726b-9d48-52e51e366096",
+  "title": "Deft Sphere",
+  "payout_wallet": "DmeDYnsHih8EQcWvPmDmKKDHeJWgU7iTgP1HEjM8vChK",
+  "server_time": "2026-12-06T01:48:18.677Z",
+  "repo": "bundle:4eac9d898b088f9c133f18eae12772b2e99aa786",
+  "commit": "fe040e7093b4fd5d1f7cb527b938af1e9c882aea",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
