@@ -1,0 +1,21 @@
+{
+  "wallet": 13212,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RVFMN-HFA3C-XRJTR-3R56S",
+  "submission_id": "01a24932-546e-71fc-afa9-6515d02206ec",
+  "title": "Agile Prism",
+  "payout_wallet": "2HZJu16ycotwkehbyHy2JtCZgVqMoHoKWPVAb7RTXVNW",
+  "server_time": "2026-12-06T02:32:44.899Z",
+  "repo": "bundle:c9bbb3a487eadb423d7fff5e963adeeb5f813674",
+  "commit": "6bf717ed35142a2ceadbf52cbb9993895ff8517b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
