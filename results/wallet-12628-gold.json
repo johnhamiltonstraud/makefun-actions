@@ -1,0 +1,21 @@
+{
+  "wallet": 12628,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P7K0H-RGAJ7-B3PSF-SF06W",
+  "submission_id": "01a24ac5-08a1-751c-878e-b121a06e9d1d",
+  "title": "Agile Locus",
+  "payout_wallet": "J7DcjGqy1rCgWoFPJ6Rc78LvyCEYJhvLQctnEx8N7zhg",
+  "server_time": "2026-12-06T09:52:36.505Z",
+  "repo": "bundle:8e84b2f17497ed0cccf1b0bfba3a3098373927f6",
+  "commit": "93fba980ee194ec4993d1f225676b828e88dde26",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
