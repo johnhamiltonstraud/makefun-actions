@@ -1,0 +1,21 @@
+{
+  "wallet": 12782,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-832J9-ZTXWF-ZBYC3-G13V1",
+  "submission_id": "01a24c37-92e5-74ed-ab69-de500c5b998a",
+  "title": "Native Matrix",
+  "payout_wallet": "BmQvZTA4noJaNCRUbdSuZQBDE3gM5sfefciyLbJi15TZ",
+  "server_time": "2026-12-06T16:37:20.167Z",
+  "repo": "bundle:6a6b76b3f03b8b2be0380c9f7ed7fe3deeca75b8",
+  "commit": "b36e609a533ab482a6815d5160c60eabe0f0b1ed",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
