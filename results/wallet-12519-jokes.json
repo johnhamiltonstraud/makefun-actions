@@ -1,0 +1,21 @@
+{
+  "wallet": 12519,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MBGRC-XMEHP-CKRTG-HB5CX",
+  "submission_id": "01a24bba-8552-764c-80d8-f3b02dde910d",
+  "title": "Placid Meridian",
+  "payout_wallet": "AhQvSW83tcCzBRJmLgfMrcQsKXeBiufyPQcH3QDJhauQ",
+  "server_time": "2026-12-06T14:20:44.712Z",
+  "repo": "bundle:2013f45c368fde6a82169ad1d7fdcba894425352",
+  "commit": "029a113e296f91f76f6e1bb2a2dbea2303136d38",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
