@@ -1,0 +1,21 @@
+{
+  "wallet": 8207,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BG8B9-5P0S4-RQB9X-Z505D",
+  "submission_id": "01a248c6-ea7a-7331-8562-3a192fc4b18f",
+  "title": "Patient Resonator",
+  "payout_wallet": "Gabh3KPRWTpYVtruqYWTEkQqEqrpGiHxLePcpVrfef3q",
+  "server_time": "2026-12-06T00:35:25.414Z",
+  "repo": "bundle:c78eb5bf1ad83bea76783c8a72866ec349999c59",
+  "commit": "4c084e7697ab854ec01042038641a4179692c4fb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
