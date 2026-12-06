@@ -1,0 +1,21 @@
+{
+  "wallet": 13643,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R548T-NDYRH-VCW8P-S0WQC",
+  "submission_id": "01a24c11-388e-75bc-a72d-6602da9f46f8",
+  "title": "Prime Lens",
+  "payout_wallet": "DspvRNEPiTgbeVYWSPrQ6C5aopEtMSSBNw3XTLRpEEZH",
+  "server_time": "2026-12-06T15:55:26.728Z",
+  "repo": "bundle:c53b5ea622d5f0218740b657c70ebc73d3d5aecc",
+  "commit": "0b9c71d699d309dbf3ede0f49e2f5f67260758cb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
