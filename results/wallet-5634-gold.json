@@ -1,0 +1,21 @@
+{
+  "wallet": 5634,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YB0MA-AA7C6-50D0G-7H2DM",
+  "submission_id": "01a24b38-da17-74ab-9461-d14390c8555d",
+  "title": "Proper Corona",
+  "payout_wallet": "EUf3SB6VoBH7pnudDZy8wqBLYM4LorRjSLwJuNzKVDBG",
+  "server_time": "2026-12-06T11:59:06.767Z",
+  "repo": "bundle:ef532804111b590f037ddbc5390a5ffa49c4bafc",
+  "commit": "1145e9e30eb82904d170f82f73fcfcea4c40d46c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
