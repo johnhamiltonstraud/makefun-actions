@@ -1,0 +1,21 @@
+{
+  "wallet": 3214,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RHJBH-AY4CX-Y0XZA-XH7SB",
+  "submission_id": "01a24c29-aa7e-76ff-815a-0cc2c4444d57",
+  "title": "Candid Pinnacle",
+  "payout_wallet": "HuQvijzoxpz8QUigwzot67kVxz8AK2Xz5x1ircw4Y7wU",
+  "server_time": "2026-12-06T16:22:08.747Z",
+  "repo": "bundle:eaf2821adc9314ef5095464e5b69a5d153caab1e",
+  "commit": "09ab0aeab9d5f0daa2ae29bc125be5e0fba27cc1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
