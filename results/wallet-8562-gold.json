@@ -1,0 +1,21 @@
+{
+  "wallet": 8562,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1NRAA-BXXFH-ZVT8B-6CEGV",
+  "submission_id": "01a24bd5-b455-7387-9a23-c5a8a4ff1842",
+  "title": "Merry Pixel",
+  "payout_wallet": "CqbxeUd9sQfkDcL2EFrpkmv66tocsVNaeAhFyuTrzX6V",
+  "server_time": "2026-12-06T14:50:26.253Z",
+  "repo": "bundle:5a6390f67732990ce4afdaad52f63078c2f7e209",
+  "commit": "38d3ef1035dce6678d603c60caab7bcf52a9ed3e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
