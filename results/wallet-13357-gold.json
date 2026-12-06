@@ -1,0 +1,21 @@
+{
+  "wallet": 13357,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K7V4P-GH3AE-STNMN-6AVAP",
+  "submission_id": "01a24979-88e4-77f5-949a-4e1ea1b0b4f3",
+  "title": "Cardinal Radius",
+  "payout_wallet": "26d1WcwCmXM26eom6EV6Rmyefp4bM2YcWoaupQPBJBeg",
+  "server_time": "2026-12-06T03:50:31.380Z",
+  "repo": "bundle:f2855fff9fa93d5138e70b06e7a3b87962a8c1ed",
+  "commit": "8fe65997868ecdcbe2f0f3b85539439af4e411be",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
