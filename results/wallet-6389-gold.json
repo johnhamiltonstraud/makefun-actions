@@ -1,0 +1,21 @@
+{
+  "wallet": 6389,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R6BCR-4VHYM-ZV2VH-8P7PE",
+  "submission_id": "01a24ad5-f4d3-71df-895c-4f8e19f7c6e2",
+  "title": "Boreal Pulse",
+  "payout_wallet": "GUES7MaFVk5NxJDEyAHEbAWW7RcRkuCi4DNt1eg7Nmxh",
+  "server_time": "2026-12-06T10:11:05.550Z",
+  "repo": "bundle:db52081e9824b16098032b5585f1515ac45672a7",
+  "commit": "40c6a20e23cf5ddd10fb387429525a2205ea803a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
