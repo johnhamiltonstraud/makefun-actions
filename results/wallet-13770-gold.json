@@ -1,0 +1,21 @@
+{
+  "wallet": 13770,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XDAWB-ATR18-96GT3-R1D81",
+  "submission_id": "01a248e6-7105-7197-9b35-fc366d6923b6",
+  "title": "Kind Gauge",
+  "payout_wallet": "24ThUydrBqoZPVA2Ugn59eY1KhTJNF4YU42c2Ja1jFJo",
+  "server_time": "2026-12-06T01:09:51.471Z",
+  "repo": "bundle:2683162a4a10e20a45323c484499930630b409cb",
+  "commit": "5c74baf8e568dfe66cb57a9a35330aceacb637aa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
