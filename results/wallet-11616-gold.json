@@ -1,0 +1,21 @@
+{
+  "wallet": 11616,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C97QA-697XA-GRCF8-VMR06",
+  "submission_id": "01a24ad7-d973-7672-aefa-a5278d046a3c",
+  "title": "Limber Prism",
+  "payout_wallet": "ALdHgJXWmeNkFmazVseb4Gh4xC3JJ1SPSQNqsh3KGAPp",
+  "server_time": "2026-12-06T10:13:09.612Z",
+  "repo": "bundle:d5fbbc1ffc8cb35eb6fa01ffe2324e1279cc4dc3",
+  "commit": "b25e549ff1ebd703f7e0af478beda316e8f6599b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
