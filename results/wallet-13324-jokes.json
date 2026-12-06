@@ -1,0 +1,21 @@
+{
+  "wallet": 13324,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D4X2Z-KPC9R-Z5ZG8-914C2",
+  "submission_id": "01a2490b-9640-75b6-b320-f69afab971fd",
+  "title": "Modern Zenith",
+  "payout_wallet": "48QHkvbkCVj8ESBQ9bvbYsXNa2WEw6U8tQmCZV9qpwNx",
+  "server_time": "2026-12-06T01:50:25.849Z",
+  "repo": "bundle:e862c58d0273be949031ab925c6c4de15a24f549",
+  "commit": "7655aa1be6dd55a0d5e9f5e485533fbc2139754f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
