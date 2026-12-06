@@ -1,0 +1,21 @@
+{
+  "wallet": 13178,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T0MK7-H2HDY-H6ZVY-9DF1P",
+  "submission_id": "01a24967-b6b1-7285-a4ea-c4cc6d8bede0",
+  "title": "Hopeful Photon",
+  "payout_wallet": "F4eX5dBNsfz1393Wh268TRQnjrAhpRNmkwf5GwyRCShn",
+  "server_time": "2026-12-06T03:31:03.453Z",
+  "repo": "bundle:d9f297b2f90a30e9a0f5c8da6d67c65b203563c2",
+  "commit": "178472704694d50d35ec2962d0bbe9127cc01fc9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
