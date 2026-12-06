@@ -1,0 +1,21 @@
+{
+  "wallet": 12698,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FDQEE-PQTDH-R1WS3-N15Y7",
+  "submission_id": "01a24b2c-5ed7-700e-badb-a904e810f2a3",
+  "title": "Immense Aurora",
+  "payout_wallet": "6tJfeWkiSW1VMHUyQeDnNhEvcgNGLMsZUKegdvEv1Sm3",
+  "server_time": "2026-12-06T11:45:28.727Z",
+  "repo": "bundle:7b7c80ce3c2980da93f22e7ad5b3c3b32e40f612",
+  "commit": "414e13290f7c540171a12b7d72de3e6ef1f1a049",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
