@@ -1,0 +1,21 @@
+{
+  "wallet": 12843,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AHBJM-EQ12Z-CZHF8-AX4J1",
+  "submission_id": "01a24a57-2f17-7123-a675-c9692360250f",
+  "title": "Modest Glyph",
+  "payout_wallet": "5uqzb9futGNZJ428C6HjEBhqG4iYkKTscTqCZMFwedd3",
+  "server_time": "2026-12-06T07:52:37.389Z",
+  "repo": "bundle:20535d8ea45a635e470d839d5dc75aba7a2c9e6c",
+  "commit": "ddc6583c2769b377443e6816f0e561ebc6623ea3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
