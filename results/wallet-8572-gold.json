@@ -1,0 +1,21 @@
+{
+  "wallet": 8572,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-889HX-FGMM1-8ZHHS-JYHKA",
+  "submission_id": "01a24bc8-4bad-71b2-8690-c0a82545d17f",
+  "title": "Candid Relay",
+  "payout_wallet": "2xsxxLUTq6j5Hdzqc8Fb3mcupMy5eudxdGsKWscNssuZ",
+  "server_time": "2026-12-06T14:35:47.493Z",
+  "repo": "bundle:c804d5009e3e99b913d1c0b57a1c0a31409c0f69",
+  "commit": "4be8ecd1af5792cbcda0c1e77937201fad7fcbf0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
