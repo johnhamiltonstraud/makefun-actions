@@ -1,0 +1,21 @@
+{
+  "wallet": 12549,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q098J-E7TYN-Y7FC0-BZEPR",
+  "submission_id": "01a24b60-89a5-7456-8271-53b030405193",
+  "title": "Pure Lens",
+  "payout_wallet": "5HXM8uqwE7Cu3Si7kjhYsC6UsTQZC6sBFq91b6WsMZvo",
+  "server_time": "2026-12-06T12:42:27.613Z",
+  "repo": "bundle:42f97adbc0f027c6315d31edb1c42b1d047f483a",
+  "commit": "be8e8b03033131da054c2cfac6bfcc9fab5501e6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
