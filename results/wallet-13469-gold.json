@@ -1,0 +1,21 @@
+{
+  "wallet": 13469,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-00JG6-CSH1W-3CHC2-SW24A",
+  "submission_id": "01a2493c-fdbe-73ae-ba9f-983de5edf418",
+  "title": "Prime Signal",
+  "payout_wallet": "8JVw2mwEvppAv56hKLKpNgoLH1EF5VL5civtAVNTaFRR",
+  "server_time": "2026-12-06T02:44:23.598Z",
+  "repo": "bundle:623f61d5bd9aa3b1aadff12b9b2c57777c1b8e09",
+  "commit": "788c8655802e99b506dbdb2e7e7fb667d5d91e99",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
