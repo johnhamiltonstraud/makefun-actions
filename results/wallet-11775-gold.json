@@ -1,0 +1,21 @@
+{
+  "wallet": 11775,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-286FZ-ENPWJ-H0TYV-YMMJ3",
+  "submission_id": "01a24c02-93ca-7159-a811-e99da6ce612b",
+  "title": "Acute Filament",
+  "payout_wallet": "HX7tsRm6e1LhV4zxugUy1FgEkAS8xgTeg1kfepaedMpt",
+  "server_time": "2026-12-06T15:39:26.950Z",
+  "repo": "bundle:94027832d06b7aec96bfb78d750066894daf5484",
+  "commit": "b22298872a01bc23bdd2edd289be98ab9a41026b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
