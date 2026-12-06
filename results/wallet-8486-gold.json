@@ -1,0 +1,21 @@
+{
+  "wallet": 8486,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JF92W-T1SN2-MR7W5-YNC1E",
+  "submission_id": "01a24c1b-0719-7581-bc31-cbf2a9653b65",
+  "title": "Candid Filament",
+  "payout_wallet": "9E5eTVMNAN5WWt26PYZStXVfW5H4HhGYe721iNt8YKt5",
+  "server_time": "2026-12-06T16:06:09.402Z",
+  "repo": "bundle:13c0fad6c225bf81d19aba4afb4796f070c4e2fa",
+  "commit": "6b9998363879bd52cabd20c4f1c7ae01552b7552",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
