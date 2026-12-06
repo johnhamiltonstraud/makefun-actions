@@ -1,0 +1,21 @@
+{
+  "wallet": 13396,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RY70V-B6QNJ-15VW9-E0SE7",
+  "submission_id": "01a24960-e6ce-7591-ace9-9fff03e64a4c",
+  "title": "Neutral Nucleus",
+  "payout_wallet": "DnAbqE19SpHkimGbhRvzoj81mBisY8JJUWmHLiLYru22",
+  "server_time": "2026-12-06T03:23:36.998Z",
+  "repo": "bundle:52b56635f75f6a706f578e8967d3b73ce05f3e2b",
+  "commit": "71b5f83e43875662952bf3144b23660eb4503e2f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
