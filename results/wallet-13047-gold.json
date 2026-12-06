@@ -1,0 +1,21 @@
+{
+  "wallet": 13047,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C74FP-D33SV-8TRZP-DT3ZM",
+  "submission_id": "01a24a82-06b7-76ce-ba28-de5ec64fd271",
+  "title": "Cogent Delta",
+  "payout_wallet": "DtEdYmqFtPBLADpYmTBWx8BCfmbH5Q2WG71TwmxDECUZ",
+  "server_time": "2026-12-06T08:39:25.072Z",
+  "repo": "bundle:16dc11b5a058670fc86be5b9b0efb7b61dcd32e9",
+  "commit": "2e448db191f36b8565fc7d3592eee8a375dabd7a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
