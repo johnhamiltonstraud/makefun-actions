@@ -1,0 +1,21 @@
+{
+  "wallet": 13091,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E9YX6-KCCG6-BQAPR-1EWBE",
+  "submission_id": "01a24a82-e52e-774c-9dd6-52ac2f098f7c",
+  "title": "Blithe Resonator",
+  "payout_wallet": "2CDFWWDLqPg5np5DZeKyrTK7qQJUUAibAiF3vzoNxtga",
+  "server_time": "2026-12-06T08:40:22.057Z",
+  "repo": "bundle:2a85c698b5cae2bab95cf38ba0b76363dca16c0e",
+  "commit": "31393c9b6310b397574a602fc1013f0692b6ae5a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
