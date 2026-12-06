@@ -1,0 +1,21 @@
+{
+  "wallet": 12873,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A038J-34CF0-P5WNX-TNK4C",
+  "submission_id": "01a24a46-379e-757f-92eb-06f3a2b53b0d",
+  "title": "Patient Oscillator",
+  "payout_wallet": "BZRajwe7xEXDgjwgKA3KBjJKP6snTQPeBcnYLWXwNdQm",
+  "server_time": "2026-12-06T07:34:05.461Z",
+  "repo": "bundle:748115886d1fe0e43d5bfa2f31e7babb58324fa6",
+  "commit": "582a9a14014ba3a71d6698297d2f982fc34f5bd0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
