@@ -1,0 +1,21 @@
+{
+  "wallet": 13619,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NQPJD-1T04B-NGTHT-E02SQ",
+  "submission_id": "01a24909-2427-7761-8939-125fa97b379d",
+  "title": "Mild Lattice",
+  "payout_wallet": "Erp2DJ6snQtE9gtKKg8VsM4VZjyzFLfXTYHXjjSK1UdL",
+  "server_time": "2026-12-06T01:47:45.568Z",
+  "repo": "bundle:9bc2883f46f56f81ab3c4dbeca7322e4471222b8",
+  "commit": "04d6dfa56029a95b30c2051a07711109737f6a81",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
