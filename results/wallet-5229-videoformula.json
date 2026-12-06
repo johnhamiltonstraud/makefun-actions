@@ -1,0 +1,21 @@
+{
+  "wallet": 5229,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QT857-P7YEC-SAZEH-07ARN",
+  "submission_id": "01a24c5c-04b9-7564-857d-c989db6ed1c3",
+  "title": "Kind Node",
+  "payout_wallet": "HjdCtG1VudZsuBSd7r2jMc1VHyUFvkQmdkj7QPnk4sS",
+  "server_time": "2026-12-06T17:17:08.651Z",
+  "repo": "bundle:2192b957eeb2b1b08cc76f14c6d60be87b4deaa9",
+  "commit": "75f5749e0f8855f434e94d965fb03d52dff8c86e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
