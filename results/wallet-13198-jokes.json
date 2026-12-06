@@ -1,0 +1,21 @@
+{
+  "wallet": 13198,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8Y9XJ-EQ91G-3YH7C-RE3Z5",
+  "submission_id": "01a24937-bffe-7028-b7b1-0ea2e23cc703",
+  "title": "Marine Atlas",
+  "payout_wallet": "6AQSaZ2YNZ4q81ysnt98ZgVC3uhEZyULWAAvJvrutNeC",
+  "server_time": "2026-12-06T02:38:40.106Z",
+  "repo": "bundle:399ea5829618c99667faa188600ab4bee3ae5944",
+  "commit": "50fc3b208533054bb9d5d174239324e5baf37286",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
