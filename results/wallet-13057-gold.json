@@ -1,0 +1,21 @@
+{
+  "wallet": 13057,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EXGHB-PBPAZ-P0ZXG-87FB2",
+  "submission_id": "01a24a65-936f-767b-b72f-f596d6246ed5",
+  "title": "Azure Relay",
+  "payout_wallet": "3caiUJ7whLVcJsttrCUy9rMjFjR5p55zqJYSdhjMtAGL",
+  "server_time": "2026-12-06T08:08:20.583Z",
+  "repo": "bundle:19e8757ff2ee2c548f703fb39d0f6ec63a4a8b42",
+  "commit": "d89e231899dbf72a5f4f98cc17d48598a97f3f64",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
