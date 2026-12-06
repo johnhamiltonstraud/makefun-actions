@@ -1,0 +1,21 @@
+{
+  "wallet": 12828,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HYDTZ-AV11H-EA6SJ-N7SZH",
+  "submission_id": "01a24b56-0387-7519-9e9b-1f824657948a",
+  "title": "Placid Magnet",
+  "payout_wallet": "6MznpjepA38913YBQRF9ja3ruWz3xf8vD6W1qV3R33dw",
+  "server_time": "2026-12-06T12:30:57.916Z",
+  "repo": "bundle:6f3e6472ef1f9f58d5cb77ef9b898e0b68d087d9",
+  "commit": "b7eb84ff2be46ef2ac2ea6be2b23fbfaf5d21c4d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
