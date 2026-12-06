@@ -1,0 +1,21 @@
+{
+  "wallet": 13204,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E2914-NBW0P-CF6JW-G5Z9B",
+  "submission_id": "01a24937-75d2-70ee-8bbc-cfe01fc67fd5",
+  "title": "Bold Photon",
+  "payout_wallet": "H8gvJNprUgcz3vA7YQ7pZ5aFk11LXiC3aBau3R7jxVVK",
+  "server_time": "2026-12-06T02:38:21.075Z",
+  "repo": "bundle:e2a8e44159e22aa8cf412e23a6bb1ba0bd11c4a5",
+  "commit": "8c96448b46b2227f1f244e15e3f6ef72deb662ad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
