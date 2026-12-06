@@ -1,0 +1,21 @@
+{
+  "wallet": 13177,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-52DP7-WSNQJ-XVWFQ-TRJPE",
+  "submission_id": "01a24967-a54a-73c6-9ff6-a81cf6cadbfb",
+  "title": "Polar Relay",
+  "payout_wallet": "AqVT72H3R3UYG8Nzv5f92kwjMW4SLRQTcbhEZjpjJn8K",
+  "server_time": "2026-12-06T03:30:59.000Z",
+  "repo": "bundle:f9d9ee41a6c47dc78fdf41d57ef03e016a0018f2",
+  "commit": "d3debd50617b87581daa42970180dbf60fde6aa7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
