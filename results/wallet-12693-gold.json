@@ -1,0 +1,21 @@
+{
+  "wallet": 12693,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-60PKX-HNQ9Q-S7QRZ-GHHFJ",
+  "submission_id": "01a24b33-5609-7145-9101-5eaa13b25312",
+  "title": "Modern Pinnacle",
+  "payout_wallet": "HN2CwpDWS63NVzVca8CSroHyV99zRqHPxnTcv66rF1Ph",
+  "server_time": "2026-12-06T11:53:05.274Z",
+  "repo": "bundle:94b29e1ff20cfa2ac892433eb94b53b8d5fdbd16",
+  "commit": "6f26519c9f781600f300bfe6e7d2b80382f5f2c2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
