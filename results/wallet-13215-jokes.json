@@ -1,0 +1,21 @@
+{
+  "wallet": 13215,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4J8HD-J21Q6-T0F4E-WBJTK",
+  "submission_id": "01a24931-b443-7141-9c85-a26ac3ddd504",
+  "title": "Frank Orbit",
+  "payout_wallet": "76isaT3Nsm5TKo9Xm6xnTn5Lh5oXZypuHSL6nYXUugcf",
+  "server_time": "2026-12-06T02:32:03.896Z",
+  "repo": "bundle:ad1b37d4bfcfb1c50a21dfddbf759c6f59dc886b",
+  "commit": "db954b4f390c90baca81568d8c40180266d85aeb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
