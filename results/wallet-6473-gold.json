@@ -1,0 +1,21 @@
+{
+  "wallet": 6473,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DG4T4-BBK4X-X1MHG-BNFHN",
+  "submission_id": "01a24ad6-0be3-71e6-a5db-70b4a5c86e14",
+  "title": "Luminous Orbit",
+  "payout_wallet": "GjEhBHuEZ7G9GZfkoh49wzYLFSKvztA89nFSAoiKd6Ln",
+  "server_time": "2026-12-06T10:11:11.452Z",
+  "repo": "bundle:cd690105d777ba258340618f47cc2d58ebe32b12",
+  "commit": "10c4b87056cdcb4ffa9809644b6397916a3f0f6b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
