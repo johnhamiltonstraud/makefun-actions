@@ -1,0 +1,21 @@
+{
+  "wallet": 12816,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JF6GA-N55JT-B9FS2-78A1F",
+  "submission_id": "01a24b56-24f4-7089-81a1-9b699e2b6595",
+  "title": "Oceanic Photon",
+  "payout_wallet": "BD46T7Az56robcd1MSAMZc4ohyNHh1cKnexfugC7VgGP",
+  "server_time": "2026-12-06T12:31:06.459Z",
+  "repo": "bundle:2f512974ac495b0d10786df4e7e7afdb92ff9d76",
+  "commit": "935fbdd60ff49187e4b873c885727eae3e376fc5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
