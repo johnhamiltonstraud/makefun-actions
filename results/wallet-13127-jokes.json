@@ -1,0 +1,21 @@
+{
+  "wallet": 13127,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J6140-ME9M3-ZPCHX-480PX",
+  "submission_id": "01a24975-e9ac-7532-93fd-0a54bccc5694",
+  "title": "Clear Pulse",
+  "payout_wallet": "4zHBct6AGVTpNZaT4tB81zpiNXUtDeuZouNAwsNpyPQM",
+  "server_time": "2026-12-06T03:46:34.014Z",
+  "repo": "bundle:3a4d0a72531d12391caf06a21862fc06bd56006f",
+  "commit": "b6f37d2a9106564a0cd118e35cc29af538259404",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
