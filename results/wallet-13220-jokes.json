@@ -1,0 +1,21 @@
+{
+  "wallet": 13220,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CABNA-ZPVY0-1E225-879T2",
+  "submission_id": "01a24931-b3d9-705d-9c32-e3fb6e027a2e",
+  "title": "Adept Plinth",
+  "payout_wallet": "Eggrio7bNiRMk4UM4hXAgKDt4d6aL6WPSzzRjaTUxeiJ",
+  "server_time": "2026-12-06T02:32:03.788Z",
+  "repo": "bundle:8b6482f4bdf6db0c60bc5922320fd196e6d6fc3e",
+  "commit": "894ceb5bf7ab92b3ad22e3794b04099c4cf82809",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
