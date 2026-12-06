@@ -1,0 +1,21 @@
+{
+  "wallet": 12584,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PS5ND-MZB9J-P9HKB-86QE9",
+  "submission_id": "01a24ae1-4a0f-7324-8ac7-f3c30893c8a0",
+  "title": "Incisive Helix",
+  "payout_wallet": "9A5ZsL8AyR8rK1XS4vperTonjmkDAeksdzi9jVxmnBpf",
+  "server_time": "2026-12-06T10:23:28.262Z",
+  "repo": "bundle:2a4d11a4c992eef10ba2fbbbb29e1aba7208f1da",
+  "commit": "7784d6a4d24a20f0c430b47f6b01d60762296c81",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
