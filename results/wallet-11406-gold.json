@@ -1,0 +1,21 @@
+{
+  "wallet": 11406,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NBAB9-M8XDC-NSFQX-Z4F0Q",
+  "submission_id": "01a24b77-64f4-721f-ae02-c61e030f2539",
+  "title": "Poised Glyph",
+  "payout_wallet": "7zTMD9icWZj54n7gZynAkEidDqpu6d5AQaY7FXxF9ZYe",
+  "server_time": "2026-12-06T13:07:25.405Z",
+  "repo": "bundle:068e35c26cc695a26dca1757acc441af62aa57d1",
+  "commit": "9998c26a28c98c177e3a6df68bb51cb70db21186",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
