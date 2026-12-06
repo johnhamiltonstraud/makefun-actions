@@ -1,0 +1,21 @@
+{
+  "wallet": 11327,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZD2H0-N8VQ9-PWD04-5X0FR",
+  "submission_id": "01a24baf-6a75-7076-ba48-5411c3b5506f",
+  "title": "Patient Foundry",
+  "payout_wallet": "4o2Ema3xeS2wAex2nGW9SxE34fDaKQbqXgepPtZo6LBt",
+  "server_time": "2026-12-06T14:08:36.946Z",
+  "repo": "bundle:11abeb7c72d5528c087bfcd0a415e3b48ca3aa6d",
+  "commit": "e2a42ecc505c72b1ddb36c502e8c4046b0343345",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
