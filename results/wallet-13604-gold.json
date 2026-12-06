@@ -1,0 +1,21 @@
+{
+  "wallet": 13604,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V6BEV-YCCXV-RERE1-SPMWZ",
+  "submission_id": "01a2491b-28e5-749b-96d1-f1a7732f8c00",
+  "title": "Cogent Plinth",
+  "payout_wallet": "SJkPb64vHrzwE7HausqKFuVNS44QjAPnXZNqW3mZdPZ",
+  "server_time": "2026-12-06T02:07:26.407Z",
+  "repo": "bundle:0ff2a0974ec77a5c5e62c76a01284dd0503a8325",
+  "commit": "d62ee967016c280f47e57ac3e2be40bc707506b2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
