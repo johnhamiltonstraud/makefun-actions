@@ -1,0 +1,21 @@
+{
+  "wallet": 13177,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EGXB6-S1RRC-ESCV6-KR51B",
+  "submission_id": "01a249ff-3a5b-7236-b214-c12d6c29946e",
+  "title": "Hopeful Lens",
+  "payout_wallet": "AqVT72H3R3UYG8Nzv5f92kwjMW4SLRQTcbhEZjpjJn8K",
+  "server_time": "2026-12-06T06:16:33.106Z",
+  "repo": "bundle:5688a736192aeb57876a417a809f794df99f314c",
+  "commit": "988b5a71ab33128f75622cd6f6c3344ece2e19df",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
