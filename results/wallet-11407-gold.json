@@ -1,0 +1,21 @@
+{
+  "wallet": 11407,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AM27E-G4ENQ-4S5BS-YH3C7",
+  "submission_id": "01a24b77-8051-776c-a570-880d7d8bcc9e",
+  "title": "Placid Quadrant",
+  "payout_wallet": "2mPkKh3g2WJef88ffVwHVbrBAqgA36vhmLa5Fkz8TSvj",
+  "server_time": "2026-12-06T13:07:32.553Z",
+  "repo": "bundle:9ab2de2cc8d0729730f6ca5e8f62ddad72407905",
+  "commit": "25eaa8d740a2785684e3ec03c1796738e35a5271",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
