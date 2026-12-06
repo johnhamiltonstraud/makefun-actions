@@ -1,0 +1,21 @@
+{
+  "wallet": 13673,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JH5QD-N1Z5K-8M9Q7-4G30A",
+  "submission_id": "01a248f4-3061-71f6-9b80-f292eae23a03",
+  "title": "Pure Meridian",
+  "payout_wallet": "6pVgjBwEdtLMqcENnDiJJckwuJ5mp9XABvSHY75dQLqy",
+  "server_time": "2026-12-06T01:24:52.432Z",
+  "repo": "bundle:66f481c75f11368ac1c8286dac79c13abbcd7941",
+  "commit": "abc88c2fa1376227f5b2e76a55f451f953c29da9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
