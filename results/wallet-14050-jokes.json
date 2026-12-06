@@ -1,0 +1,21 @@
+{
+  "wallet": 14050,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NAA3R-YRCRW-4GDRQ-JX4MC",
+  "submission_id": "01a248b0-224a-7438-97fe-ec0614f8e9c0",
+  "title": "Fluent Helix",
+  "payout_wallet": "Fp7i4dvQGqc3boeiGSuE1e23o9dkt5JYPGqcuYR7tJLj",
+  "server_time": "2026-12-06T00:10:32.381Z",
+  "repo": "bundle:7212f3b1f57eacce4d9c9d239f3ca8f5cfc372c3",
+  "commit": "0af790a040d301878a690cb5316497e0835b0456",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
