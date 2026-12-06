@@ -1,0 +1,21 @@
+{
+  "wallet": 13182,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5WMJ4-MYY8D-S3SK6-X7S6M",
+  "submission_id": "01a249f7-0467-72bb-ba67-22bf4ef792fc",
+  "title": "Fresh Nexus",
+  "payout_wallet": "5ArXqNgVM2vVSTnFdojJvNJDhJJDh8xfvJBJRiDDupEH",
+  "server_time": "2026-12-06T06:07:35.004Z",
+  "repo": "bundle:335baf6cc186476028bedd5b8c730c1c8dde482f",
+  "commit": "474f1ebda3ff8a9818ba2ba18a483bc2103372d4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
