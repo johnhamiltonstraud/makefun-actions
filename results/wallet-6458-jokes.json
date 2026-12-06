@@ -1,0 +1,21 @@
+{
+  "wallet": 6458,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MWGD9-CP8B4-6RK21-SZR02",
+  "submission_id": "01a248d1-6c9f-72be-9d9e-d4868a0299d3",
+  "title": "Polar Pixel",
+  "payout_wallet": "4XaWgN7M4vaFmER21qRaup9PWJKUZwezivzwU2N2MPo4",
+  "server_time": "2026-12-06T00:46:54.098Z",
+  "repo": "bundle:0b3ba60d72c0c8dc0182ec97b9fe6bd4fcf48a32",
+  "commit": "0747875b8dcd5936bcd438b108cf49c78197d38e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
