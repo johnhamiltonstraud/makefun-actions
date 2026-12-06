@@ -1,0 +1,21 @@
+{
+  "wallet": 7565,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TWAJ5-VTZF4-RPW8X-R669V",
+  "submission_id": "01a24b78-8917-7252-9d1f-ee56a331d97d",
+  "title": "Exact Photon",
+  "payout_wallet": "6yEcz2T6Wr6fi14HFLMF2MEgMaWcbRKXTgxWz9GScuhz",
+  "server_time": "2026-12-06T13:08:40.338Z",
+  "repo": "bundle:a250318f99164fccea0197f8bb0d9c8eacdef213",
+  "commit": "3fbe7c7a73bfc9421a0fbb244df563489c673ba1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
