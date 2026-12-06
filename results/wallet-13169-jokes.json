@@ -1,0 +1,21 @@
+{
+  "wallet": 13169,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WEMAG-J66E3-T25PT-ANY5W",
+  "submission_id": "01a24945-7dc5-70fd-8bf2-8674cb29c2dc",
+  "title": "Neutral Glyph",
+  "payout_wallet": "BXyUDF5ybgaDhYg9sDddukLHsBqiMRUjS5hPaboQe3LT",
+  "server_time": "2026-12-06T02:53:40.650Z",
+  "repo": "bundle:83ac1d386ac5144dfbe669014fce4b5d010af501",
+  "commit": "27fb84a8f1f374448f1771c41e8384621073806f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
