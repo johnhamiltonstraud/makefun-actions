@@ -1,0 +1,11 @@
+{
+  "wallet": 12980,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "decrypt",
+  "error": "keypair-wallet-12980.json not in archive",
+  "lanes_tried": "",
+  "at": "2026-12-06T06:48:09Z"
+}
