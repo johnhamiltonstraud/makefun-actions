@@ -1,0 +1,21 @@
+{
+  "wallet": 12604,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J4QXJ-P0D9E-6FHZG-2F1JA",
+  "submission_id": "01a24ad9-dbed-70ae-8602-fc7a91c86b99",
+  "title": "Mindful Resonator",
+  "payout_wallet": "5Kua5K87tQhckDJpmq1bguoL46EtwRYa5xiBvCFT9eiC",
+  "server_time": "2026-12-06T10:15:21.313Z",
+  "repo": "bundle:3a28d43b4b398a187b1affc7bad1df0238abc71b",
+  "commit": "97f04f0ace698df4b954d66f4225eed600a696bb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
