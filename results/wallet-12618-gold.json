@@ -1,0 +1,21 @@
+{
+  "wallet": 12618,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5JDBC-DJ3V0-TMV4X-3A2Z4",
+  "submission_id": "01a24ad6-b03e-7312-9341-1df1483c92f4",
+  "title": "Mindful Nucleus",
+  "payout_wallet": "2Sp8dznGHpH964638pKz2SgEL9WprX1Gj1ia4hWVJv7Q",
+  "server_time": "2026-12-06T10:11:53.526Z",
+  "repo": "bundle:992d1f0b56845b62633dfd7b5ab830a1376b966e",
+  "commit": "ce3778c00f614de871be681ceb43d19be357954a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
