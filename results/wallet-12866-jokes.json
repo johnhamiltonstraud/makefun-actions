@@ -1,0 +1,21 @@
+{
+  "wallet": 12866,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-337YR-QEESD-EQ08W-X2XHV",
+  "submission_id": "01a24c37-b262-7546-90ad-e89e7728793d",
+  "title": "Placid Echo",
+  "payout_wallet": "G3udHY7erK9mcSpxrRNBY8EBM4QNGcte1Ad2CXtXGGGL",
+  "server_time": "2026-12-06T16:37:28.256Z",
+  "repo": "bundle:b3e57aa2f78c6505453ed768031472f1da9e50be",
+  "commit": "5ed725f440b164ec1a14b3b59b6b807d8f86309c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
