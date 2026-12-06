@@ -1,0 +1,21 @@
+{
+  "wallet": 13287,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3DFEE-6GMAY-XBH4C-SGQ0E",
+  "submission_id": "01a249e7-dce2-73c4-a3cc-b0876a884d2f",
+  "title": "Adept Eclipse",
+  "payout_wallet": "BV3HXZuKZwoQVp6g2SUm1z7py3NfoxnACy9736FeT1hs",
+  "server_time": "2026-12-06T05:51:01.848Z",
+  "repo": "bundle:ac44eb426c2b688ce630adb2293c50c1027abe7d",
+  "commit": "2fc59c7df1725e3ebd554935d175df21a5a1e187",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
