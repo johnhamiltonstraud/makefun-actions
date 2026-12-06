@@ -1,0 +1,21 @@
+{
+  "wallet": 12686,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JPJSJ-JQ2XT-9PGKQ-1WHKQ",
+  "submission_id": "01a24aa2-ca29-73db-8a04-63405ab1e74e",
+  "title": "Exact Eclipse",
+  "payout_wallet": "3KfCsvZPsgg5YKsy9zdx2CVnYAfMq1RBUNEEpriBtG7L",
+  "server_time": "2026-12-06T09:15:12.292Z",
+  "repo": "bundle:184493531ce642915e862890fb5eb794d70f85ca",
+  "commit": "66731028cebc8032891612c30925862ed585bda7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
