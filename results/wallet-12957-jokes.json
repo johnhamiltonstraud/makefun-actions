@@ -1,0 +1,21 @@
+{
+  "wallet": 12957,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KR4AP-T00V7-G2A7T-23G9Y",
+  "submission_id": "01a24a31-6f10-7312-b61b-901da3042a4b",
+  "title": "Azure Relay",
+  "payout_wallet": "9cqhQn7WBf77yekV34hY6mGwqd5SmKLYXGpNXgGR4XAd",
+  "server_time": "2026-12-06T07:11:23.399Z",
+  "repo": "bundle:005cddc49f67edcbbf3f73ecde013b2ecdafd282",
+  "commit": "568290d38ab4345af75a6c36273837f112cffd99",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
