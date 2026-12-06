@@ -1,0 +1,21 @@
+{
+  "wallet": 12614,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T21C1-VJ00B-7XQHB-GFADW",
+  "submission_id": "01a24c32-c68c-7612-8562-e98b20b3e017",
+  "title": "Neutral Parallax",
+  "payout_wallet": "7Xe8fJeuWGWp73nuatPvT8gb4ERhSjJGYhFc6eWwPBdL",
+  "server_time": "2026-12-06T16:32:05.619Z",
+  "repo": "bundle:327307865f31ec914f9783d843b3daadeb26891c",
+  "commit": "1bbd6025502eb451b6b0aac55237574d91416dc4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
