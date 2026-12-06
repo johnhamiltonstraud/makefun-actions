@@ -1,0 +1,21 @@
+{
+  "wallet": 13163,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XQNGG-G1ZTK-3KM6G-T73N2",
+  "submission_id": "01a24a08-0cc2-7094-a9c0-7853c6f2da70",
+  "title": "Onward Sphere",
+  "payout_wallet": "6bDGjUFgXn1XGwAEcKVhLmM5LJrmPr8Me6e2hwW2cLzh",
+  "server_time": "2026-12-06T06:26:11.260Z",
+  "repo": "bundle:c3b3cebd070a816ea3be40decc24b7fee9b3ef3a",
+  "commit": "40ec476187587f52779d9182b2e978bee34257e6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
