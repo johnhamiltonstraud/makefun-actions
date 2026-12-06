@@ -1,0 +1,21 @@
+{
+  "wallet": 12748,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VYK65-JVPFM-P48Y9-H3N0K",
+  "submission_id": "01a24a86-7557-705a-a6a4-f942a6a03201",
+  "title": "Placid Forge",
+  "payout_wallet": "DKpPjYAZFcjJfB4NCeuBsoq9woLwE6v3VE2cBCbd8kzU",
+  "server_time": "2026-12-06T08:44:15.564Z",
+  "repo": "bundle:7b9a1a9c3e33d6826bd524d347a74a9c35d0fc30",
+  "commit": "e7a7e8855a93da19305f50815150c0610fc4ccce",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
