@@ -1,0 +1,21 @@
+{
+  "wallet": 11989,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1209J-J00C2-7F1EV-B3HXV",
+  "submission_id": "01a24b56-a35b-77fe-83db-f0d26a60c744",
+  "title": "Azure Locus",
+  "payout_wallet": "4tNooe9ngUePfUXQPx5j7wagTfcyBAsNkU6CW8djXNGF",
+  "server_time": "2026-12-06T12:31:38.770Z",
+  "repo": "bundle:88943b1d928fb9ba57d8826c94cdb7f58ad1675c",
+  "commit": "b380fe64ad424a57eaf0fb9dcda9eeb94f8020e6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
