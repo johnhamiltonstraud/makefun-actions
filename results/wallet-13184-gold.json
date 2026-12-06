@@ -1,0 +1,21 @@
+{
+  "wallet": 13184,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V3C3W-A2WW3-1XV4M-PAZJ7",
+  "submission_id": "01a249f7-13e0-77f0-ac81-692a351327ba",
+  "title": "Boreal Apex",
+  "payout_wallet": "9q66XPKXD1DnsQzmTmAX4eKjDETgjPukYEwzArd3fCPo",
+  "server_time": "2026-12-06T06:07:38.960Z",
+  "repo": "bundle:1c7a85c3a932d3b2840494c5a2527c58d79e45c8",
+  "commit": "656be6f648535e223da1b76b223fc323c35d874e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
