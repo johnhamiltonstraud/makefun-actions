@@ -1,0 +1,21 @@
+{
+  "wallet": 12858,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MSQDP-BFT83-JB0V2-H81PR",
+  "submission_id": "01a24a57-1bf3-7305-8a61-450f84c872aa",
+  "title": "Graceful Nucleus",
+  "payout_wallet": "5aQM6XXVRZ2babDNRqJwUzANFzQDuwBFLQ5cdc7wtUS9",
+  "server_time": "2026-12-06T07:52:32.480Z",
+  "repo": "bundle:ac7aa60a1e6d49f6a7160695e704ffbd85101423",
+  "commit": "350bd3549de6ac1de6f8087551e0ffaa2739e9ff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
