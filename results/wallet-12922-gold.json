@@ -1,0 +1,21 @@
+{
+  "wallet": 12922,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J817Y-RRT5B-P6V34-QZAW9",
+  "submission_id": "01a24a2d-81ca-7683-85d1-922c3fd5f71d",
+  "title": "Adept Apex",
+  "payout_wallet": "E65Puq6tYcHjxm43Asfo8zSf9XHU74dTh9J6bh7PXYwM",
+  "server_time": "2026-12-06T07:07:06.043Z",
+  "repo": "bundle:a92acfba0f91d93277f42f5abb79df3ce61ba466",
+  "commit": "ff961177641517290bc1f0c82d7f7779a1d5e1b2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
