@@ -1,0 +1,21 @@
+{
+  "wallet": 13459,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0646W-GBXR6-BJEQ9-22Z5F",
+  "submission_id": "01a24945-2867-717f-a4e6-316d6326dadc",
+  "title": "Clear Lever",
+  "payout_wallet": "GWY9CV3NZVg6uoWFWE2HGWCoFVmFU4LUPGAqUcSXmofF",
+  "server_time": "2026-12-06T02:53:18.814Z",
+  "repo": "bundle:e3d991cdaae6fc3a24c8bd173ce56048a136486a",
+  "commit": "4c9fe7e29d8a8f918d9e151830d1b926055c9b57",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
