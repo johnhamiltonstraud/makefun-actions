@@ -1,0 +1,21 @@
+{
+  "wallet": 12175,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XG0YZ-P1W08-A020J-58BWR",
+  "submission_id": "01a24b91-b599-73e7-af43-5cfa163b11c1",
+  "title": "Boreal Axis",
+  "payout_wallet": "7PAkLNj5rZ8e4bqRfbjPp4ip22EoGB3TLKM4VjNqHFka",
+  "server_time": "2026-12-06T13:36:10.129Z",
+  "repo": "bundle:0ed525635feaea14eb352271b05fea1abe8a5822",
+  "commit": "fa31f664fa48b05c9aa2022ed1869a96745dd126",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
