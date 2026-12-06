@@ -1,0 +1,21 @@
+{
+  "wallet": 12963,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-196RP-S4204-J643A-N575G",
+  "submission_id": "01a24aa9-0849-734d-aa41-faf922d31dfc",
+  "title": "Cogent Glyph",
+  "payout_wallet": "72TAcejHmuiTeM1EpWXCJ2eQLhWAUwUXX3dmZLrht6oj",
+  "server_time": "2026-12-06T09:22:01.409Z",
+  "repo": "bundle:808ed27f4c7ec6762946c1822390efcf150f94d8",
+  "commit": "0d870218c5002f4ab1e49325d9fe2d121ef398a0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
