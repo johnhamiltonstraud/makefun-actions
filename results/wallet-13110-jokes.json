@@ -1,0 +1,21 @@
+{
+  "wallet": 13110,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VZMBE-5AS70-01FT6-9J8GM",
+  "submission_id": "01a2497e-dd4d-7071-a6be-12cd4dbe8bd5",
+  "title": "Blithe Delta",
+  "payout_wallet": "CycUemVH9JQTxLNKdeywRoAJv26CQWT8RgVYVTmVUdHM",
+  "server_time": "2026-12-06T03:56:20.672Z",
+  "repo": "bundle:f33a2e51472ba3f84b80cecf5e5dd5d60d3fa9c8",
+  "commit": "d5c2bc0444fa869d45a033326b2101b2f4e2ceaa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
