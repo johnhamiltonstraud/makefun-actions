@@ -1,0 +1,21 @@
+{
+  "wallet": 12968,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DRC03-XV4Z1-NS1AJ-J6JNR",
+  "submission_id": "01a24a29-71da-721d-8fa7-19dde9913320",
+  "title": "Deft Sphere",
+  "payout_wallet": "EgkmJLFexmEaioUPYbk8FCrtjaKyx7Nh8mfM17R3wqZn",
+  "server_time": "2026-12-06T07:02:39.812Z",
+  "repo": "bundle:fd833ae5a5dec7d567694c93f52448736dc7473d",
+  "commit": "4b6d5831635a3a751dcf53d1aa88dec27c466575",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
