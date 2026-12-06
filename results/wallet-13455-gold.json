@@ -1,0 +1,21 @@
+{
+  "wallet": 13455,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZEMG7-2E8AD-VKHQZ-WNQGP",
+  "submission_id": "01a24945-2528-7290-b134-7d179534883e",
+  "title": "Oceanic Corona",
+  "payout_wallet": "CQoZ5nf1hcjfidEfNGTbG9LSP953mhGooDd8m6wEtEKz",
+  "server_time": "2026-12-06T02:53:17.978Z",
+  "repo": "bundle:aeb4502c5d10938f92dcac631eeca59f747a8f4c",
+  "commit": "874ae5eed8da47a01fca84515a351b2d64702851",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
