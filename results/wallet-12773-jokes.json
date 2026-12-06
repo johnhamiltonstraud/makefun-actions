@@ -1,0 +1,21 @@
+{
+  "wallet": 12773,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-20DNX-X76S7-KGKXD-B6VN3",
+  "submission_id": "01a24a6f-6dbd-7673-a556-064f6ca2d417",
+  "title": "Neutral Lens",
+  "payout_wallet": "7Nk7GuMN1JC232gdutPEumUHvrfuUKJa51XTTSSPDMWR",
+  "server_time": "2026-12-06T08:19:06.293Z",
+  "repo": "bundle:2e60f220a02bdb615026befdd5257957a062c5bc",
+  "commit": "ff3e667e4a7287bae357497ea24baf1256492434",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
