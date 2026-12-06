@@ -1,0 +1,21 @@
+{
+  "wallet": 12514,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P8XJ3-FK3TJ-4DTYR-0P87D",
+  "submission_id": "01a24b46-da89-7593-96ba-fef744d6423e",
+  "title": "Grand Forge",
+  "payout_wallet": "BdkJdv9zEwDRbJoUdPHByeAfscjeMY1giP9UJdtNNw44",
+  "server_time": "2026-12-06T12:14:24.356Z",
+  "repo": "bundle:d9adb69b48317e6c71dec42142baaf4906361032",
+  "commit": "35d2c4c8668d9ef055fd404fb2107c4affc60e9a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
