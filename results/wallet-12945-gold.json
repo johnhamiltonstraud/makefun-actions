@@ -1,0 +1,21 @@
+{
+  "wallet": 12945,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZXJ1R-KY9PD-68836-JT8X0",
+  "submission_id": "01a24a36-f965-7069-82b2-0a1b6c096f47",
+  "title": "Clear Sphere",
+  "payout_wallet": "4kW2SbjrHRXsToc2Ph57hvie4CAamSteLpwe4Cj5fJpo",
+  "server_time": "2026-12-06T07:17:26.478Z",
+  "repo": "bundle:89061ba4efbd12bc911314cad591cd8ec6f85a4c",
+  "commit": "a9ae407c7f6f0d9332c762bc85466609de528a7c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
