@@ -1,0 +1,21 @@
+{
+  "wallet": 13674,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MRMPV-B9S44-D7WCQ-HDMCB",
+  "submission_id": "01a248f5-0d7d-728c-969b-79c736b2152a",
+  "title": "Civil Crystal",
+  "payout_wallet": "59jXVcaCCbjfFwJcvJXuh4w1cDivw7Hn2sUEzTKiGTo1",
+  "server_time": "2026-12-06T01:25:49.039Z",
+  "repo": "bundle:978e896cfa32dbdae0ca9a4f373512f8512a069b",
+  "commit": "32ebc526e7119b947eef1f5ee9ba82a4313ab186",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
