@@ -1,0 +1,21 @@
+{
+  "wallet": 12508,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M0HDB-0QQYE-3PD2D-MDFSE",
+  "submission_id": "01a24b4a-efcf-75be-9a84-e1ca6598d2bd",
+  "title": "Cardinal Sphere",
+  "payout_wallet": "1uV4CbNUK3wZzfRrAmfGKRsbY5NLjMeXx9qiah6G8as",
+  "server_time": "2026-12-06T12:18:51.961Z",
+  "repo": "bundle:4d17d6aa08c1071733293d5f6d2b6152dcf5cebb",
+  "commit": "81f2beed2c1882bb77518889d622fcfd67e96c6c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
