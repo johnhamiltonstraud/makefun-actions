@@ -1,0 +1,21 @@
+{
+  "wallet": 13915,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GG1DM-HX4P2-90WW2-68WMG",
+  "submission_id": "01a24c2d-e25c-7392-af0e-48a6268fc712",
+  "title": "Hale Foundry",
+  "payout_wallet": "FtxPy5BVaxdwkf4TJVeqYdAe8Szz3SB4UgTTZtJK93bW",
+  "server_time": "2026-12-06T16:26:45.165Z",
+  "repo": "bundle:e1c7be61f446dc8f940bb21659d14d52f2474812",
+  "commit": "70eb7cc36494c48dcb051649dbf01b79e87f1cdf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
