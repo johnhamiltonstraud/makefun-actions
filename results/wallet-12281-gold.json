@@ -1,0 +1,21 @@
+{
+  "wallet": 12281,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6YYPF-PXBRR-EWF67-DMMC5",
+  "submission_id": "01a24ad6-2b6e-7329-9f1b-6c21a8ff3c30",
+  "title": "Marine Apex",
+  "payout_wallet": "CAXMYPT2J3zFRmnjNXQEMdLWB6uewB9PTHUxhKBan7aa",
+  "server_time": "2026-12-06T10:11:19.527Z",
+  "repo": "bundle:add2b7b3dd903e62b9b8aa0f9ed583753285d5e8",
+  "commit": "489ffeda2780612f4043a2d42f475133374da679",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
