@@ -1,0 +1,21 @@
+{
+  "wallet": 13744,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5YJVQ-3JPWK-4WRY9-JXWXP",
+  "submission_id": "01a248e6-44b7-728e-896d-a9746f14d145",
+  "title": "Immense Lever",
+  "payout_wallet": "FmUNbMSy1C7dGFqAGujp4wNCoGss2Fj25EMng6yZMEiw",
+  "server_time": "2026-12-06T01:09:40.140Z",
+  "repo": "bundle:cd3ecf035930725360c6e6503db99b1ed53cf7ea",
+  "commit": "86e431d7f06d6add81f6b932bc1a171daead7b95",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
