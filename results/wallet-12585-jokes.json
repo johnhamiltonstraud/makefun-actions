@@ -1,0 +1,21 @@
+{
+  "wallet": 12585,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R9D9H-HDPQA-5JYPN-5KH6R",
+  "submission_id": "01a24be8-2d1c-75ac-a951-44079ffc2e61",
+  "title": "Cosmic Parallax",
+  "payout_wallet": "94aSPYSzGyq545tociC2tR4vAp7yyrkiqxcZvRHcLKLj",
+  "server_time": "2026-12-06T15:10:36.820Z",
+  "repo": "bundle:52f53355d27ecbf711d4afe5ce05c87bdfbca6ad",
+  "commit": "1ea8787189cdbe2c763b4bd48e718ad79f042ed9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
