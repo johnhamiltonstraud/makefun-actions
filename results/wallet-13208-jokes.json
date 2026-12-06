@@ -1,0 +1,21 @@
+{
+  "wallet": 13208,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4T0RH-AQAY6-FWXMK-PNJYJ",
+  "submission_id": "01a24932-905f-76bc-8c41-131cd054cfae",
+  "title": "Cardinal Forge",
+  "payout_wallet": "B6eQ5xmU3bQ95NWrUUct5neAM68Vk6pkGbhYxzES7ECz",
+  "server_time": "2026-12-06T02:33:00.246Z",
+  "repo": "bundle:bc833c989b27585a7753381432cf50f8d5d769a3",
+  "commit": "63ee8633d8ffe736769cad7af631f9e1afba7a59",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
