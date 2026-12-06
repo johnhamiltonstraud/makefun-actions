@@ -1,0 +1,21 @@
+{
+  "wallet": 13920,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CSRV6-9FV9B-9TR8W-91BQY",
+  "submission_id": "01a24b07-a63e-75da-abb5-e1b91c951539",
+  "title": "Civil Gauge",
+  "payout_wallet": "32L29BA97fRfYXyTe5nga8KBS8d6btGHhath54TWc5wj",
+  "server_time": "2026-12-06T11:05:22.229Z",
+  "repo": "bundle:12a7055ec23e9c640315f68a68cfe1c8e18cd6d6",
+  "commit": "bb10399650450bf9f987e1b585d3cc132ed8f144",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
