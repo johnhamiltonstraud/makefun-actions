@@ -1,0 +1,21 @@
+{
+  "wallet": 13140,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RG2NW-9C8K4-5BK4P-BS117",
+  "submission_id": "01a24963-9055-74bf-9daa-17c2ce4c342c",
+  "title": "Agile Signal",
+  "payout_wallet": "7kRNvvjFeVz5aDTEYC8B4pyXszxJZsQPRMUGJuSMz4q5",
+  "server_time": "2026-12-06T03:26:31.434Z",
+  "repo": "bundle:db54bddc9b21f2738461715854fe2df7f76afd39",
+  "commit": "53f53143e7e8dd459c9f457ccb86c22d83ae92b4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
