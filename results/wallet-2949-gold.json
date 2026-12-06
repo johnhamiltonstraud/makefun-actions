@@ -1,0 +1,21 @@
+{
+  "wallet": 2949,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V4PBT-BXA7G-04K6B-1NSQG",
+  "submission_id": "01a24ba0-099f-775b-a9a3-42ca8f9d10cb",
+  "title": "Exact Mirror",
+  "payout_wallet": "EEZz64aBAFhFV6MmjQB4H4YaaSGq8vr1YtZWjZENzVjS",
+  "server_time": "2026-12-06T13:51:49.142Z",
+  "repo": "bundle:98975be50c35d73a97718185647579ba26891272",
+  "commit": "2cd480b78999415617e7c4b357a407a63086b34c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
