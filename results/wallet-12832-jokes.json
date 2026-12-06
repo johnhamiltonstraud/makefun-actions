@@ -1,0 +1,21 @@
+{
+  "wallet": 12832,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2PFFP-E5CQZ-YS61K-20NDK",
+  "submission_id": "01a24a5a-f43a-7794-8971-99f1bf8063ba",
+  "title": "Civil Photon",
+  "payout_wallet": "EPczTfLr7a7xGbxKhjiuFWWwsykDRVPShUZFWENKdtWr",
+  "server_time": "2026-12-06T07:56:44.467Z",
+  "repo": "bundle:7c92b9a626392b9d15c165491726a8b1bd400907",
+  "commit": "089a963f607361d6b84112b76a529b3a9e008e31",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
