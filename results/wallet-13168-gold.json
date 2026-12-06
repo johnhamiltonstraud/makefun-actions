@@ -1,0 +1,21 @@
+{
+  "wallet": 13168,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QRVWD-JMM05-BC2HX-02JG6",
+  "submission_id": "01a24a0d-baaf-7081-97f0-9de593802c8a",
+  "title": "Boreal Vector",
+  "payout_wallet": "BWhoKhfSQ2VYnEdBn5FYjgewCK9A2U2HhWF9n9gEa9d1",
+  "server_time": "2026-12-06T06:32:23.455Z",
+  "repo": "bundle:5a083c57e2dc5e9e1662d5444b6afe1338d81d30",
+  "commit": "c759552abcc7f4df662d38b04013e14b1d469eaa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
