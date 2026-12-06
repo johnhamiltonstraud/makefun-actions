@@ -1,0 +1,21 @@
+{
+  "wallet": 11724,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6CNKG-B38V0-B3DV8-ZSE1S",
+  "submission_id": "01a24bc3-5c6a-717e-8995-9fb45c734e98",
+  "title": "Constant Photon",
+  "payout_wallet": "5qiXovbj1Gj9Kgq39AJ66kpqGMMMgkWnzqzSbci4pSm3",
+  "server_time": "2026-12-06T14:30:24.098Z",
+  "repo": "bundle:6b62f16d24bca791bd82f28605d88e220a944e19",
+  "commit": "e97177b266a0f2fe238ed86791a43316483a4a1c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
