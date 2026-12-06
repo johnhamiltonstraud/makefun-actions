@@ -1,0 +1,21 @@
+{
+  "wallet": 13013,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-03MY2-4BQ9H-932EW-CBB4N",
+  "submission_id": "01a24a8f-5ca6-75ff-90c0-18e375536872",
+  "title": "Adept Axis",
+  "payout_wallet": "5SPVufsqvo1ngDYvA9gdvCfLDSGdZDmg3vchQkA9jcNy",
+  "server_time": "2026-12-06T08:53:59.069Z",
+  "repo": "bundle:11d50eee99bb1372677a21f5f49ad921c14df0ad",
+  "commit": "3af40d9301efb37a3904f860f1a3171aa446f439",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
