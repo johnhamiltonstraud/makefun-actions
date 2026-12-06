@@ -1,0 +1,21 @@
+{
+  "wallet": 13215,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EQDKE-TGAVR-4G1SC-1DA93",
+  "submission_id": "01a24a0d-9114-7387-9ca5-99238e854ac3",
+  "title": "Modern Horizon",
+  "payout_wallet": "76isaT3Nsm5TKo9Xm6xnTn5Lh5oXZypuHSL6nYXUugcf",
+  "server_time": "2026-12-06T06:32:12.807Z",
+  "repo": "bundle:8b2d5e5b9ce120c4dc0dd794bb102cdeca753fda",
+  "commit": "e17c5120e1c84602cc08c752f9df813e455bde0f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
