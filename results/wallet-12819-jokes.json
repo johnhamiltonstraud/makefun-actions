@@ -1,0 +1,21 @@
+{
+  "wallet": 12819,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B81Q6-VNMD3-HEXG1-DGF4B",
+  "submission_id": "01a24a63-97a9-731e-9267-9eb20e35ce28",
+  "title": "Oceanic Corona",
+  "payout_wallet": "3ivyEfAwajrtgMXCAykVD9b7byKGmsEFhQNKgLyxsQuc",
+  "server_time": "2026-12-06T08:06:10.595Z",
+  "repo": "bundle:a1f16b18101a739a1ebe1324b7a1e043653fec4d",
+  "commit": "0f88bfaf6dba438c0269a8d3a542fd1e5203a5ff",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
