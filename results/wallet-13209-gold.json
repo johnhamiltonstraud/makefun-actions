@@ -1,0 +1,21 @@
+{
+  "wallet": 13209,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SDMB4-E8WS4-X55DD-8PMV2",
+  "submission_id": "01a249e7-e4cf-76de-9b30-d8db2d6d6e41",
+  "title": "Mild Sphere",
+  "payout_wallet": "3QBLxHk2zw2oLZcSUHAvfwAvYFdnUrmpwSuk7dU3bAdH",
+  "server_time": "2026-12-06T05:51:03.872Z",
+  "repo": "bundle:8e3eae3281b19c9a7061cc91e9219c16e278bec7",
+  "commit": "846841c36bd3b96831b36aeaa15e21b94b29dcfa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
