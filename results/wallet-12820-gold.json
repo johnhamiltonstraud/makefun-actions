@@ -1,0 +1,21 @@
+{
+  "wallet": 12820,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7RN6T-P1RSJ-159HP-WKWXH",
+  "submission_id": "01a24aed-00aa-73af-8c46-c33a2d35af43",
+  "title": "Patient Plinth",
+  "payout_wallet": "G4rvyRzY9spmgSZmfWVua7nkjsXm2aDtWfYbaHen2De1",
+  "server_time": "2026-12-06T10:36:15.887Z",
+  "repo": "bundle:1422bbebf9b6e866e9ce8a132f83ca61217da347",
+  "commit": "6822be621643aa9a98a6504855e2cfe1af7ea451",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
