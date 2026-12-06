@@ -1,0 +1,21 @@
+{
+  "wallet": 8396,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1RT48-NJ5EC-ZN129-NF8XV",
+  "submission_id": "01a24c02-0685-77e1-8e6a-8962ed58349c",
+  "title": "Fresh Resonator",
+  "payout_wallet": "8m6MhzUHpkUL1JR2yWR5u1HDuKfEx8oVf4mi6tLAdy64",
+  "server_time": "2026-12-06T15:38:50.878Z",
+  "repo": "bundle:6a518b24202c7f78b72b6162be60edaf3a364d3c",
+  "commit": "20da529f97ccaa919d3965d030997d88588f7f56",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
