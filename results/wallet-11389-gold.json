@@ -1,0 +1,21 @@
+{
+  "wallet": 11389,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HXB4B-NFPD7-YXH31-0C8RZ",
+  "submission_id": "01a24b91-6fd6-7773-8454-80653459e79d",
+  "title": "Latent Helix",
+  "payout_wallet": "EdUvcsbgaRFP9VFfCEorsxMe2cRxrza2ATAAKSEkSuVL",
+  "server_time": "2026-12-06T13:35:52.271Z",
+  "repo": "bundle:d5af127fc4c5f2ac85ae2b2c0fc0a47b65519ee0",
+  "commit": "4c3f6bdc7570ba594894ce049d426cb8aee604de",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
