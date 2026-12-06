@@ -1,0 +1,21 @@
+{
+  "wallet": 13197,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RYBYW-2KJ9F-ZQD98-R6T0D",
+  "submission_id": "01a2493f-fb33-71a4-9282-ba23779ecce8",
+  "title": "Candid Palette",
+  "payout_wallet": "AZmWqLWHdiuFyCx1gWevDjdCQwf1hp4QEVk8QgWhzvn4",
+  "server_time": "2026-12-06T02:47:39.558Z",
+  "repo": "bundle:5bf0c88c35163bcc4bff6f9c4ae2cf9651026c01",
+  "commit": "473a63d3565c3a811ef033d9892cf37bf37850af",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
