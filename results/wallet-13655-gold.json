@@ -1,0 +1,21 @@
+{
+  "wallet": 13655,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9CF61-KTJND-GQ29E-0RMA3",
+  "submission_id": "01a24903-5e5f-726c-b92c-070c9553c551",
+  "title": "Hopeful Orbit",
+  "payout_wallet": "FVXQbEHMA8ueVkBPkCyVW9VQhbDuaBzSmdunLay1in9U",
+  "server_time": "2026-12-06T01:41:27.253Z",
+  "repo": "bundle:f5c572d0fbec6857b1b8fe35b19dfe5801638b46",
+  "commit": "e6e950fe6492d2419110540a634318243d7059c6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
