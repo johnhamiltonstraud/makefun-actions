@@ -1,0 +1,21 @@
+{
+  "wallet": 12907,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VS71H-BEJN1-S8WZR-NYC7T",
+  "submission_id": "01a24a45-b785-7748-9861-603cf9fa89f5",
+  "title": "Neat Photon",
+  "payout_wallet": "6pMQqDzsNGs4vqAVS6jWsoUUeZD8EMLMEYV2QT834veg",
+  "server_time": "2026-12-06T07:33:32.670Z",
+  "repo": "bundle:9d434cdf42556d49e235851dec09e8969e0292da",
+  "commit": "f672ac176a29addd7228d16f972d1338e5bd041c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
