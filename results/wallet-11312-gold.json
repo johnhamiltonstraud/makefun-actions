@@ -1,0 +1,21 @@
+{
+  "wallet": 11312,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DYVCG-HRX57-6MW0F-QP957",
+  "submission_id": "01a24baf-9f2f-70c2-a0c6-424916d1eb93",
+  "title": "Onward Delta",
+  "payout_wallet": "F6pRRuB2pbPbC32Y9bBdMxfWVq4XL2YkiYwq3Ub9aAxw",
+  "server_time": "2026-12-06T14:08:50.472Z",
+  "repo": "bundle:73c60474ae4ab127bee9ef1a175362887a65327b",
+  "commit": "86b575fe89861c75cca43e4ab6cfffbb28a25f22",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
