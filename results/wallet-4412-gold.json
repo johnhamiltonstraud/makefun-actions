@@ -1,0 +1,21 @@
+{
+  "wallet": 4412,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R7BVQ-2ECC6-DM4DB-09ZJJ",
+  "submission_id": "01a24bca-1e3b-756e-bba1-0e093753fe25",
+  "title": "Modest Zenith",
+  "payout_wallet": "AKJKvXifjheasGaKbamcSWL1NrfdLwFsuq7QAW7QHKNT",
+  "server_time": "2026-12-06T14:37:46.933Z",
+  "repo": "bundle:32c7879101a74554a13dc6f3b922ffe3fd83d522",
+  "commit": "46d11eadfbb874062e9c57b697f2ea0476faeb0b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
