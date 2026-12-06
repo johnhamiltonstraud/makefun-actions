@@ -1,0 +1,21 @@
+{
+  "wallet": 13098,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X66T1-PHSZ0-3RFB7-Z5CNE",
+  "submission_id": "01a24983-7e1f-76eb-88f9-7b30dfc616df",
+  "title": "Merry Parallax",
+  "payout_wallet": "5A8MPCTgpxvCQkHw6nPKdpgweQdgJi6hftJAisbS911b",
+  "server_time": "2026-12-06T04:01:23.974Z",
+  "repo": "bundle:05db97fe666ceeb164f7ca06db1c104578809392",
+  "commit": "5cdb9710544fbc2b613805fc68ebe75440d6785b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
