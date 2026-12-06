@@ -1,0 +1,21 @@
+{
+  "wallet": 7008,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MPM6B-PT4G4-T8YT3-6RP8G",
+  "submission_id": "01a24c14-6278-76fe-b356-12f1b344ddb6",
+  "title": "Civil Relay",
+  "payout_wallet": "ARDf8f1opV8R4e2nNxV3cGfZstMpm4GLHKZ9Uz7T26Cy",
+  "server_time": "2026-12-06T15:58:54.067Z",
+  "repo": "bundle:ca8b2662ab06ab57bc97869e5cc6802d88ce7a5f",
+  "commit": "de85bc5da73babf02ceb16ed421a715f38633e2f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
