@@ -1,0 +1,21 @@
+{
+  "wallet": 12959,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DG0QZ-C115C-0J09T-SYNTT",
+  "submission_id": "01a24ab2-f391-7517-a60c-67b96958521a",
+  "title": "Placid Pixel",
+  "payout_wallet": "FEfzrw9uhhUctkUhMmsdXPjSmkiZ8K3Z6WsVvapBBDum",
+  "server_time": "2026-12-06T09:32:51.465Z",
+  "repo": "bundle:3959dd3c13a46fd6df152a067aad3b6c426c49ff",
+  "commit": "1707e3d836a418849b67a1e912d3b3eefbdd9f0f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
