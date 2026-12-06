@@ -1,0 +1,21 @@
+{
+  "wallet": 6481,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q9GTF-PQKGF-WTDBG-29NMQ",
+  "submission_id": "01a24ad6-a0a8-728e-81ad-25dcdab55125",
+  "title": "Luminous Signal",
+  "payout_wallet": "ArdAaUsySDNnQvaHgajUyKvdQiNuJtvcmm44FFuuzRsh",
+  "server_time": "2026-12-06T10:11:49.491Z",
+  "repo": "bundle:484c45124ac96d190bab724d83c5b6a58a785e80",
+  "commit": "ef8b32664d7b188f78a3fcb37d8ba97fa54b6d79",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
