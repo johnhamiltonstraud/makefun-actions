@@ -1,0 +1,21 @@
+{
+  "wallet": 12663,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-84A2A-KZHPK-F1R62-5BDQP",
+  "submission_id": "01a24b2c-b867-77bf-a890-b14463eb90f1",
+  "title": "Acute Corona",
+  "payout_wallet": "7nu2ncvf5iUp4yTwtwKWsG3iwVGsyDM5TcFztHXMG4FQ",
+  "server_time": "2026-12-06T11:45:51.703Z",
+  "repo": "bundle:19f7a29f84e3bcd4a7e9a147f4860dbf327beb88",
+  "commit": "9f171486da3ea103a585326eaa130d85d71a8206",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
