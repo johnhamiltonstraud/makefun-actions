@@ -2,10 +2,20 @@
   "wallet": 12992,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "prompt",
-  "error": "gen-wave5-prompt failed",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:51:06Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CKWSW-SW5JA-W8MRY-KB5A1",
+  "submission_id": "01a24a25-ea2d-7594-a36d-65333fafa860",
+  "title": "Fervent Mosaic",
+  "payout_wallet": "AjVj1QcxYX8BjXYX5ETsPKLBwAcn4dvt4PLGi5XZ7T4J",
+  "server_time": "2026-12-06T06:58:48.219Z",
+  "repo": "bundle:e7923df512b8c6737eacb9cfe367d9c21c12c0e8",
+  "commit": "e8518c1daa61af9487bad74c5d50c0a36c354c5d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
