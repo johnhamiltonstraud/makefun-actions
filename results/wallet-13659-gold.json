@@ -1,0 +1,21 @@
+{
+  "wallet": 13659,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PWYW0-25PY3-CHQDM-J9F8N",
+  "submission_id": "01a24902-e013-7533-870b-20cd0253cad9",
+  "title": "Fleet Horizon",
+  "payout_wallet": "AHNiCcLfuGHXvxAehYX9DmhNFFGpKYuvVtL7JgytGRzj",
+  "server_time": "2026-12-06T01:40:54.922Z",
+  "repo": "bundle:4253e453b121c089c4c1e19d5df1801de0e0401d",
+  "commit": "b704ccedba7a992a610a98c191716ee583638122",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
