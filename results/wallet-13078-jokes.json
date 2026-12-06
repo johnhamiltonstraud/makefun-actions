@@ -1,0 +1,21 @@
+{
+  "wallet": 13078,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VDBZS-5Q6T4-9VP20-0S10V",
+  "submission_id": "01a24991-6213-770f-b73a-608f1ff927fd",
+  "title": "Poised Ion",
+  "payout_wallet": "EHbaWS8dzjsJmXejSPw318yjVHSapoDTZ1ftWGnd7Us8",
+  "server_time": "2026-12-06T04:16:34.301Z",
+  "repo": "bundle:f6677927aaff54d864fd61ef80c5d0511a73ffda",
+  "commit": "c9c4c84f915d0a9e0c89fe1606839c5ce3925975",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
