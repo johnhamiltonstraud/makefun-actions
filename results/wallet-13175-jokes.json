@@ -1,0 +1,21 @@
+{
+  "wallet": 13175,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DBSKP-TGD8B-1VS2D-CXXFW",
+  "submission_id": "01a24940-5463-7119-ac8a-e550f146ed8d",
+  "title": "Frank Glyph",
+  "payout_wallet": "ByZ78EQzqNvrFrZ9eWBwfTbqPmagEf1UT4ymGdZNAn1c",
+  "server_time": "2026-12-06T02:48:02.380Z",
+  "repo": "bundle:299344880f2052a134c7ed8a2930b4b929c8d36a",
+  "commit": "898659f605e875f6027fc0b8bfe4b8ad1eab97e2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
