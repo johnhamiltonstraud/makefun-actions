@@ -1,0 +1,21 @@
+{
+  "wallet": 12836,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BWKFJ-VB3B4-T5SN1-XNAJK",
+  "submission_id": "01a24a5a-7ad5-734a-800e-baed5ccd039e",
+  "title": "Fluent Magnet",
+  "payout_wallet": "5djNc2yy9yRNWMX6BLQNGGNxJKWLfe2KUfVAPKv7d3KG",
+  "server_time": "2026-12-06T07:56:13.384Z",
+  "repo": "bundle:3a26eda000f5751cd339565faca4140fb21fc4f7",
+  "commit": "fd25b4b22313aa713b18d00da34c0733bdf07259",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
