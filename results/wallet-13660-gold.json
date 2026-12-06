@@ -1,0 +1,21 @@
+{
+  "wallet": 13660,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CCM6D-0XEMT-5M549-KCZMM",
+  "submission_id": "01a248f4-daa5-73b8-b453-302cbc89214c",
+  "title": "Fervent Lattice",
+  "payout_wallet": "3nuBuv2fPH1UT3vWBpucDD23QAA5AUZQ5MsjgjxKbJhT",
+  "server_time": "2026-12-06T01:25:36.022Z",
+  "repo": "bundle:6c5220c155e2a25f5f6f4617e8b86b27fd555f6c",
+  "commit": "68a40ad5445d0782a621c0d7f9a2217574364078",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
