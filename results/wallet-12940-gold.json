@@ -1,0 +1,21 @@
+{
+  "wallet": 12940,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F74Q4-PQ77Z-T60YY-XKCVV",
+  "submission_id": "01a24a2d-2b8a-71c7-8400-f3cf47aeb972",
+  "title": "Neutral Glyph",
+  "payout_wallet": "773owBBnNKszwSWHC99BXZUV15n6cSMwi2NJWkVuWjjw",
+  "server_time": "2026-12-06T07:06:43.968Z",
+  "repo": "bundle:a985bd94ece9df1e4b1489b064f99b814672c0ff",
+  "commit": "f4ac66f19484437137c672fcaf45a2f972c88fdb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
