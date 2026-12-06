@@ -1,0 +1,21 @@
+{
+  "wallet": 13161,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-979RE-WP09D-2049M-CJM6W",
+  "submission_id": "01a24a07-abae-775b-bf5c-596b820d4825",
+  "title": "Hopeful Eclipse",
+  "payout_wallet": "FBrrPaYxLUJEtLnmzpAGbtYpfm1D8KMse6NtQ4zqDnTP",
+  "server_time": "2026-12-06T06:25:46.191Z",
+  "repo": "bundle:a52f30adb79128f1b0af46085e950f45550e9520",
+  "commit": "7b615f4c41e9ff3e6b0bab788027504ebe7ceab7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
