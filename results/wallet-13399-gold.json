@@ -1,0 +1,21 @@
+{
+  "wallet": 13399,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WD643-ADDT0-0EMC4-HVP6M",
+  "submission_id": "01a24961-1d07-7778-bfcf-1c16e4b611e4",
+  "title": "Acute Photon",
+  "payout_wallet": "4rFPp8ZxNoT8gREaDdf5twn4739mVuCfQsgbjTTKWjtL",
+  "server_time": "2026-12-06T03:23:50.912Z",
+  "repo": "bundle:36a59112d089623b0d853231ebf4eb0136ee8950",
+  "commit": "f34fa80475031e64311460697a39801785611b15",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
