@@ -1,0 +1,21 @@
+{
+  "wallet": 12591,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9XTAB-HJDVJ-R2G5X-QFDK3",
+  "submission_id": "01a24b08-7d68-70f0-902a-0a38c735624d",
+  "title": "Blithe Quadrant",
+  "payout_wallet": "2d1pUJKEU4KzaZ3jsJtm4w2wimgQp6NTwPJV1aMDGNxU",
+  "server_time": "2026-12-06T11:06:17.311Z",
+  "repo": "bundle:64f67f62c96841593ed8a15f3773c53ca59245b7",
+  "commit": "237163f8bfdfe8c3bbe647546b74a437c30ff6c5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
