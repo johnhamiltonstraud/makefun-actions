@@ -1,0 +1,21 @@
+{
+  "wallet": 12913,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H5GFR-V55QV-PARP5-9DQPV",
+  "submission_id": "01a24a2d-c9f5-76ca-a175-8ff839b58e9d",
+  "title": "Limber Ember",
+  "payout_wallet": "H74BpWwQaMExk34HPoT4deUJaKdPZxn5Uu3rrCPit9eX",
+  "server_time": "2026-12-06T07:07:24.171Z",
+  "repo": "bundle:9d5345d2e708a996afff1355e903aaedb694c4d1",
+  "commit": "4c7a0ea6ecf114fe80a52d21a34733b253a43b8f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
