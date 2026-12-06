@@ -1,0 +1,21 @@
+{
+  "wallet": 8534,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XJAPH-EFC50-PJAS5-XTKES",
+  "submission_id": "01a24bdd-92d0-7530-b4f3-31948892bd91",
+  "title": "Native Palette",
+  "payout_wallet": "HfmK8TPu4kUsEZvP4Qc7aRdC3mWXTmnrgH1R37HaEGdr",
+  "server_time": "2026-12-06T14:59:01.958Z",
+  "repo": "bundle:6047e2ece292ae10e4e43420888b1384d3294aa3",
+  "commit": "48b42d83700336d0e749360d349a7141919d6eef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
