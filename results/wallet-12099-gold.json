@@ -1,0 +1,21 @@
+{
+  "wallet": 12099,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S72CR-KH43P-38YZ3-GD0AM",
+  "submission_id": "01a24b91-b3a5-7444-aa7b-ce5f4dd1fd9f",
+  "title": "Neat Plasma",
+  "payout_wallet": "2S1PGvwSSPSCGFkd1a2sD142xZU3Nrrnm8E4N5JRCJES",
+  "server_time": "2026-12-06T13:36:09.549Z",
+  "repo": "bundle:21459579451c03247169eff1259f0a478fe7db51",
+  "commit": "408b50341d77e62a59448c82a975fd8242ded946",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
