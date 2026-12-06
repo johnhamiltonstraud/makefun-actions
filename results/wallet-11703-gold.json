@@ -1,0 +1,21 @@
+{
+  "wallet": 11703,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-40AQN-S86PP-HT7PP-RV3EX",
+  "submission_id": "01a24ad6-2064-7522-86a7-91fb6fd4535b",
+  "title": "Blithe Photon",
+  "payout_wallet": "gGguCBPLbdRqaeXmqqsqQ8dtjZkQoUgM4YuzLQsM2ti",
+  "server_time": "2026-12-06T10:11:16.701Z",
+  "repo": "bundle:aa9eb8774a181d2a7324082dd66e1eb161560107",
+  "commit": "456d354982c96e21db8bdef90e009abf69742064",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
