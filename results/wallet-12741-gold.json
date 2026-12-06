@@ -1,0 +1,21 @@
+{
+  "wallet": 12741,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WEKFX-ZDE1A-2PEGB-09QKF",
+  "submission_id": "01a24a76-6356-7708-afa6-93469f2b3d7d",
+  "title": "Bold Matrix",
+  "payout_wallet": "BJ1PYW3BoZa3sLVXzcGvNZSa91QVBLytzJmNkiJYSEFr",
+  "server_time": "2026-12-06T08:26:42.383Z",
+  "repo": "bundle:8194346e7ee182de3ec22183d656b6951e1f4de3",
+  "commit": "6df46b9ef6daa42fd4fadac4924a725712adbf11",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
