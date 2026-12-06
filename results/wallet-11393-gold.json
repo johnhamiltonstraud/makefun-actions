@@ -1,0 +1,21 @@
+{
+  "wallet": 11393,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8GSA3-YKQQC-JMRSB-0W42X",
+  "submission_id": "01a24b91-3c45-74f8-90c7-326e19c03f12",
+  "title": "Civil Gauge",
+  "payout_wallet": "BF5i7SVj5NfmRQwyMXhZr5tkMwy1VTCQyen6yj4eqCi8",
+  "server_time": "2026-12-06T13:35:39.069Z",
+  "repo": "bundle:4194d9be7ce3cc0580ed30faaf223657797d6d2f",
+  "commit": "4caae5c5b297a4bab5974d31e9a8f5d9a0f0b39d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
