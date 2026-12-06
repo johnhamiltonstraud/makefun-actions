@@ -1,0 +1,21 @@
+{
+  "wallet": 13007,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1A34E-KGVZT-EPKC2-XJPCQ",
+  "submission_id": "01a24a0f-a421-7208-b4be-bf1c03dd54e0",
+  "title": "Neat Resonator",
+  "payout_wallet": "8GvLVRNrPEUPjYxkuJKs4JjnFYTMnp7S2KKYPizuK2yV",
+  "server_time": "2026-12-06T06:34:28.763Z",
+  "repo": "bundle:66b6b5c8f8267cc6650cce2ed484ac30e8a78781",
+  "commit": "2990fc184d2ee474667ff6109a29feb3b8ba1fe6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
