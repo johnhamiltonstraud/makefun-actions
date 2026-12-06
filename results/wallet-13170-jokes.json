@@ -1,0 +1,21 @@
+{
+  "wallet": 13170,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7B5QR-DDHEH-0NT6F-HJD01",
+  "submission_id": "01a24945-9b66-774f-b542-2dcfa5b59cd1",
+  "title": "Deft Oscillator",
+  "payout_wallet": "DX9xQDixSzemyUi2jdqoVEZoaqAvEQXMEpxwRrHGKhdd",
+  "server_time": "2026-12-06T02:53:48.252Z",
+  "repo": "bundle:a52785af6d9dfbfa5db294d3e97b690d03ca35c4",
+  "commit": "92d0a899b60dce6c17b65a51258794169945e4be",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
