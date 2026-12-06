@@ -1,0 +1,21 @@
+{
+  "wallet": 13425,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-G6S7K-877D0-M04G6-BC4WX",
+  "submission_id": "01a24949-d8be-7572-9296-13f3defbf869",
+  "title": "Graceful Delta",
+  "payout_wallet": "FpnqbDgZPy1Arw9PSTx4wn9G8bBiLDoQpMYzUDRbBnFS",
+  "server_time": "2026-12-06T02:58:26.098Z",
+  "repo": "bundle:74181283d30b838cadc89ce915d224cecf0e3d9e",
+  "commit": "966a75d1ca33ac4071dadd3a5f812d8971626b12",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
