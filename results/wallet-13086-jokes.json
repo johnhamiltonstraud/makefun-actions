@@ -1,0 +1,21 @@
+{
+  "wallet": 13086,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CVQ3K-WQ2HX-P93HP-CE3R9",
+  "submission_id": "01a2498c-53e6-7587-9175-db9325f5c926",
+  "title": "Cardinal Flux",
+  "payout_wallet": "7SHB5Hc63d4GgLQYyNWCPEWZ2HPcDxpw9yykFpV6VP12",
+  "server_time": "2026-12-06T04:11:03.001Z",
+  "repo": "bundle:544b06799573b938830796f4914efb4593469dd2",
+  "commit": "d6599caafa17e2c703bdda7271e5adb8b1eb1ba4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
