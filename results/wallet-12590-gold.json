@@ -1,0 +1,21 @@
+{
+  "wallet": 12590,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-55TQE-JDM3Q-XKA7E-GQQF3",
+  "submission_id": "01a24b08-7a1a-75b3-98f1-795072e1a281",
+  "title": "Hopeful Meridian",
+  "payout_wallet": "24jJnwoVWZXHrtUqBu4kXscoki7nZXtDf58UrrhBd8Wa",
+  "server_time": "2026-12-06T11:06:16.467Z",
+  "repo": "bundle:a59bc38060f594e911ad0471861588537a71cd10",
+  "commit": "77730413962ef3d5dc33dc0fadd08ebff096c902",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
