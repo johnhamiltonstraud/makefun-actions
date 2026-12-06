@@ -1,0 +1,21 @@
+{
+  "wallet": 13160,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AC3M5-MYGNP-5RE16-ZFRGZ",
+  "submission_id": "01a24a07-3107-71b0-b10b-2409244ed60f",
+  "title": "Modest Atlas",
+  "payout_wallet": "3dV2cJv3Rz44BzeSBR46F5d9BXXmxzTAVbXJ6vVQid2j",
+  "server_time": "2026-12-06T06:25:14.995Z",
+  "repo": "bundle:0b6c47fafed676d9f5397c3f019853af34bac306",
+  "commit": "4b4ea1591b7436338afc91db6f30b4ccbbaa12e4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
