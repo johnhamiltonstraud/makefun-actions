@@ -1,0 +1,21 @@
+{
+  "wallet": 12727,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S8GJT-J48JS-7E4YK-64QZ9",
+  "submission_id": "01a24a88-a03c-7429-b088-1ca1020cc901",
+  "title": "Latent Axis",
+  "payout_wallet": "DtDrxYE4RTYpT4YY85Q4nzGrgfM41UoEKEubyob45FjM",
+  "server_time": "2026-12-06T08:46:37.608Z",
+  "repo": "bundle:d294d11d405ddaca61a949aed412b9341c694f14",
+  "commit": "d415c8df763c7d6fa4e18ce521fca6b4e59e9a01",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
