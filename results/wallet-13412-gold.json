@@ -1,0 +1,21 @@
+{
+  "wallet": 13412,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CVKRP-R2VTX-VB8KS-D53QB",
+  "submission_id": "01a2494a-0b50-72d9-896c-50e93c20068f",
+  "title": "Adept Sonar",
+  "payout_wallet": "6coxM6qG8UnrTMfKh5VcVYpzTiVSsRmXqWyHEenmSBq4",
+  "server_time": "2026-12-06T02:58:39.032Z",
+  "repo": "bundle:335306ae9700b318e67281c3fed9bf91caf6a378",
+  "commit": "909225db53b816b7669ee491069dcabf1760e4e7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
