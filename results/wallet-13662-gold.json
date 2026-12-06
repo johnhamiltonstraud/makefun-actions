@@ -1,0 +1,21 @@
+{
+  "wallet": 13662,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-35XPX-V27NX-X95N4-9E2B8",
+  "submission_id": "01a248f5-8a67-74b8-a748-7172074a3d6e",
+  "title": "Precise Pinnacle",
+  "payout_wallet": "6wsMKK98fH2zBKf9hHHnSUKFBzHuc7vWryJBnqbLrpQs",
+  "server_time": "2026-12-06T01:26:21.020Z",
+  "repo": "bundle:9058302784371e58a40215aab2cfc9882b4f16e0",
+  "commit": "27c818264398a5067aca7bf4145717630aae0983",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
