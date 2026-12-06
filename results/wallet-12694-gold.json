@@ -1,0 +1,21 @@
+{
+  "wallet": 12694,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DW05Z-SX1A9-S4EPG-8WAYM",
+  "submission_id": "01a24b33-bc90-7192-9f6f-28590ed7125c",
+  "title": "Oceanic Ember",
+  "payout_wallet": "GAy8Cz931YrjwChYhd96Et7EYibFNMUPJfrUgRumMXTx",
+  "server_time": "2026-12-06T11:53:31.487Z",
+  "repo": "bundle:8968ed5886e5e5ca4a4b2cda111c4379527f265d",
+  "commit": "f34c267f7ee6722b6f6207e42856a9639faee83f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
