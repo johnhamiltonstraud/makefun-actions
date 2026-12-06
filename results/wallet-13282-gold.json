@@ -1,0 +1,21 @@
+{
+  "wallet": 13282,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0PK66-3A0JB-HVVZV-9ZPBA",
+  "submission_id": "01a249e7-be9d-723e-b022-4ee690a87e6a",
+  "title": "Native Signal",
+  "payout_wallet": "AphJfLkP3RUquqVXJJ4smaTT3azYET5vB2T85MQDgRDA",
+  "server_time": "2026-12-06T05:50:54.100Z",
+  "repo": "bundle:ff37b9d8963b0a531a1f4b87aefa3aa587281f5b",
+  "commit": "a00418fb8b98d49007b2228babee1b7fba2c8bd7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
