@@ -1,0 +1,21 @@
+{
+  "wallet": 13038,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QRMQ8-8M2R5-ZY2PP-PY340",
+  "submission_id": "01a24a72-93c1-70d0-9532-9acf0575ec3a",
+  "title": "Fair Horizon",
+  "payout_wallet": "DmgtibT73Nw4MuqZTjR8pWdJnohTKvVbvbLBLaznf5m4",
+  "server_time": "2026-12-06T08:22:32.635Z",
+  "repo": "bundle:372c6259952183b5702af7d28eea23cccf3ab35f",
+  "commit": "d2cdb5697fa833a99f4d16c25289060d33d3c86f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
