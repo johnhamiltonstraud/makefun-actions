@@ -1,0 +1,21 @@
+{
+  "wallet": 13823,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RZSD2-C2GCR-BN57W-4SCFR",
+  "submission_id": "01a248c4-c88b-759e-bdc1-9c54b15d09bc",
+  "title": "Placid Eclipse",
+  "payout_wallet": "FWhL41pPG92SohNfbhp11FCUpKpCLwkDzdUUy2tw2eGo",
+  "server_time": "2026-12-06T00:33:05.664Z",
+  "repo": "bundle:4a34191322da38bffbbedab3e0737ae70e1dece5",
+  "commit": "cd62289f9ed727e2f02057ce913e176a66b96c48",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
