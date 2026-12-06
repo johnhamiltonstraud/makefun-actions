@@ -1,0 +1,21 @@
+{
+  "wallet": 5123,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TMM7Q-J07HN-2N07T-X79NP",
+  "submission_id": "01a24b77-0e3c-70ff-87c4-88a9e7cf8313",
+  "title": "Boreal Lemma",
+  "payout_wallet": "GZwJ71HWKMUVJqBMJs5JH4NH7QFD7ejmugJgobR8MaMj",
+  "server_time": "2026-12-06T13:07:03.319Z",
+  "repo": "bundle:2ab2df64850b4540c6e2c4479d5defdd168c6943",
+  "commit": "8d9087e6ee3b5f621e64675dde4c654b2465a8a4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
