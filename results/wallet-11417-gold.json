@@ -1,0 +1,21 @@
+{
+  "wallet": 11417,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RYDEG-F6K6X-77VXZ-D0HHX",
+  "submission_id": "01a24b66-3ebf-7739-8359-26b1195f9b00",
+  "title": "Pure Crystal",
+  "payout_wallet": "7aw9F3QFhUJP7Fn3xyamoJypwCtpCuWCo9p7YsxmEMGA",
+  "server_time": "2026-12-06T12:48:41.645Z",
+  "repo": "bundle:e86722c5f857a959b20296bd3f5365a0834ba5d5",
+  "commit": "80679a8ce3f96625c67afce7a40030671ec18b81",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
