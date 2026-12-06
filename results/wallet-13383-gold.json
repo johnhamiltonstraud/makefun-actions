@@ -1,0 +1,21 @@
+{
+  "wallet": 13383,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8EGRK-8G387-221CC-5V3G5",
+  "submission_id": "01a2496c-7a07-7247-9da8-88e3e9d54d27",
+  "title": "Fleet Prism",
+  "payout_wallet": "76Dwd2UtTmuHC152cmbPT3kitUmYSpVrKRHkxJKybqE5",
+  "server_time": "2026-12-06T03:36:15.614Z",
+  "repo": "bundle:f3a6d5afe6de520a28e647889b567c97e8ebb1f8",
+  "commit": "a1bb6a72c51320562d4b0f6b0e5e503de87b711a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
