@@ -1,0 +1,21 @@
+{
+  "wallet": 5430,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BYTHZ-RN6BP-F1T5Z-DBS9S",
+  "submission_id": "01a24bc3-db51-717f-83e4-bb3e2cd6333c",
+  "title": "Plain Signal",
+  "payout_wallet": "4B2B4HmtWm4DuJEgEsjrnCfuKk9kE9KjKM1Mt1y6RCXT",
+  "server_time": "2026-12-06T14:30:56.580Z",
+  "repo": "bundle:82f22f77e08f0bcf06718cf703c068872b1390ee",
+  "commit": "167047d750dae5cfbf61ac8e4ea30ae357917a16",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
