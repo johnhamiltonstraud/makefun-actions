@@ -1,0 +1,21 @@
+{
+  "wallet": 12764,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EBE0S-TEJB7-84QS6-8XNY3",
+  "submission_id": "01a24b16-8cb0-7534-b0b4-f52b729f1647",
+  "title": "Pure Lantern",
+  "payout_wallet": "ConhZTVf6h8nVQNiaktx4CofjV2Atf7D225Gy7aWXUud",
+  "server_time": "2026-12-06T11:21:38.730Z",
+  "repo": "bundle:c2d820d6ad89483f88287cef1ed81ff7b764cabe",
+  "commit": "6de20a76e92c32489a91ad125da9029fd575e599",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
