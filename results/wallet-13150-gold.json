@@ -1,0 +1,21 @@
+{
+  "wallet": 13150,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y6FT6-DD6P1-KG3ZA-G35RJ",
+  "submission_id": "01a24a07-b0c8-7178-9160-88e00446a6c2",
+  "title": "Deft Photon",
+  "payout_wallet": "BwvfTwKgJuK2K6KpJTjQ5jxFTtet6PBgwutF3VkS72d",
+  "server_time": "2026-12-06T06:25:47.685Z",
+  "repo": "bundle:e358f7da638083da05f033339237aec4a1600165",
+  "commit": "f0e7ee90bd95ab277b35db7254e3bbbcecfb2b73",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
