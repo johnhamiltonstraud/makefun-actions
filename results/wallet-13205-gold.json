@@ -1,0 +1,21 @@
+{
+  "wallet": 13205,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E61Z2-NR7B0-DRXE7-HD2Z8",
+  "submission_id": "01a249e8-568c-7369-ad9e-104ab2278c89",
+  "title": "Mild Plasma",
+  "payout_wallet": "PTYMvqSN57c2wYRXkB7trC6RAA5L3cLGXWe1hfL8Xvi",
+  "server_time": "2026-12-06T05:51:32.996Z",
+  "repo": "bundle:f402607c9f53dbe8c5abe6c1f06a2ea352f85808",
+  "commit": "4cb4de5dc5ff9136512427354817be4e8c3be556",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
