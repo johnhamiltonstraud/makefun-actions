@@ -1,0 +1,21 @@
+{
+  "wallet": 13535,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GJTQ4-3M391-JKH2K-48SM5",
+  "submission_id": "01a24c15-deb7-7604-91d4-95f714347f42",
+  "title": "Mindful Relay",
+  "payout_wallet": "8iURA56DY51t9ZojSpBvdF9Dv8LHBRXrSgWKuLudYYEx",
+  "server_time": "2026-12-06T16:00:31.400Z",
+  "repo": "bundle:07f979aa9de2aceb821694caf64e7361ec19f804",
+  "commit": "c2252d7a90d321938c469652d3cb564c5f6d74a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
