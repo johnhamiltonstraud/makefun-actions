@@ -1,0 +1,21 @@
+{
+  "wallet": 13287,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BC81J-BBF4A-ES7DZ-QRDXE",
+  "submission_id": "01a2491e-26fd-704f-bca7-21d7e0644261",
+  "title": "Marine Matrix",
+  "payout_wallet": "BV3HXZuKZwoQVp6g2SUm1z7py3NfoxnACy9736FeT1hs",
+  "server_time": "2026-12-06T02:10:42.545Z",
+  "repo": "bundle:c6b20bb66c175972058444422342e7c07a0ccf0c",
+  "commit": "fab0d94ca13be01e4ba0071d467c7fe5085dae75",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
