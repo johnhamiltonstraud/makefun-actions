@@ -1,0 +1,21 @@
+{
+  "wallet": 13394,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SNZHB-FT043-W20K3-852T2",
+  "submission_id": "01a24960-f761-76c1-a2d3-e88d31c45cbd",
+  "title": "Cosmic Axis",
+  "payout_wallet": "8gZaoVXtWrFk45uEHeN7tC9SNAbHrAS9LMdwttRFSADA",
+  "server_time": "2026-12-06T03:23:41.268Z",
+  "repo": "bundle:1c5434548d8c0196c6bcaf4af8987823102f4a57",
+  "commit": "e29a34c09f24ffbc9c6bd0aa0e70b010691a2c5d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
