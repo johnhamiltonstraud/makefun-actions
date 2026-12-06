@@ -1,0 +1,21 @@
+{
+  "wallet": 12526,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NF6MG-Y6Q0G-950SX-RW2F8",
+  "submission_id": "01a24bba-482a-758f-9330-f19bae159ada",
+  "title": "Onward Signal",
+  "payout_wallet": "BGWBoDdJkP97iWmjZ9WrYbDmhNewwL1FAAp271QtuBV5",
+  "server_time": "2026-12-06T14:20:29.084Z",
+  "repo": "bundle:1371379b273d493a8a9602f2b554cfee95b00aac",
+  "commit": "a8cb0d164bc6186097cb8bea93897a5db7d6be1c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
