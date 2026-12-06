@@ -1,0 +1,21 @@
+{
+  "wallet": 8554,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q3S6N-VHWF3-8TMEQ-WQ0X6",
+  "submission_id": "01a24bca-b632-7123-9ccd-d828bcfe47fe",
+  "title": "Agile Lemma",
+  "payout_wallet": "66ZaxWvzNNrAxRJg2arZovZqo22Cdrp79DhUAqZUYdyb",
+  "server_time": "2026-12-06T14:38:25.833Z",
+  "repo": "bundle:7b5ea958029bb21a16d3a92966ebff60fb0c9656",
+  "commit": "fdeb099ee1fee1cda83dc1de78a7cfdae7ed04e3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
