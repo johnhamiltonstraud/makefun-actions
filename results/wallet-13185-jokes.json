@@ -1,0 +1,21 @@
+{
+  "wallet": 13185,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BQ5JN-WJP8G-AGBD8-T28H2",
+  "submission_id": "01a24966-a00a-7636-b7f9-e9dd6f4bfcce",
+  "title": "Onward Resonator",
+  "payout_wallet": "4cECVUf4bKAedYRS2rHVqz6knhEUme7Bw1b8FGuMQjjX",
+  "server_time": "2026-12-06T03:29:52.131Z",
+  "repo": "bundle:14b6b7db72d2c06e9f177f1c9a00725066d2ee7b",
+  "commit": "3d2866f9c626b6cd89b85573e9b05329ba75cda1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
