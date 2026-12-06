@@ -1,0 +1,21 @@
+{
+  "wallet": 12519,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HBPFS-MNZ6K-WCTK0-KFPX8",
+  "submission_id": "01a24b46-a676-763d-a2c6-d9e4d91d20d6",
+  "title": "Polar Forge",
+  "payout_wallet": "AhQvSW83tcCzBRJmLgfMrcQsKXeBiufyPQcH3QDJhauQ",
+  "server_time": "2026-12-06T12:14:11.057Z",
+  "repo": "bundle:186a5fbb25f68eca6565603716e92a7de3acf6b2",
+  "commit": "b1faff65d8e74155d545d27e2b5fc91c852a95f7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
