@@ -1,0 +1,21 @@
+{
+  "wallet": 12581,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DSSN7-ADANJ-YNHZ1-AJQMH",
+  "submission_id": "01a24ae1-bc83-743e-90af-083ac049f5ac",
+  "title": "Agile Orbit",
+  "payout_wallet": "5BTCrVTtD5ao7KmxZdabA8D2RjjMfXM6Bj7GXDWhm1LF",
+  "server_time": "2026-12-06T10:23:57.560Z",
+  "repo": "bundle:383a7602f4bc249ee5e0a423804b4678c0f33573",
+  "commit": "bac54e9bfde39161bcdbad6064556ac416a7cc36",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
