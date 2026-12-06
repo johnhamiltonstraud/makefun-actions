@@ -1,0 +1,21 @@
+{
+  "wallet": 7234,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DMVAE-A97G7-MNT4Q-TNJTB",
+  "submission_id": "01a24ad6-4bc9-75ba-94e5-cd210d6074ea",
+  "title": "Incisive Radius",
+  "payout_wallet": "F8MX8J6oN8SjooUyPQxy2eXetJe6LjZt1fENzgTBpZEJ",
+  "server_time": "2026-12-06T10:11:27.807Z",
+  "repo": "bundle:8e5d089cec6b41f4dcc5802db87a02ff0577cfdd",
+  "commit": "15e3e0b00af2defd6a12ad4eed183099bd6e031b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
