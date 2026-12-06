@@ -1,0 +1,21 @@
+{
+  "wallet": 13377,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z3VPS-WXY0Y-Y2PTT-00AQZ",
+  "submission_id": "01a2496f-514a-737c-9577-1842584110fd",
+  "title": "Honest Obelisk",
+  "payout_wallet": "DezFusJrDwVBSt6885S2tverECaSrhVRnzNUBNzcxEot",
+  "server_time": "2026-12-06T03:39:21.791Z",
+  "repo": "bundle:16fdf06520baaff4b15d886bcccf48ed6f13067c",
+  "commit": "f55a0e9253567706b605fa380d42185a5179de30",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
