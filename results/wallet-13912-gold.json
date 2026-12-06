@@ -1,0 +1,21 @@
+{
+  "wallet": 13912,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CQ1GB-BY6SM-55N15-1K6B5",
+  "submission_id": "01a248af-d48d-700b-8bad-1a76e5a17f2a",
+  "title": "Mindful Plasma",
+  "payout_wallet": "DVHshSBMorHwHeiSVgKMbL99RCuwoFQcKZepyKZXB4BR",
+  "server_time": "2026-12-06T00:10:12.486Z",
+  "repo": "bundle:8526624e5bbc32702832f91406c65c4a4bb5e95e",
+  "commit": "4e8fbbd6acac39a221084dcb099c5e13b079c9ca",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
