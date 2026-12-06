@@ -1,0 +1,21 @@
+{
+  "wallet": 13432,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N3328-C7A2S-C202R-NHACG",
+  "submission_id": "01a248f8-8e6b-77e7-95d7-222984c35769",
+  "title": "Incisive Galaxy",
+  "payout_wallet": "AwLoJk5hMHZtdTyiFNkTjo3V3ytsAUaxjDfJ5o36gMu7",
+  "server_time": "2026-12-06T01:29:38.633Z",
+  "repo": "bundle:05cfa258b70db656267d8c5937112a02b858a183",
+  "commit": "0c267d5aed0dd77921e73266ebc50b6ca488def1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
