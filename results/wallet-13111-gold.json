@@ -1,0 +1,21 @@
+{
+  "wallet": 13111,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y3SZS-B7A2Q-5YKTR-W8SAK",
+  "submission_id": "01a24a19-27cb-7112-a093-fc6b7e0a37d1",
+  "title": "Limber Mirror",
+  "payout_wallet": "9FA2ofcFakuLLzwf8tAZDQq7pqS1d1zL377dM7fCbkwb",
+  "server_time": "2026-12-06T06:44:52.291Z",
+  "repo": "bundle:fd52a690df217d6c5ad8bb2fb05f43d370036590",
+  "commit": "fc24fc31f3feca71dfc9df94e55c280ed791b1e0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
