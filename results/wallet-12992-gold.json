@@ -1,0 +1,21 @@
+{
+  "wallet": 12992,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7S2CE-XYQBV-SK0Q0-N3NMD",
+  "submission_id": "01a24aa2-a922-76c2-ab05-350abdbc3ce1",
+  "title": "Grand Quill",
+  "payout_wallet": "AjVj1QcxYX8BjXYX5ETsPKLBwAcn4dvt4PLGi5XZ7T4J",
+  "server_time": "2026-12-06T09:15:03.826Z",
+  "repo": "bundle:df2916c35b33c514bc16f84ca0263141a43fff4a",
+  "commit": "6b143fb95ec2b39bbe43207a4c0dd3dada055ba8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
