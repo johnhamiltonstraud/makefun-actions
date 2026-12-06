@@ -1,0 +1,21 @@
+{
+  "wallet": 8511,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q1PMB-HF4BY-QZVPE-E2PTV",
+  "submission_id": "01a24bdd-d3c4-77ad-9948-afaa44d7d5e7",
+  "title": "Patient Ember",
+  "payout_wallet": "13YFXnC2qfiqMF9qBsN2UHH4hVUrEUbLpUQNePwopTNh",
+  "server_time": "2026-12-06T14:59:18.583Z",
+  "repo": "bundle:36983c466ee8156d90aeab09c9aafd1d0080869b",
+  "commit": "e69a71f18480fe187893e1e5652cfa9044e83769",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
