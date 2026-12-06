@@ -1,0 +1,21 @@
+{
+  "wallet": 12859,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6JT88-KNFG4-DKT66-YCGBP",
+  "submission_id": "01a24a57-3a7e-775a-b432-678c2901a83a",
+  "title": "Frank Axis",
+  "payout_wallet": "am3vUmUPQW2MMfj3D4jzDypdMM5evF9qf6wjH3j5ycw",
+  "server_time": "2026-12-06T07:52:40.307Z",
+  "repo": "bundle:8ff6889ebf4f3790ef400cbf69deb675d660f0b5",
+  "commit": "95f92d2c955d02fd9371a9db54d15e9a8235e4da",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
