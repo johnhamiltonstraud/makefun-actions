@@ -1,0 +1,21 @@
+{
+  "wallet": 12629,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V69DH-G1E1N-KQCAC-D39F4",
+  "submission_id": "01a24ac4-f68d-771e-8c30-8f50f299d61b",
+  "title": "Polar Node",
+  "payout_wallet": "Cij4ZrHmo7u3ZGVBQPpkDx48GVUeopJjRpqE4yuBTsNH",
+  "server_time": "2026-12-06T09:52:31.880Z",
+  "repo": "bundle:1fcd1a43b464f55db6448f0a11a55318a5198e1c",
+  "commit": "982c598715ab1cbcbc39a31b1fab0f311e48d6bc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
