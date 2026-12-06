@@ -1,0 +1,21 @@
+{
+  "wallet": 12527,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0BJZ9-4667D-25AWY-TTHET",
+  "submission_id": "01a24b1b-63eb-775c-bf1c-64f0f419858b",
+  "title": "Modest Equinox",
+  "payout_wallet": "HLSBpBPxtxk6U8DytEmcjHH7qkh6bLEZWUpQa2fkMgLT",
+  "server_time": "2026-12-06T11:26:55.966Z",
+  "repo": "bundle:25d41fc1661a22a558b8e5450fc4d6e48afc7466",
+  "commit": "7f2c8593a52ba13d363bd010c79e20a570971871",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
