@@ -1,0 +1,21 @@
+{
+  "wallet": 12593,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-21Y6J-Z514Q-HTP5T-0MEJ6",
+  "submission_id": "01a24add-e25c-706a-bfce-795004d74dee",
+  "title": "Cogent Matrix",
+  "payout_wallet": "FLm8dMxtCwiEzg1c9R5E7nxoBeQH6E8KS8EPg9oHpJ2V",
+  "server_time": "2026-12-06T10:19:45.099Z",
+  "repo": "bundle:e42af447c2f8098aa4a61c2c1c081e4dc94fa48d",
+  "commit": "7f43fb66d26cac5a363db7a249796b7409066bac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
