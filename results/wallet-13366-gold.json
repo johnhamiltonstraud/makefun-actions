@@ -1,0 +1,21 @@
+{
+  "wallet": 13366,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JQTJY-W6XT3-3D4AK-0JDM3",
+  "submission_id": "01a2496f-d078-742c-90d1-bbb5e31b1f20",
+  "title": "Fervent Locus",
+  "payout_wallet": "4rtNN86z3PcztWd3g4YRKxembPPQ59CFtH7z2nQzzCF8",
+  "server_time": "2026-12-06T03:39:54.343Z",
+  "repo": "bundle:8b670653c55b979d48ba2b90859d1f48185e2231",
+  "commit": "56b8af87612997f04b5064290b534679659b1d35",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
