@@ -1,0 +1,21 @@
+{
+  "wallet": 11386,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZN04S-FJW22-4YPAD-1CPXA",
+  "submission_id": "01a24b91-6470-7779-96a9-45dee622db99",
+  "title": "Lucid Node",
+  "payout_wallet": "AWXyhe9he2YaLT1yohcYY5RJ71uWevm5GaGV5i3f1Pe8",
+  "server_time": "2026-12-06T13:35:49.352Z",
+  "repo": "bundle:a5f23b63568fcc9e2687d29fe5dc5be7fc4135e5",
+  "commit": "41b92979d010bfd2ba0a2e04d3febd3c87767283",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
