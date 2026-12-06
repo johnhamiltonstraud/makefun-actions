@@ -1,0 +1,21 @@
+{
+  "wallet": 12395,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WVET1-5N8BN-VHQNT-XS27A",
+  "submission_id": "01a24b64-b876-739b-8048-85b55f182b4b",
+  "title": "Novel Gradient",
+  "payout_wallet": "GGUS9jitCP4fm5kKmDqT7iXJn8oCAS6uDKGCMCuXDMXa",
+  "server_time": "2026-12-06T12:47:01.742Z",
+  "repo": "bundle:16ae2c62307863fce5a5e8c9e95e3b63a647a49d",
+  "commit": "a398d88c7b83556906df4676836ffb819fcddc11",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
