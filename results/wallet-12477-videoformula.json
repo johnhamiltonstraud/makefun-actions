@@ -1,0 +1,21 @@
+{
+  "wallet": 12477,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BQ2P8-PP055-Z3YKK-D9HRH",
+  "submission_id": "01a24c5b-09e3-760d-a722-2318a92d6663",
+  "title": "Proper Plinth",
+  "payout_wallet": "ALvgTHd2yUEJJaiLw4xgsTt88HTZXsV4WmwpzKKscm5D",
+  "server_time": "2026-12-06T17:16:04.438Z",
+  "repo": "bundle:2c917665a8d4e8abcfe71881e0f04475111c38d8",
+  "commit": "1c8680ee2d673cc045e1945e4a83d3d6a677182f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
