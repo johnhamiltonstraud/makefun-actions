@@ -1,0 +1,21 @@
+{
+  "wallet": 7217,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TNVGM-MSXH9-H45RK-VBJ0P",
+  "submission_id": "01a24bbe-9c10-718b-b5ba-671a72544051",
+  "title": "Lucid Radius",
+  "payout_wallet": "6hjb17jCSp9C7UQnBngydeDTpiPVHsGMMKpHA5NhyWzk",
+  "server_time": "2026-12-06T14:25:12.711Z",
+  "repo": "bundle:8ab45d40d8514d05b805d84f7cb8184b4e9d62d4",
+  "commit": "b0d9c63707b49f40905d959b091da1f844e0d844",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
