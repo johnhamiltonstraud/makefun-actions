@@ -1,0 +1,21 @@
+{
+  "wallet": 13079,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GPW2E-TWQ3Q-HFXVN-J4HWK",
+  "submission_id": "01a24a42-325f-7026-81a0-7899a719e1f6",
+  "title": "Neutral Eclipse",
+  "payout_wallet": "FmLeDNDniXVURPxQrxbaXDi4wmt6r54UeQ6dYmzm72iq",
+  "server_time": "2026-12-06T07:29:41.963Z",
+  "repo": "bundle:39c9c99ee287c5acc0736ae65e0b9f2871417533",
+  "commit": "cd04cfe5aa762c15af1a26885707de670e87cb6b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
