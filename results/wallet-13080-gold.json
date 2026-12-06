@@ -1,0 +1,21 @@
+{
+  "wallet": 13080,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5C3DF-2D7AF-TR61A-V26W8",
+  "submission_id": "01a24a42-3406-7674-aa19-6ff57b2fc1d4",
+  "title": "Mindful Lemma",
+  "payout_wallet": "7VZQCgzTHtNFVpnbrVHZXG1B3XnEfvQ2ZoXsXqp7gHQY",
+  "server_time": "2026-12-06T07:29:42.397Z",
+  "repo": "bundle:00c5fa5adbab61b5301015d8f6ebdba23c4823a5",
+  "commit": "ae250d3645774aa97406a3e9f32f0b2063ca3b23",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
