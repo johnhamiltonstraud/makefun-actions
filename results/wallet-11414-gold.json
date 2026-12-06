@@ -1,0 +1,21 @@
+{
+  "wallet": 11414,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PEWVP-84HH7-2K836-BEVSJ",
+  "submission_id": "01a24b9c-5e51-7085-880b-09aa4db15900",
+  "title": "Fresh Magnet",
+  "payout_wallet": "DsB4UKtaybitsSqxudiVCJkq1NgHU8g9JgSrxqxWe3rT",
+  "server_time": "2026-12-06T13:47:48.678Z",
+  "repo": "bundle:d775474b09d0162d077ce850111d0bc5ddf2e217",
+  "commit": "ccfe3e7105ffad9689ad820545c3178c76cc1961",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
