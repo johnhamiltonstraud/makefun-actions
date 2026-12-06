@@ -1,0 +1,21 @@
+{
+  "wallet": 13607,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QTTWX-6AY8V-606D8-4T093",
+  "submission_id": "01a2491b-7174-74e6-bce8-4b2f4a078aed",
+  "title": "Placid Nova",
+  "payout_wallet": "J6M4NmniJA76LYKCpLV35dG8bKtrwWPrRbs71JxHqHnd",
+  "server_time": "2026-12-06T02:07:44.935Z",
+  "repo": "bundle:7fd86b79066f103c09e6d38ea0be9270d5f25038",
+  "commit": "65ca4c95eb3f05c146553193f1a8a700cfffa0b6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
