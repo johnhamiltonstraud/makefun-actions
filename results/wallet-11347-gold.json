@@ -1,0 +1,21 @@
+{
+  "wallet": 11347,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PGC7K-PSY1D-CA40K-1SBMG",
+  "submission_id": "01a24baf-2884-737b-88e7-808e7f0557a1",
+  "title": "Fervent Parallax",
+  "payout_wallet": "H2ZTaAygbcdHvzWTwtF8Wj1MBZ48ZatHu2sczAjBUniP",
+  "server_time": "2026-12-06T14:08:20.089Z",
+  "repo": "bundle:587d3567d98086420b54977ce2b1d310432b5229",
+  "commit": "c6f3cdf7f5f53d36a5e20bae190467437431dbfd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
