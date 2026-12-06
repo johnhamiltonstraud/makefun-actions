@@ -1,0 +1,21 @@
+{
+  "wallet": 12595,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2NW7H-ZRY06-V65T7-7TJHH",
+  "submission_id": "01a248c0-f343-71d2-86ae-174a996f8313",
+  "title": "Azure Proton",
+  "payout_wallet": "3QM4rVeJKcRrHJpEFhsmHv6ds3JGHo9v73VwJ2BJXn6G",
+  "server_time": "2026-12-06T00:28:54.320Z",
+  "repo": "bundle:530abc82ea03a4bdf20eee5d272cda37431d6c4b",
+  "commit": "055eecd5398c90694e70f754c4e1580e5e42ccbd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
