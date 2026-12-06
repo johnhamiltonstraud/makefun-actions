@@ -1,0 +1,21 @@
+{
+  "wallet": 12875,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TY67N-ZC20A-DBBK3-DSFZW",
+  "submission_id": "01a24a49-7e14-7491-8bd1-5eb0aa6aa7d0",
+  "title": "Patient Obelisk",
+  "payout_wallet": "3NYRYaKSa61SE6byfcDo9Ak7bnvBejafWXCQGBANiWwX",
+  "server_time": "2026-12-06T07:37:40.108Z",
+  "repo": "bundle:46d017459b3d4cd93c125cb3a30f5a7c1eff332a",
+  "commit": "c289b53b4b8af5d5ce8b41c14ec2ef798fdb067d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
