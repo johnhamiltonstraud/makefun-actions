@@ -1,0 +1,21 @@
+{
+  "wallet": 12705,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q6Y64-051VG-YC4F7-8GC6A",
+  "submission_id": "01a24a9b-c4b3-72e0-adad-19e876b07adb",
+  "title": "Cogent Gauge",
+  "payout_wallet": "72DCJKdXKG4UpQUKLVPULzKz4JvvXzhMLKv7GLHQft2Q",
+  "server_time": "2026-12-06T09:07:32.140Z",
+  "repo": "bundle:d98eb2df52ba6b3bf76560d10859e92a22645b67",
+  "commit": "7585f75e919291765c21db02c154cdd12bd47b76",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
