@@ -1,0 +1,21 @@
+{
+  "wallet": 13827,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DFR7A-CC74W-QFN8R-9AF42",
+  "submission_id": "01a248c3-e761-7477-a93f-f33b901f7aa7",
+  "title": "Constant Lantern",
+  "payout_wallet": "7tokWsVBTxm8B3vZMfaNzYPGcfiJWvBRbsiRgPU4qBxm",
+  "server_time": "2026-12-06T00:32:08.018Z",
+  "repo": "bundle:e8bc31d9fa587206781f67c173fc8549ba3f91e5",
+  "commit": "8353d7d73f399a61685e566ebc36227441963542",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
