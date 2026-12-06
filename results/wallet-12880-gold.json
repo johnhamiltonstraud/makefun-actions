@@ -1,0 +1,21 @@
+{
+  "wallet": 12880,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PKSNV-ACEPR-T5W7M-XYZAE",
+  "submission_id": "01a24a46-0255-71ae-98aa-95e3d33b59f5",
+  "title": "Hale Pulse",
+  "payout_wallet": "2Lr13mX4w48vD7pn8GNk3CUzpB937Gx1GVG4zE7Qm7Ct",
+  "server_time": "2026-12-06T07:33:51.821Z",
+  "repo": "bundle:a66c76303c1dac893ab3fe1c6206b382e5e33166",
+  "commit": "d63630f4fbef887eaa54b77d296b4a59387624d9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
