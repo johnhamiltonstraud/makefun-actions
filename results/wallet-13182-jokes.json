@@ -1,0 +1,21 @@
+{
+  "wallet": 13182,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HK9KG-96MNN-0YRZM-48W8V",
+  "submission_id": "01a24966-ea1d-72f1-8b29-5a888a421579",
+  "title": "Firm Ion",
+  "payout_wallet": "5ArXqNgVM2vVSTnFdojJvNJDhJJDh8xfvJBJRiDDupEH",
+  "server_time": "2026-12-06T03:30:11.093Z",
+  "repo": "bundle:503a5ffe11f616172dedd61d314f09bf260e29d4",
+  "commit": "751e3ded1ae13f423978c2f089534f3420552997",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
