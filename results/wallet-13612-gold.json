@@ -1,0 +1,21 @@
+{
+  "wallet": 13612,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WVPTB-Q2QBK-YFBQD-W1D07",
+  "submission_id": "01a24915-6e9d-7781-a6ae-f3f7edc7bf8d",
+  "title": "Civil Foundry",
+  "payout_wallet": "EZgyxa9Bvh8ypUr7w2qk9Wkn4zF6p3A3HSZseW2jCJaN",
+  "server_time": "2026-12-06T02:01:11.058Z",
+  "repo": "bundle:3d28a91828aba970249d1f7627a415c6c66f1bca",
+  "commit": "41c8e3963e0bb22835b68b95cbfef867055b13c7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
