@@ -1,0 +1,21 @@
+{
+  "wallet": 12809,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TMA9A-JDVS4-NNFKM-GMA3T",
+  "submission_id": "01a24a6a-8fa0-7379-b0d8-14d3134299e0",
+  "title": "Incisive Plasma",
+  "payout_wallet": "2SaR3TQxaNR1yWTt3oB5qtiNJabn26aBNLWorzW6T3aS",
+  "server_time": "2026-12-06T08:13:47.287Z",
+  "repo": "bundle:d81a23b917f533e5feb472585720387cc4f02e33",
+  "commit": "921217470f841860035d7022eb7cf373706d7b1a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
