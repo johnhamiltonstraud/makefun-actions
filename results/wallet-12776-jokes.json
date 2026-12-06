@@ -1,0 +1,21 @@
+{
+  "wallet": 12776,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9KZSZ-X5RNB-S6A6X-PA2VV",
+  "submission_id": "01a24a6e-cfda-75c7-b032-27c8130afb1e",
+  "title": "Incisive Kernel",
+  "payout_wallet": "5ftU2oKP6CdzWhnfbReM3g4sjuKbFhmoBumjcEQFxu4u",
+  "server_time": "2026-12-06T08:18:25.870Z",
+  "repo": "bundle:f3f8017482f47de049f55afc175c3fe09f2c125e",
+  "commit": "6f7c55ee846cccdb9a0364d829935dde5243ed70",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
