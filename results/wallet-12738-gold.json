@@ -1,0 +1,21 @@
+{
+  "wallet": 12738,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FP84B-HK9KB-6W7EV-5JWF7",
+  "submission_id": "01a24a77-3b4a-7209-a3e4-ae3a0bc76c1b",
+  "title": "Onward Plinth",
+  "payout_wallet": "D5UNJhmtZoj6He4uJMAUhaGySby4TKMxgWRsbwTNmnXa",
+  "server_time": "2026-12-06T08:27:37.630Z",
+  "repo": "bundle:8038f559df01e79a3d9506c02fdece2a02d07a67",
+  "commit": "cfb84eb4cff67dee04432298f9f3604f3e49d0d9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
