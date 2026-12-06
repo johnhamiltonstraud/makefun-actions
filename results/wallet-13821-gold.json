@@ -1,0 +1,21 @@
+{
+  "wallet": 13821,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SHJ7D-RVEW3-XRGEJ-E0Z3W",
+  "submission_id": "01a248c5-e72e-7361-adfb-669d0ee374c4",
+  "title": "Oceanic Crystal",
+  "payout_wallet": "Hc4zPXVAfdLhTcaGWTsT2E6dfCjcN8rNaYU1Uf7uFwvb",
+  "server_time": "2026-12-06T00:34:19.043Z",
+  "repo": "bundle:237b27c3bcb01ea6fa044f567819f806b4607061",
+  "commit": "5e6d5e4af67f2bbc2f08dda4de8c8ec5aa0c7655",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
