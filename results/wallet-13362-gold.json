@@ -1,0 +1,21 @@
+{
+  "wallet": 13362,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DJYN8-ME6VH-45Q8S-FF7C9",
+  "submission_id": "01a24975-9522-7208-a310-7b251253422e",
+  "title": "Immense Signal",
+  "payout_wallet": "ATSjgkTp6EQnLSTemnue7kXgNtqYhKpVtxJgUPGhFso6",
+  "server_time": "2026-12-06T03:46:12.372Z",
+  "repo": "bundle:370dd210b70719476fc09c34830d8ca4ed4ec3a5",
+  "commit": "57e7ba63eb4f3564289fdd28a3f12c17f83906a1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
