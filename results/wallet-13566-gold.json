@@ -1,0 +1,21 @@
+{
+  "wallet": 13566,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J432K-JN5C1-C5GWW-CK23K",
+  "submission_id": "01a24926-d4ee-7314-862c-552b76e60e6f",
+  "title": "Limber Resonator",
+  "payout_wallet": "CTnvSCRKEiJsSw6MeFmkgkZrwhZgGU68smNcSBuYf3f2",
+  "server_time": "2026-12-06T02:20:11.323Z",
+  "repo": "bundle:72bcbcc67e7e5546a03edd67a82abe20a9ed3309",
+  "commit": "91415a2013683d4d6bc6331a8b438b80430f0ba8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
