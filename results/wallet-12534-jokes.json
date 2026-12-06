@@ -1,0 +1,21 @@
+{
+  "wallet": 12534,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8MWZP-Q9NNQ-BJM9P-M0R3C",
+  "submission_id": "01a24b12-b908-70fa-be30-b21f84b2d9c5",
+  "title": "Honest Lever",
+  "payout_wallet": "4YAmaNhqBpz3j7rVLTShXEW55xtms92TNxDYoL2nb7f5",
+  "server_time": "2026-12-06T11:17:27.934Z",
+  "repo": "bundle:870ad52e010bbfde8d288461b95878b7922085bc",
+  "commit": "c2653cb4e23f9f0ee09fa2683b7660ddb87a3cbf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
