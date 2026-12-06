@@ -1,0 +1,21 @@
+{
+  "wallet": 13175,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X7S2S-KGTRE-SHFW6-W1Z1N",
+  "submission_id": "01a249f6-cd6b-737e-be99-88d8db57167e",
+  "title": "Mindful Sphere",
+  "payout_wallet": "ByZ78EQzqNvrFrZ9eWBwfTbqPmagEf1UT4ymGdZNAn1c",
+  "server_time": "2026-12-06T06:07:20.929Z",
+  "repo": "bundle:0828621931418113267cdb163e50d61ab4c87370",
+  "commit": "9fb5cfea8cb92bae0e54e71f76ec75da228dd5ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
