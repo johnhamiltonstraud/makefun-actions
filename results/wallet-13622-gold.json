@@ -1,0 +1,21 @@
+{
+  "wallet": 13622,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XE9E7-52VRS-TX2DP-J1BKN",
+  "submission_id": "01a24908-7989-720b-9682-a2c2120db5a4",
+  "title": "Poised Proton",
+  "payout_wallet": "FX5rmvsniJ9irhsyWNfgMi2wLViNgCVUB6KCk95nUHtG",
+  "server_time": "2026-12-06T01:47:01.890Z",
+  "repo": "bundle:4530afccccba8bc8295853fe8913638197629cb3",
+  "commit": "2b8ff933dc72d2dfe4118721bededbd2594ec278",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
