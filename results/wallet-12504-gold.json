@@ -1,0 +1,21 @@
+{
+  "wallet": 12504,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0T4GF-D1C4W-1PAKD-ZMQ9C",
+  "submission_id": "01a24b4b-11a5-7132-aea6-4c38aa2f23db",
+  "title": "Candid Corona",
+  "payout_wallet": "3iaRKXXDYcxFeBFqUDUqgmpeh59wz3FpbZZQ4KAhks8P",
+  "server_time": "2026-12-06T12:19:00.629Z",
+  "repo": "bundle:024fb66145ec634a4a958d8efe8d74cd7dc9c1d1",
+  "commit": "9bed6494ca02ed038434b307dcee86188fb2117c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
