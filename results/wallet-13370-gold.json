@@ -1,0 +1,21 @@
+{
+  "wallet": 13370,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7EBM7-DZC8J-EEQND-B8TMD",
+  "submission_id": "01a24971-01f2-7151-b2af-66f6775fc2cd",
+  "title": "Incisive Plasma",
+  "payout_wallet": "DnTsDed3iQydXihwA1dMNnQSEVWXEv3g6W79TrbDDiXA",
+  "server_time": "2026-12-06T03:41:12.552Z",
+  "repo": "bundle:bf8a4169c7acc8fc23b0787724463dfec7e599be",
+  "commit": "9e71ca831136d1c4302d540571dd4b6057469447",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
