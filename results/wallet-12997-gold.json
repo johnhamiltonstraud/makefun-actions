@@ -1,0 +1,21 @@
+{
+  "wallet": 12997,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7DW51-2J9CZ-B0DQT-BRRF3",
+  "submission_id": "01a24aa2-7fd1-73fd-bf69-7ab0231ef8d3",
+  "title": "Lucid Corona",
+  "payout_wallet": "4AHqUdeNTMhCvqax2LU5K7dgHbABhaikdAehTHrctzHz",
+  "server_time": "2026-12-06T09:14:53.252Z",
+  "repo": "bundle:7f04edb066e2c1c666f06ffee697ad3fe6e820be",
+  "commit": "ebe7f00b85329931b30768863a7ddf6a7deafc98",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
