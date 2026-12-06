@@ -1,0 +1,21 @@
+{
+  "wallet": 13780,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BS8FY-PADAZ-0TXZH-DZV0W",
+  "submission_id": "01a248e5-af02-7752-ad5b-60bff9936157",
+  "title": "Luminous Foundry",
+  "payout_wallet": "ADWmytGdPtg8YR7mY9wUU8mvTV72Dg5WVK21F94NhpE1",
+  "server_time": "2026-12-06T01:09:01.813Z",
+  "repo": "bundle:a7f849d509a25f6689e80e5abff6e892eaee0965",
+  "commit": "6fdc9ebdcd17ab42228d5833c84f705bd4819ed5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
