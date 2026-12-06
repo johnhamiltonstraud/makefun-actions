@@ -1,0 +1,21 @@
+{
+  "wallet": 12896,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2KBTD-714F3-ZXVYF-DSCBD",
+  "submission_id": "01a24a37-59c7-7395-b65a-51599c259c96",
+  "title": "Bold Prism",
+  "payout_wallet": "8ACLKJB1AHcyTcj4n7E57i2nq78NSZKa1eUpFwK3MrVt",
+  "server_time": "2026-12-06T07:17:51.165Z",
+  "repo": "bundle:6f9a942f5d28a8cf45eb87ba550c7ba7c60b87c4",
+  "commit": "0c57321fba00de33f01494d27c64779dd48d4244",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
