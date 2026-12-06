@@ -1,0 +1,21 @@
+{
+  "wallet": 12809,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QXWCH-7PC4G-RWDRM-RQCAA",
+  "submission_id": "01a24afc-e7e1-73ab-9f5a-420d5f1d33d0",
+  "title": "Cardinal Apex",
+  "payout_wallet": "2SaR3TQxaNR1yWTt3oB5qtiNJabn26aBNLWorzW6T3aS",
+  "server_time": "2026-12-06T10:53:38.137Z",
+  "repo": "bundle:a8392a23d799657b70846ca002e2a022e31313b4",
+  "commit": "9873375ded6670bd0fb1bb92c684f0ab7911fead",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
