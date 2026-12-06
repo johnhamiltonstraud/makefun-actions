@@ -1,0 +1,21 @@
+{
+  "wallet": 4738,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DEKNM-58C12-BEC04-1KEDQ",
+  "submission_id": "01a24afd-4414-77a4-b060-96bcc99d9159",
+  "title": "Luminous Eclipse",
+  "payout_wallet": "BUwgrpGGwYZipKjCT4PJjywvrg2Y6AjkacGghqq613Dz",
+  "server_time": "2026-12-06T10:54:01.737Z",
+  "repo": "bundle:e7d5ad679e045a7012f165b23bc0783884148686",
+  "commit": "81b71fb2dc0fdbae844c1409fba7d5d626c05154",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
