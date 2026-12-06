@@ -1,0 +1,21 @@
+{
+  "wallet": 13047,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3TNDT-8SM2F-YTTHF-WFX9D",
+  "submission_id": "01a249f0-93b0-7157-9eb3-61009f83a7a3",
+  "title": "Marine Galaxy",
+  "payout_wallet": "DtEdYmqFtPBLADpYmTBWx8BCfmbH5Q2WG71TwmxDECUZ",
+  "server_time": "2026-12-06T06:00:32.815Z",
+  "repo": "bundle:cf5605ae5052408fe847da302c2106ddbda4c64f",
+  "commit": "43cd534cd91b1fe70eb173bbab448b1460cb4be5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
