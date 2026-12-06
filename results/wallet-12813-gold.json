@@ -1,0 +1,21 @@
+{
+  "wallet": 12813,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8F53Q-FVR3V-BZBCX-BP82E",
+  "submission_id": "01a24b5f-776e-7427-9859-b87e27741ffc",
+  "title": "Marine Aurora",
+  "payout_wallet": "Fu4MCvcRcTbH7cNB7UvhU2qh87XsyLTjt941ML8hVS7Z",
+  "server_time": "2026-12-06T12:41:17.414Z",
+  "repo": "bundle:63d35716bb1c71e9890ea38c8f6a1523ebe018a7",
+  "commit": "c09a9c5740237b91e4e151162870c4262cd6b888",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
