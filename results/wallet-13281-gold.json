@@ -1,0 +1,21 @@
+{
+  "wallet": 13281,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-58SFX-ZGDFW-J3KVB-WB7ZH",
+  "submission_id": "01a249e8-b0e4-74b1-a441-f4da09affd5d",
+  "title": "Constant Ember",
+  "payout_wallet": "AXjqMu3gXCE4V6ZjomGq5GxRcJE569wL7h9cD7K2zeh6",
+  "server_time": "2026-12-06T05:51:56.126Z",
+  "repo": "bundle:192816938ef54e7d6601cac59696ff4fc59ffdbd",
+  "commit": "50a78795610f04b495c448c285f18bcef0b5b944",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
