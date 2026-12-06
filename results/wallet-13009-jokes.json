@@ -1,0 +1,21 @@
+{
+  "wallet": 13009,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N03C5-EXQE9-P65JC-M1W4V",
+  "submission_id": "01a24a0c-7597-722c-9b78-f5fe077a5cc1",
+  "title": "Acute Helix",
+  "payout_wallet": "3MUGRKqqK9ajowPAKP6NuFbrY15P7qdmr9Aqof34wE58",
+  "server_time": "2026-12-06T06:31:00.234Z",
+  "repo": "bundle:6db94e32f8e8c522272b18ffa4d9c4d1a30dd595",
+  "commit": "a17c5ae7e142158a4413a44c09f6ce9d7e237782",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
