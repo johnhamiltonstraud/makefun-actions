@@ -1,0 +1,21 @@
+{
+  "wallet": 12689,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K6X15-DVB0W-MFT17-5KKGH",
+  "submission_id": "01a24aa2-c842-71ba-a6bd-4acdd33265ac",
+  "title": "Ideal Crystal",
+  "payout_wallet": "djMVmfD4BKp3gfeDrE9d8Q878g579MzpChQTeDWcqVY",
+  "server_time": "2026-12-06T09:15:11.805Z",
+  "repo": "bundle:2a7528371dc2a05b9f06b69cf97804d8210261dd",
+  "commit": "cddc1a9fbf9afbcfdadb983c751f9aca245ea373",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
