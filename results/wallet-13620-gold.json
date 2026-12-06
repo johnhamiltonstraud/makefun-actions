@@ -1,0 +1,21 @@
+{
+  "wallet": 13620,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K5F5G-55YWV-MXT3M-6PG5G",
+  "submission_id": "01a24908-d9d3-75cc-81d1-76215434ece5",
+  "title": "Marine Glyph",
+  "payout_wallet": "72rckVL2WBm6i31GaGxevh2nktqihLCAdSLE4Gfn3AHA",
+  "server_time": "2026-12-06T01:47:26.516Z",
+  "repo": "bundle:2cd816a855860afef8ad483556e17eef34c8c7a5",
+  "commit": "1825295fc52a1ef427130e65c27e69d6b24867c5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
