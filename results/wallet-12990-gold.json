@@ -2,10 +2,20 @@
   "wallet": 12990,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12990.json not in archive",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:47:57Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-80D9M-93A69-NXQAR-910C9",
+  "submission_id": "01a24a23-6754-729f-b9f5-f69c7062f6f8",
+  "title": "Ardent Photon",
+  "payout_wallet": "CXn1W78TNj2uznptHYh5cQxBEbRC5VU1QYc6jVPXtcZU",
+  "server_time": "2026-12-06T06:56:03.797Z",
+  "repo": "bundle:8dab66d641023773ef70f01bd7d72923f495e48b",
+  "commit": "9e839d4bbb807326ceb2171274957ac1a473e20e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
