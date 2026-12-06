@@ -1,0 +1,21 @@
+{
+  "wallet": 5223,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2VV1V-5X5CK-TRQ6E-JV5M8",
+  "submission_id": "01a24c5c-2099-7143-be78-09773c387d8f",
+  "title": "Hale Crystal",
+  "payout_wallet": "45y71SheJuE7XmqwCnVEhCVBKMgS2tQSefQCLd73zZnF",
+  "server_time": "2026-12-06T17:17:15.715Z",
+  "repo": "bundle:909e549e263e57df1504cdd3457b04ac76fa1e95",
+  "commit": "da7ea45ae389f0b3b6d7968941cad8aa97e8a364",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
