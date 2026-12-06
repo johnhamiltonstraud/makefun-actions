@@ -1,0 +1,21 @@
+{
+  "wallet": 12759,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EVA9R-SZ3TX-STQQP-RCKHB",
+  "submission_id": "01a24a74-1695-70f4-bd1b-af4be1090064",
+  "title": "Poised Matrix",
+  "payout_wallet": "9WzZDNh5zP1Ts5Ab1AdsQ3pnp5mXqinvfBbnbyL1enga",
+  "server_time": "2026-12-06T08:24:11.634Z",
+  "repo": "bundle:4873b53b4fee0246bdc13c7f2d630556eae04885",
+  "commit": "33027b4c7aa9cd80b0955fbf27516b5912166682",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
