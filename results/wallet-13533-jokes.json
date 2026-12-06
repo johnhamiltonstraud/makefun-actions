@@ -1,0 +1,21 @@
+{
+  "wallet": 13533,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H6ZXT-JFYB0-T29XH-BJR8R",
+  "submission_id": "01a24c15-ec31-7549-b15c-6cb114e127f5",
+  "title": "Latent Ember",
+  "payout_wallet": "V2YtcqeaD1j4nXvCVJA9Pc8WMA9pWhvQWsCtkw3uZkv",
+  "server_time": "2026-12-06T16:00:34.853Z",
+  "repo": "bundle:26616e556e5f7d1495ea0b2bf6a4e39b610c25e6",
+  "commit": "0066a453eb4ee7bf4099f3851132e7947f91840c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
