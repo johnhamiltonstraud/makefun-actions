@@ -1,0 +1,21 @@
+{
+  "wallet": 12271,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-64D68-DRS2D-36HYK-MENMH",
+  "submission_id": "01a24beb-4a0a-704b-87b1-c421f86e6ef4",
+  "title": "Incisive Nova",
+  "payout_wallet": "3wFQY8SShrUQwy2maDwvXMrubCEqBTcBwyqaYz18PCs9",
+  "server_time": "2026-12-06T15:14:00.816Z",
+  "repo": "bundle:9fa210b11a746696f3c6630aed2a9da599d123d0",
+  "commit": "f2a346e891150c7da111bf8cfae82cabadbb91cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
