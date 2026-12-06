@@ -1,0 +1,21 @@
+{
+  "wallet": 12737,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T43F4-QPRZR-DSJ6F-MVTG7",
+  "submission_id": "01a24a86-18ae-7016-9d2e-0f3e1ad943c6",
+  "title": "Marine Nova",
+  "payout_wallet": "BAY8idBCcWqHzS5a2rVF64McqEWXQuSiqR8R4gesnM7y",
+  "server_time": "2026-12-06T08:43:51.845Z",
+  "repo": "bundle:cbba968b0bb0ffb31994e442a8c8ea94036f8577",
+  "commit": "f0c2dc9dbbeae7f2e8de9d22b25f2c5b1f58a93f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
