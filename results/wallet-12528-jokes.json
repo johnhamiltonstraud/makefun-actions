@@ -1,0 +1,21 @@
+{
+  "wallet": 12528,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S1QXF-KAEQ6-9GXY8-XWJGX",
+  "submission_id": "01a24bba-0faa-75ba-8455-235cd769b127",
+  "title": "Hopeful Quadrant",
+  "payout_wallet": "9dxyhdcjN6HXxe9TtiftYzd2JG6q5tjQC3s895dRa3XA",
+  "server_time": "2026-12-06T14:20:14.625Z",
+  "repo": "bundle:b8eb172d919d45668fbd288a7fc46c16ef222806",
+  "commit": "79b286872053254cd8e18f725e03bb592f7e4881",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
