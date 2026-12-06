@@ -1,0 +1,21 @@
+{
+  "wallet": 12752,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JDGNB-GSYSN-VVK17-RBWAZ",
+  "submission_id": "01a24b04-5170-75c9-87c3-3e3c8e52b9e4",
+  "title": "Fresh Horizon",
+  "payout_wallet": "6jrR4Wdd5rHEsX7NYG9J8p8M2TkfuCFpstK9EkuqGDv8",
+  "server_time": "2026-12-06T11:01:43.906Z",
+  "repo": "bundle:d69f42d9b893d345e80fc17fa03ea6e0c35bd0d9",
+  "commit": "dd59e22e76eee6ae22158268c7c72eefacbd91c9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
