@@ -1,0 +1,21 @@
+{
+  "wallet": 13524,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NSKQ3-C23GJ-34YS1-JVDXE",
+  "submission_id": "01a2492c-f108-7760-adc6-023fff938e15",
+  "title": "Bold Zenith",
+  "payout_wallet": "E4b5xf4ixeqDFvEYSit3TiVsB18oC4XGV9Soq8mhXFG",
+  "server_time": "2026-12-06T02:26:51.771Z",
+  "repo": "bundle:83ea601a7e51cbaa37e29d617505f9a0fb320d7c",
+  "commit": "6e848b9916fed6a30e498e877e8b168933333fb6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
