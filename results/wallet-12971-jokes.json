@@ -1,0 +1,21 @@
+{
+  "wallet": 12971,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J47J8-FZZAR-KCV70-8J1BY",
+  "submission_id": "01a24a2a-fe3d-74ac-9356-9c6b1727ed04",
+  "title": "Boreal Corona",
+  "payout_wallet": "4qHhBRMrSYUrfxFmgyYBx7ucvdb1owpaRYLUxeGd6adr",
+  "server_time": "2026-12-06T07:04:21.299Z",
+  "repo": "bundle:9decbe729a492fd22ac9461650d0f0ec69154960",
+  "commit": "7daf9f84adef46474ec7c126f034650261ed430f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
