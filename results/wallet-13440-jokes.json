@@ -1,0 +1,21 @@
+{
+  "wallet": 13440,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZFXYD-W4GY4-08KF6-MEJRF",
+  "submission_id": "01a248ec-39c0-74c2-829e-b0b187bd6b9b",
+  "title": "Prime Ion",
+  "payout_wallet": "7p4ESegFcsMg9pgHJYe1P1gbE7DzXmDGsCEf7TFV3aeJ",
+  "server_time": "2026-12-06T01:16:10.551Z",
+  "repo": "bundle:a756e8eee85617c97142b37da2c67d92ff078353",
+  "commit": "e4a8dc320020c90ad247ea20bbda71eea777640b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
