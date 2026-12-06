@@ -1,0 +1,21 @@
+{
+  "wallet": 12617,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y2EDM-JJMNG-KPAPK-Y6QW3",
+  "submission_id": "01a24ad6-b66d-74a8-a26a-31624ead2829",
+  "title": "Polar Photon",
+  "payout_wallet": "HYF91mFDfqNK4a95vJZftPJc7ytyJKGSAspJKLxy6pNw",
+  "server_time": "2026-12-06T10:11:55.083Z",
+  "repo": "bundle:36ccd10a290266e9c4a6880a8f85f8eb9ee4520f",
+  "commit": "2683fb05471ec015bf41cb441ecb20c4fa78eaf9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
