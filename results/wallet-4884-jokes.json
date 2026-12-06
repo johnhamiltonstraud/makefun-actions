@@ -1,0 +1,21 @@
+{
+  "wallet": 4884,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1ZCW2-7T893-28G3K-YMQNW",
+  "submission_id": "01a24bbf-a619-7689-80ad-7b808e6af702",
+  "title": "Limber Horizon",
+  "payout_wallet": "Ees9Aj3cU8RC83QQYngrE7g9ZM1gJ7YA7VrrQti4Swyv",
+  "server_time": "2026-12-06T14:26:20.810Z",
+  "repo": "bundle:cb00be806cde82d61c885d4446ff581f54e8f37a",
+  "commit": "7662c331d46e4161a11757fa790653602673c8d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
