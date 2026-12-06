@@ -1,0 +1,21 @@
+{
+  "wallet": 13573,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-05SV1-DVX82-CGCKP-C98QE",
+  "submission_id": "01a2491c-0950-73f1-aaea-e9a0b6ee0702",
+  "title": "Boreal Ember",
+  "payout_wallet": "EkXcHPd46S2bjs655rLVhRx4FQFFVtprCGMutyUvet5A",
+  "server_time": "2026-12-06T02:08:23.872Z",
+  "repo": "bundle:ce902636926435c21504f4307f04621bda948c47",
+  "commit": "cc98205e06014dd4463f49f85cf8d1e79f785efa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
