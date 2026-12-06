@@ -1,0 +1,21 @@
+{
+  "wallet": 8429,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R3QJ8-EZ7BC-52RX8-6WAR9",
+  "submission_id": "01a24c01-12b9-750c-a005-9682c6259a35",
+  "title": "Adept Atlas",
+  "payout_wallet": "5eUCHk8wAJnQ81axc8igXXGuH3a6tMFC3WHZJL2KYbFX",
+  "server_time": "2026-12-06T15:37:48.462Z",
+  "repo": "bundle:b6c7fb0671fe442f357a8ad4b313a2173cccff01",
+  "commit": "0b89ba3bfd72324dafbaed76003e1879fdb98d54",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
