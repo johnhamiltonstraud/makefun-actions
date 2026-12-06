@@ -1,0 +1,21 @@
+{
+  "wallet": 13334,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HXRMT-58RMP-QBVPP-9CP34",
+  "submission_id": "01a24983-ec2e-77aa-a08d-c7edbe55d4ef",
+  "title": "Fleet Aurora",
+  "payout_wallet": "8t9zcTaJ4ka1iRSEBVmcvf3VwscAjmb5y5iueNanJXqC",
+  "server_time": "2026-12-06T04:01:52.149Z",
+  "repo": "bundle:836f4b9ed22ce91c7f1cb40deb153f4c968c06a6",
+  "commit": "989e0ca7a6f12f3cb4da00586b4c321865bcf08f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
