@@ -1,0 +1,21 @@
+{
+  "wallet": 12820,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7Y6H6-F5YBE-NVNF5-QEEXX",
+  "submission_id": "01a24a63-0200-72ea-9ffb-d6369154b051",
+  "title": "Luminous Zenith",
+  "payout_wallet": "G4rvyRzY9spmgSZmfWVua7nkjsXm2aDtWfYbaHen2De1",
+  "server_time": "2026-12-06T08:05:32.280Z",
+  "repo": "bundle:ddf49d752e5bc7375880c74110efc2823164d94c",
+  "commit": "84cf2b5910ab5c3443bd1001512a51779675504f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
