@@ -1,0 +1,21 @@
+{
+  "wallet": 6737,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZT896-TND8P-JXW02-QDNPT",
+  "submission_id": "01a24b08-e471-7468-9fbf-819107fd88bc",
+  "title": "Cosmic Sphere",
+  "payout_wallet": "65w2MWrDvJYrAKhjff9mgu9pgGAuPJR5iNvKi5ZGzZG1",
+  "server_time": "2026-12-06T11:06:43.647Z",
+  "repo": "bundle:530c691587af2bbf39d3d2bf8fbc8b28d087097e",
+  "commit": "ce075eacc91f21e3bc0416ec4726f89dabe24f0a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
