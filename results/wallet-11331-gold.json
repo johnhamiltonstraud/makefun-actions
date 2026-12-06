@@ -1,0 +1,21 @@
+{
+  "wallet": 11331,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B3GCM-PN4VE-Q4S82-QTT84",
+  "submission_id": "01a24bb0-5892-74ac-862b-8f25b041ca1b",
+  "title": "Modest Matrix",
+  "payout_wallet": "BhyfANyK7UJj7bhPTz1gqTwbAuXfi8bTac1G3f9TwmmL",
+  "server_time": "2026-12-06T14:09:37.929Z",
+  "repo": "bundle:f41034ead1722034295d5cffd2054f3ba12f209b",
+  "commit": "8dcd3ffdc109d5ae745cc8f182b5347b579d03e3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
