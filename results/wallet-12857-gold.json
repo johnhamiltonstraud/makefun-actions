@@ -1,0 +1,21 @@
+{
+  "wallet": 12857,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z6Z09-PZJV4-65PZJ-P63KB",
+  "submission_id": "01a24a57-940d-7403-b367-854129fb9da3",
+  "title": "Cogent Pinnacle",
+  "payout_wallet": "EScf6C4qncYeZwNBoF153r1zMKJTtxKcrepYs5TC26Bj",
+  "server_time": "2026-12-06T07:53:03.233Z",
+  "repo": "bundle:2a4c7a0cb9e3b5470b847f905e53cc11fb4e9297",
+  "commit": "8dd98ac9d047bcfbca68c2065efd11f1192426a1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
