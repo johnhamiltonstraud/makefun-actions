@@ -1,0 +1,21 @@
+{
+  "wallet": 13616,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NCFE6-X0FA9-D8989-XSH1M",
+  "submission_id": "01a24915-b354-7448-9355-45c80705186e",
+  "title": "Mindful Photon",
+  "payout_wallet": "EfjjrUQ6auWWaaCmvTeXf55xK6vsiqzLhcdpX22yUdxn",
+  "server_time": "2026-12-06T02:01:28.652Z",
+  "repo": "bundle:3b7a51e950f6681f1031960510ff2e28c4dfb8e0",
+  "commit": "9910177359dde4f2de2deacd42943aba289fb6cd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
