@@ -1,0 +1,21 @@
+{
+  "wallet": 13274,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MHEKN-0MR5R-GS2Y7-J3N4H",
+  "submission_id": "01a2492c-edf2-7355-8650-ffa99622a0b1",
+  "title": "Agile Parallax",
+  "payout_wallet": "HUFp2ed4jZY1JeUwh6DLkNiEaMpVyaqTe69iACSHNxfo",
+  "server_time": "2026-12-06T02:26:50.983Z",
+  "repo": "bundle:9b435ef70cd9660dcef32a8a628accf95a865026",
+  "commit": "2270275655343be32350e990cde8deb10280902d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
