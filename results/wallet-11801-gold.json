@@ -1,0 +1,21 @@
+{
+  "wallet": 11801,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NCT1Q-GWG47-XAA6W-S1DFT",
+  "submission_id": "01a24ad5-f29a-7413-9e9c-187a756c65c2",
+  "title": "Native Zenith",
+  "payout_wallet": "FfvVCdof9NDnV2aCzsXu5qpvBvf8wHWur1o7tynXFBpw",
+  "server_time": "2026-12-06T10:11:04.982Z",
+  "repo": "bundle:37af99e257d606042b1c020ff57420b14fedf140",
+  "commit": "7fcecd97d97bee60386f810bd581294c37821d35",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
