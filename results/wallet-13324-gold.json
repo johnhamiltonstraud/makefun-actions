@@ -1,0 +1,21 @@
+{
+  "wallet": 13324,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M6J80-ARZK3-9A48G-MN5NH",
+  "submission_id": "01a24985-017e-7562-a2f5-9678c26bdfec",
+  "title": "Luminous Index",
+  "payout_wallet": "48QHkvbkCVj8ESBQ9bvbYsXNa2WEw6U8tQmCZV9qpwNx",
+  "server_time": "2026-12-06T04:03:03.160Z",
+  "repo": "bundle:3a7ac2b15bc44e691a86a996a5b68d29b415af2f",
+  "commit": "22a7240173038f218b59ca7777723a1e950619bf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
