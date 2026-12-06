@@ -1,0 +1,21 @@
+{
+  "wallet": 14056,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AA5MK-8V179-QEDVK-T2GN1",
+  "submission_id": "01a248aa-40e5-7241-8b10-610311139110",
+  "title": "Fresh Pendulum",
+  "payout_wallet": "AuDM2kGdNmy9G1SeBQaGaCDB9tmS5Jj7L4Ccv25FeHd4",
+  "server_time": "2026-12-06T00:04:07.005Z",
+  "repo": "bundle:1d1797a9fff5694ec7d606064857e794f49da434",
+  "commit": "b595689bb1cbf1c9b8f911f96086ad241942a9d9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
