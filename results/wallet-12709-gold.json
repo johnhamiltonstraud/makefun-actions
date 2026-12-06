@@ -1,0 +1,21 @@
+{
+  "wallet": 12709,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SDS92-AP3QZ-FG1X6-MV8QT",
+  "submission_id": "01a24a93-2e7d-7163-853a-e62fe839c203",
+  "title": "Hopeful Prism",
+  "payout_wallet": "2vwpo2ZH3MEPCf19Kz2oea5ChhXLX6gjgtfMU8RqXxrH",
+  "server_time": "2026-12-06T08:58:09.391Z",
+  "repo": "bundle:eafc9fe9881e2c49c9f5f599a65defde04d2e4fa",
+  "commit": "cc836ee48f08d05a6e0bb6925fc3ed9798ea40ca",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
