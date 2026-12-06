@@ -1,0 +1,21 @@
+{
+  "wallet": 13127,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1N276-13JSN-1J0NF-52YHM",
+  "submission_id": "01a24a19-8e61-7000-8e46-bb4b5eb7db01",
+  "title": "Lucid Palette",
+  "payout_wallet": "4zHBct6AGVTpNZaT4tB81zpiNXUtDeuZouNAwsNpyPQM",
+  "server_time": "2026-12-06T06:45:18.543Z",
+  "repo": "bundle:66ff6d00f66a8066c64e5e3ad50f3be5e84b14a7",
+  "commit": "9391cc2cb50a9989a1ddd99ba2ee745df7c4ca21",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
