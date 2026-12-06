@@ -1,0 +1,21 @@
+{
+  "wallet": 13434,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2C0ZZ-FJ5A3-1QRA1-HVW0J",
+  "submission_id": "01a248f1-06e3-70c1-b879-800c0a0119d4",
+  "title": "Constant Ion",
+  "payout_wallet": "4y9pEQPLXjtSiLoy3b8s1j4dCS3Ccxg1UEag6ku7GxjP",
+  "server_time": "2026-12-06T01:21:25.208Z",
+  "repo": "bundle:9e0fdb2b33838dfe9423718c1c58e9aeb5742426",
+  "commit": "5410737a79afe265b34b80f0713ec0d57bdf94d3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
