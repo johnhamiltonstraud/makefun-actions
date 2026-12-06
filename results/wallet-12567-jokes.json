@@ -1,0 +1,21 @@
+{
+  "wallet": 12567,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V7GYC-18FNA-65AFX-7K9B5",
+  "submission_id": "01a24af3-8dc5-75fd-a72b-e1164bd8a487",
+  "title": "Constant Prism",
+  "payout_wallet": "9iQJmYsvbskV6DrEcF1Zhqtp6QZa3ff9sjff59z8LnLS",
+  "server_time": "2026-12-06T10:43:25.233Z",
+  "repo": "bundle:332df64164a356953c6213fce6ef5abdbff314ed",
+  "commit": "bdd4080456d863bc511aaf7ceafc0f21014b002f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
