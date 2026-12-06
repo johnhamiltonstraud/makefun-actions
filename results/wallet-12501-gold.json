@@ -1,0 +1,21 @@
+{
+  "wallet": 12501,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8YTPY-1HS3W-Q41R4-V1ZV6",
+  "submission_id": "01a24b4a-b068-74fb-b27f-c2e4c022a6fa",
+  "title": "Boreal Lever",
+  "payout_wallet": "BaAw6Y99UvPXh75L21amUmaFejsEdot1FrLMcBY7HTGL",
+  "server_time": "2026-12-06T12:18:35.744Z",
+  "repo": "bundle:67c2146e795a3e97ecf4c48f757beb465096431a",
+  "commit": "167dca52cb8bd7f25721e21d8b9dda707bac704a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
