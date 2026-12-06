@@ -1,0 +1,21 @@
+{
+  "wallet": 12531,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZJ2TT-QC4EM-5GP4A-2V1N7",
+  "submission_id": "01a24b13-94af-733b-957f-2e8c897a7380",
+  "title": "Hale Lattice",
+  "payout_wallet": "AR24WJMp5f1eK4LzNENW4XexyPLvQmtR1YgHUMgSqg93",
+  "server_time": "2026-12-06T11:18:24.169Z",
+  "repo": "bundle:13f144f8675f75194c9e62aeae6693913270cb65",
+  "commit": "5c7ac516ef6a035d81208994a08e23c7076f1241",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
