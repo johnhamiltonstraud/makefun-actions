@@ -1,0 +1,21 @@
+{
+  "wallet": 12603,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-82W25-0ARZG-FTBMK-8QQB7",
+  "submission_id": "01a24b56-2327-7218-a30b-e199e6ce8ea2",
+  "title": "Prime Magnet",
+  "payout_wallet": "AGycuX3EJ3fGtuMC32BE8ypi3ZBjf5J5F57LdKTT9kso",
+  "server_time": "2026-12-06T12:31:06.006Z",
+  "repo": "bundle:255dd2e4b85ab5d298931432a682eb900de0d369",
+  "commit": "f8b8111d5b66a09abcbbddaa6c91131b9ee51e0f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
