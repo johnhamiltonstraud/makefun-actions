@@ -1,0 +1,21 @@
+{
+  "wallet": 13145,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GGWZY-V5KMA-VRT58-371NX",
+  "submission_id": "01a24a8f-37f4-741b-ab59-018b5a261b28",
+  "title": "Mindful Glyph",
+  "payout_wallet": "3BwMQgJFdpXW8uhe1kMM1mPch9faTsaf9AfXWHrrd68m",
+  "server_time": "2026-12-06T08:53:49.673Z",
+  "repo": "bundle:beabc9cb39e63e89274a17007a3c609eb9527152",
+  "commit": "214ee8ceb888aa614ceb1f0b630f6886d38dea15",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
