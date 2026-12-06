@@ -1,0 +1,21 @@
+{
+  "wallet": 12764,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BRBS5-ZRVJ4-BJPK1-CFEAH",
+  "submission_id": "01a24a72-d9e9-704f-ae49-5a728f3034ab",
+  "title": "Native Axis",
+  "payout_wallet": "ConhZTVf6h8nVQNiaktx4CofjV2Atf7D225Gy7aWXUud",
+  "server_time": "2026-12-06T08:22:50.594Z",
+  "repo": "bundle:f33d1fcb59868c01527d17427d98c616d00ac094",
+  "commit": "619a21edb4e6596d6ae01783e42f312175a36174",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
