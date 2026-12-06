@@ -1,0 +1,21 @@
+{
+  "wallet": 12350,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TRHW7-6S7C3-58DSD-T5SY1",
+  "submission_id": "01a24b39-05b4-7784-ac21-9c413b8151af",
+  "title": "Neat Pulse",
+  "payout_wallet": "7oJEcHrnmKZKJ8SangEWwNrYvConsLcsN1hPy7gPJWMt",
+  "server_time": "2026-12-06T11:59:17.934Z",
+  "repo": "bundle:e4cb3f1aef7c9c1b82c7aeafd7c4c3d46e87e462",
+  "commit": "9aaff1b065d5070f14cda2b051425b0818df4196",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
