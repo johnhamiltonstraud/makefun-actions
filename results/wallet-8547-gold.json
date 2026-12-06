@@ -1,0 +1,21 @@
+{
+  "wallet": 8547,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K8KD8-JX7YR-SF8CQ-WCW6C",
+  "submission_id": "01a24bd5-9750-7322-9853-d282a5e3fbab",
+  "title": "Limber Zenith",
+  "payout_wallet": "2Jgini6NsQn5zgPECU8p9PdonKbuF8aehZdY4WTDzd2Z",
+  "server_time": "2026-12-06T14:50:18.821Z",
+  "repo": "bundle:f8117ccc0b4d3f8732580eb5f913e4926b97435a",
+  "commit": "1b8f746796eb799100371dd0d04c4b538eec0852",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
