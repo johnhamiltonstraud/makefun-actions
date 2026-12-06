@@ -1,0 +1,21 @@
+{
+  "wallet": 13083,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N0G4X-7D0V8-CM7QH-SCHVB",
+  "submission_id": "01a2498c-49eb-71de-8f94-9ae58bc48327",
+  "title": "Clear Lantern",
+  "payout_wallet": "AabFc3uoTnUHC3K9ceJ9v4jHqZkYEvpExdcYrYi8ZWnZ",
+  "server_time": "2026-12-06T04:11:00.451Z",
+  "repo": "bundle:d06fd3b6fe28c033a9826138d523f7892c343635",
+  "commit": "9055136dc151019294e2824f3228e2b64f016d01",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
