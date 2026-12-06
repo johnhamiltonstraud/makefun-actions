@@ -1,0 +1,21 @@
+{
+  "wallet": 12774,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y9ZJJ-4N3FX-N4Q4W-4A5S7",
+  "submission_id": "01a24afd-2efb-75c7-b403-b353e4794717",
+  "title": "Firm Signal",
+  "payout_wallet": "8LpiQctG9SjKm3P2NHdppBuofu7jojekgypPAXxkaMVb",
+  "server_time": "2026-12-06T10:53:56.340Z",
+  "repo": "bundle:279928c3c00fbe8c77723ded0ab1c913306df7c5",
+  "commit": "ca451371c48e81c08ef0794756f4b9af5419a4a1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
