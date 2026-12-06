@@ -1,0 +1,21 @@
+{
+  "wallet": 13374,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DD48H-6B8J8-MXYPQ-Z2XCZ",
+  "submission_id": "01a2496f-9b34-77f7-9fd6-1a3447fb190c",
+  "title": "Pure Magnet",
+  "payout_wallet": "FTRpuCnkzbDurf3uksAAHhRQergbpytoMfPDMLhkv4zi",
+  "server_time": "2026-12-06T03:39:40.707Z",
+  "repo": "bundle:333c68a86f62d77e62f8861b675e86658cca3867",
+  "commit": "29bffe2a25e2bec90f0c35e571ab281dfa978fd9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
