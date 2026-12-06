@@ -2,10 +2,20 @@
   "wallet": 11320,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w11320-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T14:08:41Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BMVH8-W2JMA-B8TXN-KQF9D",
+  "submission_id": "01a24bb6-63cf-762d-acb5-492b36828430",
+  "title": "Agile Quadrant",
+  "payout_wallet": "GNnqUvEvZMMhDFcj6ZxWoChJHysWrzAH75U8TdWkF7mD",
+  "server_time": "2026-12-06T14:16:14.023Z",
+  "repo": "bundle:90535bc8e2db56efde150cf2bf62efddbb9b396a",
+  "commit": "11c36d74a75228f0b75add31b31517e85ecf214e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
