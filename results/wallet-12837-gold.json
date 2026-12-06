@@ -1,0 +1,21 @@
+{
+  "wallet": 12837,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DVM5S-3R88D-XVR84-NK1FK",
+  "submission_id": "01a24af9-c382-75a9-b60c-1f207a7a7822",
+  "title": "Lucid Vector",
+  "payout_wallet": "GsTLfV4fKyfc8xuuWD1MA8FaXac7C9LtRYkw1VgRLJKw",
+  "server_time": "2026-12-06T10:50:12.214Z",
+  "repo": "bundle:ab412b1ee75f8aabefb9a968fbb91f1b33493833",
+  "commit": "6391143d78c0f1d3f02337ff55fca905a443ce44",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
