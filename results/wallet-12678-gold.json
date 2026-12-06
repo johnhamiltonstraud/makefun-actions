@@ -1,0 +1,21 @@
+{
+  "wallet": 12678,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9B2Q2-BD4KJ-62ZM5-QGFJT",
+  "submission_id": "01a24aac-7066-74e2-837d-cacb030da6b7",
+  "title": "Ideal Atlas",
+  "payout_wallet": "FzmW5uWpBWEZJho6ga2191gX5S2QR4ehCB2SmJaafWDk",
+  "server_time": "2026-12-06T09:25:44.654Z",
+  "repo": "bundle:217555c7eb5b3e4d9217880769e8804c0c031543",
+  "commit": "8df4ac3feee2b05bae4b8be2e5eda253a67f5b68",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
