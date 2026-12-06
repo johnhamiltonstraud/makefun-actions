@@ -1,0 +1,21 @@
+{
+  "wallet": 13038,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S0GS0-Z1PYR-KMNK5-B6NK4",
+  "submission_id": "01a249f5-f395-7710-805b-0d620ddfde75",
+  "title": "Limber Axis",
+  "payout_wallet": "DmgtibT73Nw4MuqZTjR8pWdJnohTKvVbvbLBLaznf5m4",
+  "server_time": "2026-12-06T06:06:25.146Z",
+  "repo": "bundle:6f0c9cbd8cc9ee287d090590fe2e5945f151c369",
+  "commit": "3876f85623c7cd03c394c30f04aa9b4d3a784912",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
