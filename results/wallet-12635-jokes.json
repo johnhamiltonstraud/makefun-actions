@@ -1,0 +1,21 @@
+{
+  "wallet": 12635,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B00H6-2CPJ8-4G1ZE-K5VVW",
+  "submission_id": "01a24c32-ac29-7343-9cc1-4030c9ebfd73",
+  "title": "Austere Echo",
+  "payout_wallet": "2AiRUeMQs99csKZ3etxgtxU7x7YTNX4qXPSVni9maLAY",
+  "server_time": "2026-12-06T16:31:59.000Z",
+  "repo": "bundle:2dd736946bf0bb2958effa99bf8c3a94555c994b",
+  "commit": "948a8cc9f09afbba763eb484cf908b2e316f57e8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
