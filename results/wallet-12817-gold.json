@@ -1,0 +1,21 @@
+{
+  "wallet": 12817,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-16EP2-RS7VC-NPAM7-2G1GZ",
+  "submission_id": "01a24aed-4066-757a-869a-2f2fff00cee3",
+  "title": "Cogent Axis",
+  "payout_wallet": "2EnWbpVc51FPWjVDm18Y7kDEQ8wjq5TGPbuoD3mUxTvn",
+  "server_time": "2026-12-06T10:36:32.207Z",
+  "repo": "bundle:c02337a3e86f776b93d8e61ca77a1c334a925570",
+  "commit": "1da6d4537170743525e8f2ffdab945460a9a3ccd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
