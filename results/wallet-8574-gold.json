@@ -1,0 +1,21 @@
+{
+  "wallet": 8574,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MXJHF-Y4ZJX-VF4DP-74X6Y",
+  "submission_id": "01a24bc9-9267-7220-bd2c-6167ffe789ac",
+  "title": "Deft Proton",
+  "payout_wallet": "76a6TRi2weL9f6HjzauNGPpMPoQERcKAbRnVRYv3tQVw",
+  "server_time": "2026-12-06T14:37:11.135Z",
+  "repo": "bundle:336d30ade490d2397ab82d9d57c3072692b949f9",
+  "commit": "6085cf693a48c72acdac536620b5e8dff1c2fac7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
