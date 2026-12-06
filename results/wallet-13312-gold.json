@@ -2,10 +2,20 @@
   "wallet": 13312,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:47Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EBBVH-H61E1-RPYN8-P1D31",
+  "submission_id": "01a249d2-ec09-7553-909f-c222b717a76d",
+  "title": "Fresh Lattice",
+  "payout_wallet": "AJFo4LtsKofTYHQV99N7f9TuLgvT7PeUbQwPajxswoCP",
+  "server_time": "2026-12-06T05:28:09.474Z",
+  "repo": "bundle:dd81053ccdd80f0ad4561111c5dc989081e992ba",
+  "commit": "2fe2b3379c28b5b79863e52587356c76ddfb36bc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
