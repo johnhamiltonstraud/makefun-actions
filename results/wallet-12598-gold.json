@@ -1,0 +1,21 @@
+{
+  "wallet": 12598,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H11HY-QSYYQ-C8K0X-DP0BF",
+  "submission_id": "01a24ad8-4496-7764-8013-d8519a08907d",
+  "title": "Civil Sextant",
+  "payout_wallet": "5QNotcHrnRRF2dqDw7bRo7iE365N2tRBbSa4eB56quiC",
+  "server_time": "2026-12-06T10:13:37.036Z",
+  "repo": "bundle:a6560d049d79a06f81c54e0a947088dc17e6e228",
+  "commit": "d947a7498814e61bce5ac6692f4e0b1100ec23fb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
