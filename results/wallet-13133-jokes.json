@@ -1,0 +1,21 @@
+{
+  "wallet": 13133,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QEP6N-K399T-XVD2S-J5W6W",
+  "submission_id": "01a24976-028a-75fe-b616-aec12447ddad",
+  "title": "Kind Lattice",
+  "payout_wallet": "3G83kjk4TEoH357bhoMX6rkHmzS2uozgYxPfJDu8BgY6",
+  "server_time": "2026-12-06T03:46:40.377Z",
+  "repo": "bundle:d280e2c5cdb42acd902945114c543ffddf0cdf8e",
+  "commit": "c875dc94198c7cc0124f391692834259e4c73069",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
