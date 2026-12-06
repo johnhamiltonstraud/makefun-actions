@@ -1,0 +1,21 @@
+{
+  "wallet": 12996,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZPH1N-YWXPX-PFYAQ-17NN1",
+  "submission_id": "01a24a15-c817-750e-9701-3cd48061120f",
+  "title": "Civil Meridian",
+  "payout_wallet": "EZhf88KhXaTkNsQoUvzaHWFGBoosjj5niXaGeZQrMp3U",
+  "server_time": "2026-12-06T06:41:11.185Z",
+  "repo": "bundle:9b0bcd3d6c59da031c944e6206adac127e057cb7",
+  "commit": "a2230c55d82b7e93495ac25729c00894ebe743d0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
