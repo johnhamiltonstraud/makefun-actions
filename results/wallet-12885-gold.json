@@ -1,0 +1,21 @@
+{
+  "wallet": 12885,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8PWMA-K51PZ-E2HT0-Z2CV5",
+  "submission_id": "01a24a38-9cf2-74d0-af63-d1f5a589f016",
+  "title": "Acute Sextant",
+  "payout_wallet": "Eyxrg2L8PK1cejxQ2fCtsG2Dvomd8YURdjAuftPTEYaf",
+  "server_time": "2026-12-06T07:19:13.881Z",
+  "repo": "bundle:f43b80a4dddc930dabf4e63b49913a94bd262006",
+  "commit": "d51dea8d27b8e7c27b88d4cee0f2743abc00ef82",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
