@@ -1,0 +1,21 @@
+{
+  "wallet": 12886,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JABEV-RSVGZ-V0V8Q-PHTDW",
+  "submission_id": "01a24a45-f3ab-707b-a47a-e9a2052ea26c",
+  "title": "Pure Oscillator",
+  "payout_wallet": "AJXHdeiQCPJ1nTUMYrnMHUW1H5Ryzhqw9aQwzfJKtMZc",
+  "server_time": "2026-12-06T07:33:48.060Z",
+  "repo": "bundle:eb48bec35ffa1e7d6fc516da61efa669f2c11dd2",
+  "commit": "2207491d54f183173ef911b392703750ad957119",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
