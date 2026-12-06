@@ -1,0 +1,21 @@
+{
+  "wallet": 13144,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EADDF-BSPXV-1ZG79-02S7D",
+  "submission_id": "01a24a8e-d6d0-75c5-ac28-2935a64a2351",
+  "title": "Fair Apex",
+  "payout_wallet": "3DJStJTY6dqX99xS46KD3YHgHWpMhkWtQFNrmd7TuGp9",
+  "server_time": "2026-12-06T08:53:24.803Z",
+  "repo": "bundle:a1a6f073ebfb746eb6348f69183c0abbdeb9068f",
+  "commit": "28ba2a66d3cb5d782e71f40383b21c9e0b325565",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
