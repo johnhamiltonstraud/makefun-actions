@@ -1,0 +1,21 @@
+{
+  "wallet": 12017,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WCFPC-DJ1Z7-G7ZHX-7CD9R",
+  "submission_id": "01a24bee-00e9-728f-b856-27b85b2e3e0e",
+  "title": "Elegant Cipher",
+  "payout_wallet": "91gKndzg9cM1EZCvp4Jz53nKiKzEEXrbuQ4gCHbzg9Ej",
+  "server_time": "2026-12-06T15:16:58.719Z",
+  "repo": "bundle:cfca18358f6bae1c608a672e7ed37e4c55afd523",
+  "commit": "4bfc10b6839e489e7250154587a2e69684a196f9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
