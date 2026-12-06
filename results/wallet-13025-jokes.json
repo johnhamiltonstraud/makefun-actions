@@ -1,0 +1,21 @@
+{
+  "wallet": 13025,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HC2XP-J17A4-1M9SJ-QBQ24",
+  "submission_id": "01a249f6-03d6-74ff-83e0-f2ab7453cde4",
+  "title": "Neutral Resonator",
+  "payout_wallet": "7pVGugcXnfNRUxyqoxtY9dqA9jz26ue8whPGu1CKYti6",
+  "server_time": "2026-12-06T06:06:29.323Z",
+  "repo": "bundle:dbf1dc7f08004361dc2278e88a8082a0e3c9dbc5",
+  "commit": "d20d8d60f96c69a1f0501c30bb1711687153205a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
