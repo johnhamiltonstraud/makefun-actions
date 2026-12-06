@@ -1,0 +1,21 @@
+{
+  "wallet": 13739,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8N3SW-22M8K-QX532-3ZY1J",
+  "submission_id": "01a248ee-f483-7117-adc5-467294c926ae",
+  "title": "Onward Nucleus",
+  "payout_wallet": "3Xgiz8oyMBG6ohDkTc3wRJhojxRKkgWG5wHiw6jXXw9j",
+  "server_time": "2026-12-06T01:19:09.435Z",
+  "repo": "bundle:0026a521e224cc8c1dc7b9083eb9591ad80457a2",
+  "commit": "f0db03ec849e89c54f41263c921fc98b6599495b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
