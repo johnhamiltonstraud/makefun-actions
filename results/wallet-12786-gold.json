@@ -1,0 +1,21 @@
+{
+  "wallet": 12786,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FV6GV-BYH98-FW5N3-5NCVS",
+  "submission_id": "01a24a69-c7a2-73de-b26a-0605f96fdc65",
+  "title": "Deft Crystal",
+  "payout_wallet": "6EfBthzgxXWkYBcPs1LfemvEJDeGb61zfLxG2yLPCJSz",
+  "server_time": "2026-12-06T08:12:56.069Z",
+  "repo": "bundle:90434920d91f8dc75d49d95dce0f99feb7bcf9e8",
+  "commit": "d1bc25d6bdb766180b57a0351ddfd4d58c128aa1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
