@@ -2,10 +2,20 @@
   "wallet": 13129,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13129-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T03:46:40Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NFD7V-XTRD9-F7WY7-RR6CY",
+  "submission_id": "01a24979-74ef-7671-af3e-88dca482b222",
+  "title": "Precise Cipher",
+  "payout_wallet": "9QeePKVmWMmdjdqjPi4EY13wyAsjNwTmxKSdNrDSqpU",
+  "server_time": "2026-12-06T03:50:26.276Z",
+  "repo": "bundle:4dbb9c1c6e9fd5655d78596883726d57853f5ad4",
+  "commit": "20a25ae3a6aeced849e03cf5a66a9020d52decce",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
