@@ -1,0 +1,21 @@
+{
+  "wallet": 12717,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F1DH9-GTYYT-PM8X1-92R91",
+  "submission_id": "01a24a96-35be-7206-b5b0-ad7882e22936",
+  "title": "Elegant Sonar",
+  "payout_wallet": "5mEBJmJCwKyPLjvtwKHNKXfGRoTvLBMTMe9FzHjofHhr",
+  "server_time": "2026-12-06T09:01:27.854Z",
+  "repo": "bundle:e8b26e6972c669d127857690e5dc3e873e2f5d4f",
+  "commit": "bdb2936cec6e1d289c47481b08f5faee29af5947",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
