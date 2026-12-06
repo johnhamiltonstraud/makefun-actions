@@ -1,0 +1,21 @@
+{
+  "wallet": 13016,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V3MJT-PT1EA-27KZ9-XZHH7",
+  "submission_id": "01a249fa-2075-77ff-b488-08f4403ae910",
+  "title": "Acute Pulse",
+  "payout_wallet": "55bKmaYmPUt2rnFQsdgePxSyGqP45o4Kd8H8cHiUuHWU",
+  "server_time": "2026-12-06T06:10:58.745Z",
+  "repo": "bundle:67344a7f52590214c966b9c531adaad5c6e366a2",
+  "commit": "4f0c5abe7d301176d0b13cfd6b41f54e76183dec",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
