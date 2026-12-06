@@ -1,0 +1,21 @@
+{
+  "wallet": 13807,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z69FC-Z7VFB-VC89H-STQQ3",
+  "submission_id": "01a248d5-1188-7667-bf7b-398d490dd71d",
+  "title": "Fervent Filament",
+  "payout_wallet": "CiY8Sx9wAZPpBEpn6tGwTTU3UgsxCquEsvBdRe337yfh",
+  "server_time": "2026-12-06T00:50:52.926Z",
+  "repo": "bundle:e1afb643bb9deb7ad0cfa9008356abae382b542e",
+  "commit": "f7c1ff11f0aa42c671b012b042c4d2633221a242",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
