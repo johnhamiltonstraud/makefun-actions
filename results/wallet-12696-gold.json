@@ -1,0 +1,21 @@
+{
+  "wallet": 12696,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JMP76-4YRBJ-NHWHM-MC3M6",
+  "submission_id": "01a24b2c-5813-7694-b2e5-72a8edb330fd",
+  "title": "Deft Flux",
+  "payout_wallet": "7hpHSu263DUmREK3yxASch1HWryC9XDd3bZxxqX1uMPC",
+  "server_time": "2026-12-06T11:45:27.031Z",
+  "repo": "bundle:1dadd459c12e0f113c578cff87d07bd85f61c3f3",
+  "commit": "004d878680fd3222cc21fc8c13f3cde7a26ce3ec",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
