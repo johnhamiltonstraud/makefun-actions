@@ -1,0 +1,21 @@
+{
+  "wallet": 13361,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-378HN-EAM5F-8ZTYX-H5QV2",
+  "submission_id": "01a24975-9a78-73f0-adf1-7253cc242c36",
+  "title": "Marine Foundry",
+  "payout_wallet": "8v4CQcno2A6qFLkEYrBsYgoa18ZT6dHupLhRRAksFFXB",
+  "server_time": "2026-12-06T03:46:13.732Z",
+  "repo": "bundle:bbae1aecc606a3b5cc8f05081b528de48e3fef91",
+  "commit": "ca8979e185a8c9e2cf1ffd3cfabf55b5a02d76cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
