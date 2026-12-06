@@ -1,0 +1,21 @@
+{
+  "wallet": 12720,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AQYFD-P10PV-XXZ57-7G2RW",
+  "submission_id": "01a24b16-a6cd-73a4-b1d8-19ee599215e0",
+  "title": "Marine Mosaic",
+  "payout_wallet": "5goDZ5wpth8vLzXrdPboLDkoYzZUqpH8Dmb3HtLS2AnA",
+  "server_time": "2026-12-06T11:21:45.413Z",
+  "repo": "bundle:b5fbcebe1a3d95a97e2f544851d419b2992f13e9",
+  "commit": "d3b5534cc9c293f13a6f9b9f79b67aca31a0ae4f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
