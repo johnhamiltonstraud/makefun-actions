@@ -2,10 +2,20 @@
   "wallet": 12989,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12989.json not in archive",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:48:00Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XC6GP-B5SY5-CK34A-H40KV",
+  "submission_id": "01a24a25-2a96-7739-98d3-ddc2cea65cae",
+  "title": "Polar Glyph",
+  "payout_wallet": "B3EvNZfoxDeon1RjMjsDQDozkgW2Y9TqDU5ruXDqLTUn",
+  "server_time": "2026-12-06T06:57:59.437Z",
+  "repo": "bundle:a620c8828dd4f153721a3a51ff30a0aa1a9229cf",
+  "commit": "512e0615c0f4838cab8f4097310edce82e0c12ad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
