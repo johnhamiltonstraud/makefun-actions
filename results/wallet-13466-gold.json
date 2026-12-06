@@ -1,0 +1,21 @@
+{
+  "wallet": 13466,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6T7QX-B3B3C-BMEK1-WKGS0",
+  "submission_id": "01a2493d-0bdc-708d-872c-b1b3971ab2db",
+  "title": "Fresh Photon",
+  "payout_wallet": "F585GaCnbSXBvq9ZHqVH6gMsZdhrd7hui8zPLwYrdHf7",
+  "server_time": "2026-12-06T02:44:27.212Z",
+  "repo": "bundle:70d6400554b0572059965329995d3b5903b89383",
+  "commit": "a45b44a24f6ec0aa117d8f94d2902fbfc449fbba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
