@@ -1,0 +1,21 @@
+{
+  "wallet": 12892,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EEQP9-TGV03-07YV2-4SFJ9",
+  "submission_id": "01a24b52-b16c-7094-9407-699f65311875",
+  "title": "Poised Cipher",
+  "payout_wallet": "3Phw4pXsESoyPHd4TqLCkGR65oXEmjmDB55MVepSqfkv",
+  "server_time": "2026-12-06T12:27:20.287Z",
+  "repo": "bundle:df7aaf46e1e7021f72e6fd2165748f80dc1aacc7",
+  "commit": "bbd7852856c612fe8a91a750d364b66f4d6a7de1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
