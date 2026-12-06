@@ -1,0 +1,21 @@
+{
+  "wallet": 12874,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XT8C1-FRQ92-E75Y6-VN13R",
+  "submission_id": "01a24ae8-c782-7455-9a08-8ba99253ff79",
+  "title": "Blithe Nova",
+  "payout_wallet": "AGNr7u9UU2ujHJivTdMwTuET5GH7vdKvB6Y2hiTKqUo1",
+  "server_time": "2026-12-06T10:31:39.124Z",
+  "repo": "bundle:c2916c7abc8c517b3a033f6d2b1718906c4c93f0",
+  "commit": "43f0d73d0131a55488dab375ad0bb009dd19ccaa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
