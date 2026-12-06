@@ -1,0 +1,21 @@
+{
+  "wallet": 12509,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-737XA-6GY13-EYPGP-S3WX8",
+  "submission_id": "01a24bc4-56ae-7278-950a-1f040dca610a",
+  "title": "Merry Zenith",
+  "payout_wallet": "2CnaMnDTbn9roG495kMBJXQxryu8GHhRqAwMkUi4kx8C",
+  "server_time": "2026-12-06T14:31:28.144Z",
+  "repo": "bundle:8a37c3802e472ce109160f6398360f7209433ac4",
+  "commit": "f86262f4ea76a24f6d8c847b738c79d959809f44",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
