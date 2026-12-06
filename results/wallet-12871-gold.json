@@ -1,0 +1,21 @@
+{
+  "wallet": 12871,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D1W0Z-ZQW2D-NH9V3-A22Z6",
+  "submission_id": "01a24ac1-05c1-7081-92c2-c58d6864af22",
+  "title": "Deft Quadrant",
+  "payout_wallet": "BDrXWqgd46FygQPhMyNYWda1m5vGYgyiCD1TMsUeEwgL",
+  "server_time": "2026-12-06T09:48:13.620Z",
+  "repo": "bundle:731435e86a1a396543703402d5a14990e35413a3",
+  "commit": "65d670fce476bb86fe04ff1df273aa6374aafc1e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
