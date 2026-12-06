@@ -1,0 +1,21 @@
+{
+  "wallet": 13111,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CGE73-1CM6C-KC0X4-EX41J",
+  "submission_id": "01a2497c-0e88-77da-989f-d1a1d7df5c4e",
+  "title": "Blithe Plasma",
+  "payout_wallet": "9FA2ofcFakuLLzwf8tAZDQq7pqS1d1zL377dM7fCbkwb",
+  "server_time": "2026-12-06T03:53:16.661Z",
+  "repo": "bundle:f76bc846bc240261c63f5eebed5ae159bf4c4cd4",
+  "commit": "009d074271e63d81350612355a13155857b37202",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
