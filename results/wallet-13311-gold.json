@@ -2,10 +2,20 @@
   "wallet": 13311,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:32Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K27WF-J6VQG-79BD5-D9RE3",
+  "submission_id": "01a249d3-0581-73e1-a785-992d6b6b83d3",
+  "title": "Hale Lattice",
+  "payout_wallet": "C5cTALE2uomL8YJHjBpUR9jKvqq2TfadV7ScL53xEGhZ",
+  "server_time": "2026-12-06T05:28:15.978Z",
+  "repo": "bundle:66457d228ce437b587feaeb3fa9c9c9007f9f828",
+  "commit": "9b772a26138e3d191ee4cd029473b611f7956028",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
