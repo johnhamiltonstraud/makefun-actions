@@ -1,0 +1,21 @@
+{
+  "wallet": 12684,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7S6NB-63VQK-XQ1KE-ERJE8",
+  "submission_id": "01a24aac-712b-7040-897f-8a6c7a989685",
+  "title": "Marine Axis",
+  "payout_wallet": "58QsjfbfCzPgtxscgTeqCD4Bctr6jkGKoBWR8R1M7Ux3",
+  "server_time": "2026-12-06T09:25:44.868Z",
+  "repo": "bundle:313cb67566bee26f6da4a4d8d12fd27a93a755a2",
+  "commit": "f063d862d40e292ca9acc32be260bba9bd71cb8b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
