@@ -1,0 +1,21 @@
+{
+  "wallet": 12882,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-24A5K-A79WM-VEEZB-F4FFF",
+  "submission_id": "01a24a45-053d-71fe-9a7d-a4e48af6494a",
+  "title": "Precise Nexus",
+  "payout_wallet": "7Fv4NTJ7ADxaV1Yp9s62cBGTSX8Qf69ngVjNqNQw6rj3",
+  "server_time": "2026-12-06T07:32:47.010Z",
+  "repo": "bundle:a65bd57277ddbf6679f30e685e6700eee51e3d3e",
+  "commit": "d6426129a7e76eb17c1c9ad312c1bae1da0fece7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
