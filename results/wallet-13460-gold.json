@@ -1,0 +1,21 @@
+{
+  "wallet": 13460,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6EF48-3V2XK-0T1FH-0342N",
+  "submission_id": "01a2493d-521d-74d1-b464-2844abfe7b0d",
+  "title": "Frank Delta",
+  "payout_wallet": "BQKhCLmN7bq6oPCJnJ7f96uwdfuW3FZ7N3NsxuTQRRt6",
+  "server_time": "2026-12-06T02:44:45.203Z",
+  "repo": "bundle:f862dfecb3541e28f3eebc550f1717a21bd270ef",
+  "commit": "6137e870a76378d8d000acdfa27650bd962cc64e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
