@@ -1,0 +1,21 @@
+{
+  "wallet": 5679,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3NTCZ-MZPAJ-P03VN-WWF0S",
+  "submission_id": "01a24c15-06a6-7707-a4d3-e87acf6e742a",
+  "title": "Plain Delta",
+  "payout_wallet": "4esWZ1Vg3sGw3Q81oJPwcY4KH9RXbB2hm6UL6TJXtvwg",
+  "server_time": "2026-12-06T15:59:36.095Z",
+  "repo": "bundle:a9f6c06b75ddfc4e4c91bdd479cbf724bd4cf134",
+  "commit": "b5403ba74c8926857b193bdb25f05cc4c296043a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
