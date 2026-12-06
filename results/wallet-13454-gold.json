@@ -1,0 +1,21 @@
+{
+  "wallet": 13454,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A657Z-KDGQ0-W69RV-M89JW",
+  "submission_id": "01a24949-9afc-7310-88f9-e0c1a10b905a",
+  "title": "Native Foundry",
+  "payout_wallet": "5Q3aAYMxFBZEge1JSHNDBpnAsCqFeoTq8VjzfDp1L6wQ",
+  "server_time": "2026-12-06T02:58:10.286Z",
+  "repo": "bundle:65ccf12ee06baf489a3ac024053dfc2375575573",
+  "commit": "dc750012b2f9d05f9b367c2196ac19842ad4aa5b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
