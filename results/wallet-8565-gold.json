@@ -1,0 +1,21 @@
+{
+  "wallet": 8565,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A939Q-8X2ZX-ZP3NW-ZKBSB",
+  "submission_id": "01a24bc7-d576-727f-b1f7-30d94c3baa3e",
+  "title": "Patient Sextant",
+  "payout_wallet": "FpZWGakpmUjqvMNv16VVJQoJY2MYGKzA9KDTgAmqSMZw",
+  "server_time": "2026-12-06T14:35:17.231Z",
+  "repo": "bundle:bed309a2fe205167ff049e0e9815084255dc5a74",
+  "commit": "4cf1263070fd2cbc8b33bc8c42e5c750c0ff23d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
