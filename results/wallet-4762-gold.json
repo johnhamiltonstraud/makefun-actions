@@ -1,0 +1,21 @@
+{
+  "wallet": 4762,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9YDN6-K350K-X6SF8-DSBY5",
+  "submission_id": "01a24b38-c2cb-71aa-9285-2b5979172b25",
+  "title": "Grand Plinth",
+  "payout_wallet": "CHumgsJxbBckk2XAHgs2SHNg76R9DaYmvkxFxzdCwmk2",
+  "server_time": "2026-12-06T11:59:00.773Z",
+  "repo": "bundle:ec21476928c9f61d71ce415d2758c362f7601905",
+  "commit": "0f954d785ba31dff012e456e60d7d8cbd57ff2b0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
