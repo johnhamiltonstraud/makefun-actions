@@ -1,0 +1,21 @@
+{
+  "wallet": 11967,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QQMM2-63V07-SSB0S-PXR1D",
+  "submission_id": "01a24aed-4a78-771f-9eec-35469779e97d",
+  "title": "Patient Helix",
+  "payout_wallet": "CdwCJrHLXPvUWGEfedadtxD9rBz1fA7BjGaUJ1ApMmQU",
+  "server_time": "2026-12-06T10:36:34.772Z",
+  "repo": "bundle:ee1fa62c578809ab50a53e5ea571f5d1d4467e17",
+  "commit": "1e082a61ddd6728a6bd19d7e4253055806a2195c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
