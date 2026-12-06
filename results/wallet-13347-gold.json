@@ -1,0 +1,21 @@
+{
+  "wallet": 13347,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R1WRQ-KQ8TH-WH6RD-4G5SZ",
+  "submission_id": "01a24979-d95a-7493-8984-324317bfbc39",
+  "title": "Native Quill",
+  "payout_wallet": "9XNyH87FXA85DXYWaYe7MhMmoqqQHPubqN3yXrqb9hk3",
+  "server_time": "2026-12-06T03:50:51.980Z",
+  "repo": "bundle:8263dd0a424a6085de94d0ee68b2edc8070c13b5",
+  "commit": "06851ec2f7da2b301338c5747c52c4ca63fbd1d4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
