@@ -1,0 +1,21 @@
+{
+  "wallet": 12935,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FQXX4-SF9JE-YBS9J-HNTG5",
+  "submission_id": "01a24a2d-52d0-74cf-9ee5-4a58793009c9",
+  "title": "Austere Palette",
+  "payout_wallet": "9A7Z9mnJn6YfqvmPFE5bTwHZ8cudcQjZLPci51QQYqLE",
+  "server_time": "2026-12-06T07:06:54.026Z",
+  "repo": "bundle:eba0788bb9d3956a35f0c11d9e12bace03a5e3c5",
+  "commit": "ec4d88b08142d8b001def8fec7f8bc0588ceab01",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
