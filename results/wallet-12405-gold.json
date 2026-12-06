@@ -1,0 +1,21 @@
+{
+  "wallet": 12405,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WRVKR-S816H-XR0V5-343J5",
+  "submission_id": "01a24ad6-65f8-735e-9304-738f0718152e",
+  "title": "Poised Orbit",
+  "payout_wallet": "yFmQHqkaLtWXVWVU4p4EwebkjBWZbFa2ZVBJEEcPqmp",
+  "server_time": "2026-12-06T10:11:34.513Z",
+  "repo": "bundle:0cd3f279b522b6dba3d7e8ae8a2bc89f49fc621b",
+  "commit": "8d91f256c01730c37c15db0b2d1aa8af52d4b032",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
