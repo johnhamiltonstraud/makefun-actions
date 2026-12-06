@@ -1,0 +1,21 @@
+{
+  "wallet": 12993,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9TNCJ-K54G9-VW3D1-NYZSY",
+  "submission_id": "01a248c0-b11d-743b-ba56-54507cae85a8",
+  "title": "Lucid Mosaic",
+  "payout_wallet": "3hdkJXaaQvNzgo4H3uR9zpscVRiFfPu73jop8jCqHqBE",
+  "server_time": "2026-12-06T00:28:37.524Z",
+  "repo": "bundle:027661c20a900820519dca94034116322c13bd4f",
+  "commit": "6792d4975d4b3e984878cb2fb90aaa47be1e7981",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
