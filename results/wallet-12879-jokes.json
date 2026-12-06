@@ -1,0 +1,21 @@
+{
+  "wallet": 12879,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-72EZB-MB6FF-1T2XK-B2B7D",
+  "submission_id": "01a24be3-3f9a-7092-bd42-6b5807d55d3a",
+  "title": "Kind Sphere",
+  "payout_wallet": "H2kaYocjrtGFhdvRGt6a5AD7UuqLXkw9hu95my5WbrRo",
+  "server_time": "2026-12-06T15:05:13.850Z",
+  "repo": "bundle:3111effbee1f4036818d606e7bf94eb110b88956",
+  "commit": "13a3d30b1c245e603e6018456c2ff2a6362f5bad",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
