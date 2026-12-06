@@ -1,0 +1,21 @@
+{
+  "wallet": 13413,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C6DY0-Z835G-0XQRH-S7063",
+  "submission_id": "01a24949-eda7-7094-85eb-9e295b4fe045",
+  "title": "Placid Matrix",
+  "payout_wallet": "AiSS2x2WLv7EXEKq7r6H8VjXsJSwwn1FUzWjT69tC6JE",
+  "server_time": "2026-12-06T02:58:31.432Z",
+  "repo": "bundle:fdebb3eaefd7d15f08ad232f3c49abad9a775a5a",
+  "commit": "e885a3a4d06c6f89b39e6cc58ff0625dfa6d426c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
