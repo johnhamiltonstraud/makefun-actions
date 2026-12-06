@@ -1,0 +1,21 @@
+{
+  "wallet": 13575,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SDPHE-NMK5C-R1NSF-PK5C4",
+  "submission_id": "01a2491b-cce0-75b2-974b-6fec75b64bb5",
+  "title": "Ideal Eclipse",
+  "payout_wallet": "B3AH47Lf4sErGzRY2p4PF7i9Pm1tLFpNsSDZk2ATmPEC",
+  "server_time": "2026-12-06T02:08:08.387Z",
+  "repo": "bundle:300ca41d0ee1801f0ec2d7a8cbc2e054b0ce3ba0",
+  "commit": "625916cafed36dee72d88fab4c4b6d47dfe5c77e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
