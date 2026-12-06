@@ -1,0 +1,21 @@
+{
+  "wallet": 12707,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-N1ER4-XMR0D-K5P2M-4P3QT",
+  "submission_id": "01a24a97-0dd0-7435-bcfe-8cc4339008df",
+  "title": "Hopeful Gauge",
+  "payout_wallet": "jXrE5pSvqRqPXohSSK6KC6HwU9iwLoGzqZ1pAosTEUw",
+  "server_time": "2026-12-06T09:02:23.164Z",
+  "repo": "bundle:53ad64f7b6991f48d36869f8d4a3227c88fb0375",
+  "commit": "add0a9789be11795f0ac00510d9ca7b18397a2ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
