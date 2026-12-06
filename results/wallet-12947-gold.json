@@ -1,0 +1,21 @@
+{
+  "wallet": 12947,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z69JJ-BD5G6-PE408-EG7TQ",
+  "submission_id": "01a24a45-8814-726a-94c2-8344e12bd291",
+  "title": "Austere Resonator",
+  "payout_wallet": "4J3cNGLhjxDmbwhAruoNhWWLUX6RrPswyA13dx98zZCa",
+  "server_time": "2026-12-06T07:33:20.520Z",
+  "repo": "bundle:ccf5bc40c5126ef0a47a7b3214002d414caeaad6",
+  "commit": "e477e19110a04c962eaccb64261f6ad10c5ba058",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
