@@ -1,0 +1,21 @@
+{
+  "wallet": 12926,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8GTVP-76DCN-GZTRD-Q21B5",
+  "submission_id": "01a24ad9-9500-71f6-b94c-996efc01e361",
+  "title": "Neat Plasma",
+  "payout_wallet": "DUN64JrfUKgTN9Kp8PushYjsumAGiUxcfRy77SHrPGEF",
+  "server_time": "2026-12-06T10:15:03.161Z",
+  "repo": "bundle:c3d8393c8fe8f8dec613c83eaf442648da16749d",
+  "commit": "89c1785d16e9d6b67326dd5d63024097a0c89f1d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
