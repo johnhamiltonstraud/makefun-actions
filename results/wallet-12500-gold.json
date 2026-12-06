@@ -1,0 +1,21 @@
+{
+  "wallet": 12500,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V0JH2-YJD88-RMBGH-1SHK2",
+  "submission_id": "01a24b4b-13bb-7478-9313-7a79b1bb8c35",
+  "title": "Luminous Lantern",
+  "payout_wallet": "BG867ZR3LzsNvgoxY2DtWtbqNqwqpxcksp6PhoT2XkvH",
+  "server_time": "2026-12-06T12:19:01.165Z",
+  "repo": "bundle:e73de79a3cdb67d0e4ed9d41c1c13486f7d00e0f",
+  "commit": "8c05c0cbb6ebe7fbd10aa1a5c8462ce91f22d2e8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
