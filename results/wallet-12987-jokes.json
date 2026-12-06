@@ -1,0 +1,11 @@
+{
+  "wallet": 12987,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "decrypt",
+  "error": "keypair-wallet-12987.json not in archive",
+  "lanes_tried": "",
+  "at": "2026-12-06T06:47:53Z"
+}
