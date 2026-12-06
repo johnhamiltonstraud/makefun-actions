@@ -1,0 +1,21 @@
+{
+  "wallet": 3128,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MAK0X-FEY1A-9VSDK-B9NCH",
+  "submission_id": "01a24bc8-2ccc-75d0-840a-73d12717cbb0",
+  "title": "Polar Nexus",
+  "payout_wallet": "8rJwaFRhgKbgwS1XfqiqBDGAcGvoxye4pxumCG7vrtEK",
+  "server_time": "2026-12-06T14:35:39.373Z",
+  "repo": "bundle:06e1165c254afff13f0aac992ea2b390eee9e93e",
+  "commit": "ade24078ba5e5caa8f6e99ae2c013fca6077a8ec",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
