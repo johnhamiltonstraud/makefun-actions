@@ -1,0 +1,21 @@
+{
+  "wallet": 8568,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NX8CG-AJ0M5-1RDMY-8Y0CJ",
+  "submission_id": "01a24bc7-e580-70b8-b592-45dce2336c2d",
+  "title": "Agile Magnet",
+  "payout_wallet": "AVt74EwwnVZcDeFBD19SmU2GRZdw2U43Xm6qNeLmbKaY",
+  "server_time": "2026-12-06T14:35:21.333Z",
+  "repo": "bundle:12cb8311ca0a6cc84c967c7444b39f0ab17d1709",
+  "commit": "7652a7081fe770d3a922b7a52edc8b2ad238c3f4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
