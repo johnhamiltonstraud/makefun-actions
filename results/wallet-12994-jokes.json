@@ -1,0 +1,21 @@
+{
+  "wallet": 12994,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CX3SC-HADBF-HVJ9Y-MFGYX",
+  "submission_id": "01a24a15-03df-70f4-b4e0-70a88d465061",
+  "title": "Civil Plasma",
+  "payout_wallet": "CNCYvCE9RW9jtgkpGqRFJPUkTV2WS5makr594otYzo3i",
+  "server_time": "2026-12-06T06:40:20.948Z",
+  "repo": "bundle:208acc0acffe73fe5fc0147af580d72cc603fba2",
+  "commit": "3c0d91d16df46e4ed37dc18f3de6167415f8adb0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
