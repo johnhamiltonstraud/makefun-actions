@@ -1,0 +1,21 @@
+{
+  "wallet": 11340,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W8NE2-ZHEGN-6JKM2-F76MG",
+  "submission_id": "01a24baf-72f8-764f-932c-4064bf2a8b5f",
+  "title": "Cosmic Forge",
+  "payout_wallet": "8DMJWjSLrF9Mj1oMeTnBeaqSEYx3xniY3gFGu1GuRz1b",
+  "server_time": "2026-12-06T14:08:39.141Z",
+  "repo": "bundle:62c0695a320399130cec6c8995883102cd15fdd9",
+  "commit": "6da62719fb1541dfdab76a0268805498af750ec8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
