@@ -1,0 +1,21 @@
+{
+  "wallet": 12546,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-904E0-BDNP9-Y7Z7Y-TCQ6C",
+  "submission_id": "01a24b0c-18c4-71ca-b258-bb1c7a855144",
+  "title": "Hale Forge",
+  "payout_wallet": "9rEDkDnGTGKaTzcW7iXuTgcJLNS5L6v4LSQPKkJCQENQ",
+  "server_time": "2026-12-06T11:10:13.690Z",
+  "repo": "bundle:d2fdeb8c9161d91973543c7f7f0d6c11895d3ded",
+  "commit": "d6f7f649ddc6dc00b89de03e3914a24a46760963",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
