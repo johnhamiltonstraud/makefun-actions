@@ -1,0 +1,21 @@
+{
+  "wallet": 7870,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6PVBX-4Q449-WCS45-SJ9ZN",
+  "submission_id": "01a24ad6-234f-75ec-a5d2-eca8d504da3a",
+  "title": "Clear Atlas",
+  "payout_wallet": "5QmnL2zHsSqgCXarxoo6aepNx3iFMQrM4hJtmPNR1KAK",
+  "server_time": "2026-12-06T10:11:17.430Z",
+  "repo": "bundle:3a85461aaabf7dafa33d0d863875be108ae1337f",
+  "commit": "f93c639c97ebcbaea3b57d9f7e10499b02ea2705",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
