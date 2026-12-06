@@ -1,0 +1,21 @@
+{
+  "wallet": 13439,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WE7ZC-EPB2E-PBF0C-JRDJW",
+  "submission_id": "01a248eb-c7cb-76ef-8c2c-da21bf300382",
+  "title": "Grand Forge",
+  "payout_wallet": "7Js8PpP8z32XQSU76jfkRrXWkdi73XjMzE9FWfA9c2Hx",
+  "server_time": "2026-12-06T01:15:41.368Z",
+  "repo": "bundle:d9ec1b95c858ef797365fed86b35c289ac960eeb",
+  "commit": "25f5d8387fe2a7bfe7af6b8f2b69b288cf9ab4d3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
