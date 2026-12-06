@@ -1,0 +1,21 @@
+{
+  "wallet": 13335,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RNJT2-2NP2P-H1RSE-R7GJF",
+  "submission_id": "01a24983-885f-772d-a62d-36b598150f14",
+  "title": "Ideal Lever",
+  "payout_wallet": "AdnWXBieySzQmDwjLzkeveLG5K6e213goqPjfnVGibLn",
+  "server_time": "2026-12-06T04:01:26.602Z",
+  "repo": "bundle:7bf1d0536e859e3e09e515747577b3948bd60939",
+  "commit": "2d53bf04af8afa0615faa6799a7642d34bb95d47",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
