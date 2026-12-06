@@ -1,0 +1,21 @@
+{
+  "wallet": 11412,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-35Q51-ZN79P-5J6H1-51MF9",
+  "submission_id": "01a24b77-716d-74a6-96f5-464f5bc6cfc5",
+  "title": "Marine Equinox",
+  "payout_wallet": "6Xe6G4YZSJfh68tAHqVW4UAHKE56ZumeTofeK437jkbU",
+  "server_time": "2026-12-06T13:07:28.741Z",
+  "repo": "bundle:b971a15ae978dbedd29657fda49226e71a72371e",
+  "commit": "3a6e912e5129f3a0195d55a967af6461758d6ff4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
