@@ -1,0 +1,21 @@
+{
+  "wallet": 5702,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XF130-J9Y4M-DSJ8Q-0ANKD",
+  "submission_id": "01a248d1-8064-72c0-9901-2dd50728ac1c",
+  "title": "Limber Radius",
+  "payout_wallet": "Gozhz8Xq2XXwmjetqn6AiYsnXyU94khionvV7LcjLgy5",
+  "server_time": "2026-12-06T00:46:59.160Z",
+  "repo": "bundle:b31e5bed57e76e988b5df4efbcd2b07dacc48c72",
+  "commit": "795b12c229e9c71a26d1dd0bda48b41e013192a9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
