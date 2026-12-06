@@ -1,0 +1,21 @@
+{
+  "wallet": 7731,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P9VDS-RZZV2-DMQMC-CW4G2",
+  "submission_id": "01a248cc-adf8-749a-bcbf-6d794e1dcfc9",
+  "title": "Incisive Locus",
+  "payout_wallet": "EePaEHznRM8H1rFFmnR7uSD1xu9vLVtF1aVH4cNPnmw7",
+  "server_time": "2026-12-06T00:41:43.141Z",
+  "repo": "bundle:153566cd04ef8a17a61cdd41e7fe9f4f54edc115",
+  "commit": "2e3e708a3192f8a4f0d6f0271914fb37a6da10e1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
