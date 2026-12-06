@@ -1,0 +1,21 @@
+{
+  "wallet": 13702,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GA54P-7TCGD-AAXW9-X63BG",
+  "submission_id": "01a248f4-71d2-7262-a6aa-9c4542407187",
+  "title": "Elegant Proton",
+  "payout_wallet": "3CAdxbTFQRvavXqLBANeyWF35KhTtNszTvTWcXGzGb3F",
+  "server_time": "2026-12-06T01:25:09.188Z",
+  "repo": "bundle:4fd48d54709946f09a755b4157147147b855f674",
+  "commit": "7258c91e615683597eb346800b87cb31e6c39950",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
