@@ -1,0 +1,21 @@
+{
+  "wallet": 14099,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9M8T1-WS85V-95KG2-ZZGGD",
+  "submission_id": "01a24c5b-67fd-700e-8456-d21126d93dae",
+  "title": "Cardinal Orbit",
+  "payout_wallet": "4wYAF97EKVnqM5Lv5ZHrw39R8qFEr2h8uajgxAfnqFeZ",
+  "server_time": "2026-12-06T17:16:28.534Z",
+  "repo": "bundle:17e0144a39d28d739384e3dc5a63c0f7e560d828",
+  "commit": "dedcfad986af2ffefc6fe30dce129a38bf4ac01c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
