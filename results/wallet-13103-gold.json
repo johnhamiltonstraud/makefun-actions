@@ -1,0 +1,21 @@
+{
+  "wallet": 13103,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-41K4Z-ARVY7-4JC1R-5FZNM",
+  "submission_id": "01a24a33-cb46-7002-b5ff-efccc14fd598",
+  "title": "Frank Lens",
+  "payout_wallet": "BuW9C5sCfsocTiNbeupybqwvtdB7tbVV9odQPCRpbChW",
+  "server_time": "2026-12-06T07:13:58.077Z",
+  "repo": "bundle:fe8e24cc78cbb0f91895d3547df06adf4fb77957",
+  "commit": "59f9f321b36918b63afe5dae80902ab168b10712",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
