@@ -1,0 +1,21 @@
+{
+  "wallet": 13099,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YNX1B-HW002-86HF5-881AR",
+  "submission_id": "01a2497f-aab4-76e4-9f97-e2b8c8ed5e99",
+  "title": "Grand Galaxy",
+  "payout_wallet": "FtTsTXmyzVehLPo5XdPzqNbYQsjUAckQ8ebb7xzW4jNs",
+  "server_time": "2026-12-06T03:57:13.249Z",
+  "repo": "bundle:a41444f79965c9e0f70ffc26a5457fed8d1120f3",
+  "commit": "d014fb19d8e022b249af209f1f81d8d24d783d9e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
