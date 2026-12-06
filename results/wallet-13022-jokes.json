@@ -1,0 +1,21 @@
+{
+  "wallet": 13022,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RVW55-4J3DJ-NAPYF-PRZ2F",
+  "submission_id": "01a249f6-f59b-7642-bfea-6b815b94d8db",
+  "title": "Poised Pinnacle",
+  "payout_wallet": "4tr45bVKfyaPmHhBbHiuzJUARRzKKNqg1uyHNxotn8av",
+  "server_time": "2026-12-06T06:07:31.211Z",
+  "repo": "bundle:7c591ad54fba2f1b9de18e56efb80848b2adab53",
+  "commit": "bb52b858792486490777eab80fe10bb77272b4c3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
