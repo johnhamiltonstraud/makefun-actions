@@ -1,0 +1,21 @@
+{
+  "wallet": 3762,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-81JCJ-RV5A2-63EJJ-XAAXY",
+  "submission_id": "01a24b38-be3d-7183-91a4-5f551fb6c212",
+  "title": "Azure Galaxy",
+  "payout_wallet": "FcwmYTb2rX1poH9bhTiF8jjuwQzoBVwstHsL1oeGJ6n4",
+  "server_time": "2026-12-06T11:58:59.635Z",
+  "repo": "bundle:e2e29e46901b560b9af7c12a70383c8703a4770d",
+  "commit": "f244cb9031e49dc69a2cb538a36a3a34b83cc744",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
