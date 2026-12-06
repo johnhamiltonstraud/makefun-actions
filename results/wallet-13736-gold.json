@@ -1,0 +1,21 @@
+{
+  "wallet": 13736,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GJ6FP-THBRM-CVBKP-Q9SNP",
+  "submission_id": "01a248ee-3cb6-77e9-a046-b28a3d1a6396",
+  "title": "Poised Palette",
+  "payout_wallet": "9DMMuNgMrFZTLAiwwYiccrFYu4u6Zhfvsw2amf9tAEai",
+  "server_time": "2026-12-06T01:18:22.382Z",
+  "repo": "bundle:339e8c999940016d19bbdd4587523a9f2201361d",
+  "commit": "e8295a1e8a74003cb26e43daf461703d948f7983",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
