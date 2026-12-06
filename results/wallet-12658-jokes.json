@@ -1,0 +1,21 @@
+{
+  "wallet": 12658,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5HWGF-RX79K-ZRX44-FRDWY",
+  "submission_id": "01a24ab2-b88c-7563-a031-07ec211abb32",
+  "title": "Precise Signal",
+  "payout_wallet": "AfwLHgB2f5Bf694FpoQB6qD4QdJj3mnxQwrZk1ZY9Usm",
+  "server_time": "2026-12-06T09:32:36.359Z",
+  "repo": "bundle:c000db29dff63d02dbeb0c9daa7626a6aa49a2e0",
+  "commit": "d64465c1533c5a99c7186b0c24adda617c7e17c7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
