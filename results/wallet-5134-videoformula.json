@@ -1,0 +1,21 @@
+{
+  "wallet": 5134,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RN3HQ-S2BZA-J66QD-FZA53",
+  "submission_id": "01a24c5a-e1f9-74eb-b69e-a9b83fbe922a",
+  "title": "Merry Kernel",
+  "payout_wallet": "D6LGb4fTqBw6kB94dJrt2UgYBjK12ASVp2GoZFHpfpkG",
+  "server_time": "2026-12-06T17:15:54.227Z",
+  "repo": "bundle:34293897dffe8e8dfdb9ab565117613b77a5d9f1",
+  "commit": "6d3345d31f19aa44c22f44ea72b90085f79ec231",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
