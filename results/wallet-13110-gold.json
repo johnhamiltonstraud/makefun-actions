@@ -1,0 +1,21 @@
+{
+  "wallet": 13110,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-M5M8G-VT6K6-3HQPY-G4PHW",
+  "submission_id": "01a24a24-1d97-761f-b420-8dc2a04c944e",
+  "title": "Clear Proton",
+  "payout_wallet": "CycUemVH9JQTxLNKdeywRoAJv26CQWT8RgVYVTmVUdHM",
+  "server_time": "2026-12-06T06:56:50.571Z",
+  "repo": "bundle:9aa805ed456aba1871767ab2dea206559eaf65cf",
+  "commit": "1733b16d01457aa489586e39deec763c6e75e148",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
