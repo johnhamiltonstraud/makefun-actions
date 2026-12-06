@@ -2,10 +2,20 @@
   "wallet": 12983,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "prompt",
-  "error": "gen-wave5-prompt failed",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:51:43Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DBY8K-5P287-HA4WP-DZ2S6",
+  "submission_id": "01a24a25-8b34-74d7-881c-3b0c18f1f572",
+  "title": "Immense Orbit",
+  "payout_wallet": "45nHLnB6Wvagoub7dc12Lt8bFQmy5gUF2gFjRQmRtd7P",
+  "server_time": "2026-12-06T06:58:24.171Z",
+  "repo": "bundle:88b8b2df0c4709a1a864115f2601259d9386127d",
+  "commit": "b9ba7f0f4f1b2ea26014dfd872f843d93c07175a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
