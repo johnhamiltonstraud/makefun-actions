@@ -1,0 +1,21 @@
+{
+  "wallet": 12713,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KHVZX-AQM88-B86H5-P4VNT",
+  "submission_id": "01a24a93-07c4-70e5-bcef-f9f23fc4ed69",
+  "title": "Agile Vector",
+  "payout_wallet": "E2E5T5jZoXiHCszmVWuu8AVESZ4Z1Up5VbJKarXY6vut",
+  "server_time": "2026-12-06T08:57:59.479Z",
+  "repo": "bundle:3400f09623a2fba4cbf7219533c286b658b5f1a8",
+  "commit": "eb1232f40c2c803df70074bc617f9cfabfbe933d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
