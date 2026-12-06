@@ -1,0 +1,21 @@
+{
+  "wallet": 12564,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0FT13-RXW4C-T1EGA-VM71G",
+  "submission_id": "01a24af5-2c36-77a5-ad24-70661c41aace",
+  "title": "Level Node",
+  "payout_wallet": "4fWxwibWAjqrFY8sB7rX4dQnkNGqcRzyT4MMSbcwuLVm",
+  "server_time": "2026-12-06T10:45:11.331Z",
+  "repo": "bundle:07bc4131c2a3d0350561420bcc1f6bc9b22a34d8",
+  "commit": "87e75c90a5eb9e1008b73c9ad5054e0ea8f37003",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
