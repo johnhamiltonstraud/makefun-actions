@@ -1,0 +1,21 @@
+{
+  "wallet": 13339,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K8ZSJ-ZP3F3-8JYBX-3R3X7",
+  "submission_id": "01a24980-4049-7594-b852-c1ad5675f275",
+  "title": "Incisive Resonator",
+  "payout_wallet": "CVkC2eLtAggepbmfWjiGpJN35TqRT1MBpJes7WK8wBZk",
+  "server_time": "2026-12-06T03:57:51.553Z",
+  "repo": "bundle:18fc48949a39b8c2960fa0c48d34986861df8ba4",
+  "commit": "01ac289a7cf550604a0a7d1c7e452455406dacbf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
