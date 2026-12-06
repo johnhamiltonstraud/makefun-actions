@@ -1,0 +1,21 @@
+{
+  "wallet": 12867,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JK2GT-NWDS8-FP4BT-4T2C6",
+  "submission_id": "01a24a56-df22-741f-8f52-07d0dd75ac54",
+  "title": "Oceanic Helix",
+  "payout_wallet": "3Aw2a2RBvpyy8hWyRNqh4XCGZpyTpJj5kYJBFGG1W6ug",
+  "server_time": "2026-12-06T07:52:16.895Z",
+  "repo": "bundle:cee4fbcd4d5f14ef41f107a8d4c7c71d6f81ce48",
+  "commit": "7f670b4244b81cb940c6380120f2049ab4b4aa4d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
