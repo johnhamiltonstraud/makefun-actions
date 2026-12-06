@@ -1,0 +1,21 @@
+{
+  "wallet": 12676,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3991H-045BJ-0Z5SM-84JP0",
+  "submission_id": "01a24aaa-9095-76c1-9217-8d33aad84eb7",
+  "title": "Cosmic Prism",
+  "payout_wallet": "HXEuShKSua12SQNiJArE94FZ2WmKd1wcWFDU98ETZp4q",
+  "server_time": "2026-12-06T09:23:41.840Z",
+  "repo": "bundle:ed13d52c0b9cde130f36842a3b60ec32929136f7",
+  "commit": "e5deb1ff020ba3008cd33dab8a6147edde970ca0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
