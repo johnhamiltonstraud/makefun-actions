@@ -1,0 +1,21 @@
+{
+  "wallet": 13299,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VB1PN-HB623-117Y1-JR8B2",
+  "submission_id": "01a2491d-7ea2-77eb-b13b-da449cb0e3d4",
+  "title": "Marine Forge",
+  "payout_wallet": "BETES5HziLJibnCfiPSd3C7QR4azj5R123wCxGxGEtEh",
+  "server_time": "2026-12-06T02:09:59.445Z",
+  "repo": "bundle:5bc745c1313248024c6acea7c73ee255cdbc0a4c",
+  "commit": "3421de4eeb92fd4a82ce0538fcf1ebe3d6a1e3dc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
