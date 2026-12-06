@@ -1,0 +1,21 @@
+{
+  "wallet": 12958,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C544S-GCR36-HNNSD-RVN7S",
+  "submission_id": "01a24a31-1fe8-74e7-bdd6-a679524385c1",
+  "title": "Adept Plasma",
+  "payout_wallet": "8UqgfEBG8eKxqLphj383vGWYfF45zD1T4vm3r8dwsXgu",
+  "server_time": "2026-12-06T07:11:03.112Z",
+  "repo": "bundle:17f196119034cf9e9ea5adaa092b871dee51540f",
+  "commit": "38e2e270032d133608859f581f804556a80ad0b7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
