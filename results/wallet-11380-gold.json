@@ -1,0 +1,21 @@
+{
+  "wallet": 11380,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BSED6-0S72T-5XTZA-M12NT",
+  "submission_id": "01a24ba0-4cee-74e4-9f89-59eaa9449cf0",
+  "title": "Civil Forge",
+  "payout_wallet": "9HUF9UHJAYEn6ZQsU4nGNg2wXo4pNfFHCKH367MwJdeG",
+  "server_time": "2026-12-06T13:52:06.364Z",
+  "repo": "bundle:f9152d2d280e5fbaeaf5134be78ee2260bc1b7ae",
+  "commit": "6abae487f83a1ac06ab147a07be82f8db38cc3ab",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
