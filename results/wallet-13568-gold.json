@@ -1,0 +1,21 @@
+{
+  "wallet": 13568,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X3T1S-D4A1R-Q0MVS-NKQZW",
+  "submission_id": "01a2491b-d174-7103-86c0-2b0122937ff8",
+  "title": "Elegant Lattice",
+  "payout_wallet": "8xQq8M7NDQqjC2DESV9Sv99mmTQF6uGoFyhgqMzwvKKw",
+  "server_time": "2026-12-06T02:08:09.575Z",
+  "repo": "bundle:a41e463c067693bc20231622b3fb42ff8fa8ba43",
+  "commit": "b67c634002cba7a07be06f8e6fb9cefb1906e07d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
