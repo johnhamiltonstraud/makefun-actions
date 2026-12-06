@@ -1,0 +1,21 @@
+{
+  "wallet": 12936,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PMES6-T3DVP-BZJWF-QDEZ3",
+  "submission_id": "01a24a2d-6b75-76f3-aec0-956897b741e4",
+  "title": "Certain Aurora",
+  "payout_wallet": "9mHgqBD75bv1kHQAU2sAwkDJJdyFheoTkpuQ5RV3Y3je",
+  "server_time": "2026-12-06T07:07:00.310Z",
+  "repo": "bundle:da67814712a033ee720b0f0847373d1cf81dae32",
+  "commit": "c3d5aca3dbf310242dec9211336cb49f39f5c89c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
