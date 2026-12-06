@@ -1,0 +1,21 @@
+{
+  "wallet": 13401,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B1PJP-B9N55-9FHCV-PX7A1",
+  "submission_id": "01a24960-caf8-7383-92e8-5269a56d4c3d",
+  "title": "Cardinal Relay",
+  "payout_wallet": "F5Nbqz2igF1nSaCu5vqsMMYgfh1MUfj7TJspVTpHDEEt",
+  "server_time": "2026-12-06T03:23:29.902Z",
+  "repo": "bundle:8a3c41162bb771b36b594fae92abaa2b1ee1e88f",
+  "commit": "54b64b85135b8a6a542d0567f9e8f8e64a5afa42",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
