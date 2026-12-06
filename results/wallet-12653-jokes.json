@@ -1,0 +1,21 @@
+{
+  "wallet": 12653,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EAKPH-HXXJN-FTDV3-VDYFT",
+  "submission_id": "01a24ab6-9a9c-713d-b10d-df4a42a3a9fa",
+  "title": "Bold Pendulum",
+  "payout_wallet": "4d9U1fwstGD5nXxVYisRhDXAFtZ2hMg1NRhP1j4V7snE",
+  "server_time": "2026-12-06T09:36:50.759Z",
+  "repo": "bundle:35194731ca96c1480c8196b48eef33f7eba9d801",
+  "commit": "638d21944acb6a95e0c6eac37a4001319cc22288",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
