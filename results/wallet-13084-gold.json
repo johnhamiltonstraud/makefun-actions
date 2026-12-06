@@ -1,0 +1,21 @@
+{
+  "wallet": 13084,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S9ACM-KKD1T-M2S66-T821J",
+  "submission_id": "01a24a1e-8304-743a-a851-199d18cb6dbc",
+  "title": "Limber Nexus",
+  "payout_wallet": "9dFZ6jT2ufAuWNxGijWeW9ARtxcno97DjfxbBBvv9hgw",
+  "server_time": "2026-12-06T06:50:43.319Z",
+  "repo": "bundle:c5ed406c39fb47fa840a3647806770049f6e71e0",
+  "commit": "be6ffaa2cbea2de7e9fda99c8ae03721e64ced9e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
