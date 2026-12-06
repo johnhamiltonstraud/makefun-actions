@@ -1,0 +1,21 @@
+{
+  "wallet": 11306,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-653SA-DYC18-850SQ-GPBR7",
+  "submission_id": "01a24bc3-508e-742e-b77b-1b5da634ace7",
+  "title": "Mindful Orbit",
+  "payout_wallet": "F5RXVH7859enfeYtgnZ6mwca37tXuQhFByt6XL7GNpr6",
+  "server_time": "2026-12-06T14:30:21.062Z",
+  "repo": "bundle:32c7336b1b2f23fba438e25dbc3553590596ef5e",
+  "commit": "3a059ccc144f198dd01d0a9ffd45960a620ae73c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
