@@ -1,0 +1,21 @@
+{
+  "wallet": 13005,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D03ZT-C7AHW-CM3SX-84PS2",
+  "submission_id": "01a24a11-7b92-7453-9e8a-38bee3260d66",
+  "title": "Exact Gauge",
+  "payout_wallet": "HvHkU937hF66xJD5KVFFrU3SCJ3LG3PbKDn8LPdaXb6b",
+  "server_time": "2026-12-06T06:36:29.449Z",
+  "repo": "bundle:f3b9b4c731c85494e8b6fcbbe9bdbca0f02635fd",
+  "commit": "1f786f0a2d2e2be0f9310630c00ba22c0cc8360b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
