@@ -1,0 +1,21 @@
+{
+  "wallet": 13332,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S7H7N-R3S66-9ER4Q-YK6EA",
+  "submission_id": "01a24984-9a8c-7459-8ae1-76dcdd972fcb",
+  "title": "Placid Lantern",
+  "payout_wallet": "6dd3x5TWF2CbJrBiAdY3kMpvmoygyKeRuu9juQJ8yxWb",
+  "server_time": "2026-12-06T04:02:36.801Z",
+  "repo": "bundle:a8f05494e3790c5f60d94e49a536f3c425b3c711",
+  "commit": "201cb0959a9fc12bce6b76ce58a5638d388e7b4a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
