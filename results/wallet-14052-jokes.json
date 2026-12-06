@@ -1,0 +1,21 @@
+{
+  "wallet": 14052,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KPJ9R-WJEAY-7CV60-8N5VC",
+  "submission_id": "01a248a9-435a-720b-b49d-b2e41fddc21c",
+  "title": "Fresh Signal",
+  "payout_wallet": "9kxKnvVGjEwVNZbCwJmKYDyDzjLNKSBaNGuMZRTGAyfD",
+  "server_time": "2026-12-06T00:03:02.079Z",
+  "repo": "bundle:fe0f7817804b0266a1df407bc9cd1c379f669dab",
+  "commit": "c1d8ac4bd168df7941a7369077ecd81e77689ea0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
