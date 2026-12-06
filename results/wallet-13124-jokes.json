@@ -1,0 +1,21 @@
+{
+  "wallet": 13124,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5W1G5-VR21S-AR14F-5WN4N",
+  "submission_id": "01a2497a-2d5a-7586-b376-240e2931d378",
+  "title": "Bold Ember",
+  "payout_wallet": "FPZPaexJvspuXV4iXnjSqi9S4gfiZ9JScTXiTKmyc8na",
+  "server_time": "2026-12-06T03:51:13.296Z",
+  "repo": "bundle:d4afcfd6042bad4f77d950cb11c885706ebb7f83",
+  "commit": "ebd87e3b369d8f0167c3cd90a3834042ca29b32c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
