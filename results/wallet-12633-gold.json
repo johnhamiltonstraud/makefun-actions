@@ -1,0 +1,21 @@
+{
+  "wallet": 12633,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KPCPG-A3D8B-3FVMM-3204G",
+  "submission_id": "01a24ab6-b62f-7338-84c9-9b1e741ce1e8",
+  "title": "Poised Atlas",
+  "payout_wallet": "B1VkuqyU5CjdHAJMfMHeFN2XqAy4JwjFtWjDFkwpR2EE",
+  "server_time": "2026-12-06T09:36:57.895Z",
+  "repo": "bundle:a5fb0c844c63e126671ffe3015fb05b6413f0f59",
+  "commit": "2fe03d2d108e96a920f0bb5e3609a54eebbb77f8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
