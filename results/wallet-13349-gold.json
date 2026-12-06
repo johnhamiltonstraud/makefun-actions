@@ -1,0 +1,21 @@
+{
+  "wallet": 13349,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7MYGF-W0C17-N69N6-70ADN",
+  "submission_id": "01a24979-e55c-745f-947d-ee260cd61009",
+  "title": "Austere Cipher",
+  "payout_wallet": "CT1CeSq8QqnHZiGPV4nYw6EJgJLpViZ3mR9JudUf8Ytu",
+  "server_time": "2026-12-06T03:50:55.058Z",
+  "repo": "bundle:485960861b2a546fc286d36044b1a8b65ebc72b2",
+  "commit": "498f952087be8f2e2491e33e2e471f110e6f541a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
