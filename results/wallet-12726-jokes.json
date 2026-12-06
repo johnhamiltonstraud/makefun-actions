@@ -1,0 +1,21 @@
+{
+  "wallet": 12726,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PS3CV-ZEK6R-PA50X-RMGT6",
+  "submission_id": "01a24a88-8d50-7016-8aa2-f5a2ea6dd238",
+  "title": "Marine Magnet",
+  "payout_wallet": "9iBtVQ6s9Ws941SnJeQLi2q7XzupCJwS3w7v7otvutZK",
+  "server_time": "2026-12-06T08:46:32.777Z",
+  "repo": "bundle:c17737de088d4e7628f6abb4e9b03a8c25566d86",
+  "commit": "aa4931bb5a3373a8b3a7742c92635cec13ac48db",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
