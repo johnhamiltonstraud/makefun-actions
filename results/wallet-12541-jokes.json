@@ -1,0 +1,21 @@
+{
+  "wallet": 12541,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HKKB0-BYDY3-TN5BA-A9GR5",
+  "submission_id": "01a24b0c-c323-732d-b0fc-a574928aebc2",
+  "title": "Fair Proton",
+  "payout_wallet": "FMEeF8BDuyPXnqgVx7rEinh1WPivrQaSdBj8aNR789Xk",
+  "server_time": "2026-12-06T11:10:57.309Z",
+  "repo": "bundle:ae015d94cecb90e272d255a41c7d1742d5571635",
+  "commit": "dcacca3977449fe5206057894bd86042aaf775c1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
