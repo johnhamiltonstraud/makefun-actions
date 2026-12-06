@@ -2,10 +2,20 @@
   "wallet": 13609,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13609-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T12:41:01Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SFKMS-KRACE-CBW4G-M78RE",
+  "submission_id": "01a24b65-28ce-7055-9903-429ba8ed942e",
+  "title": "Mindful Prism",
+  "payout_wallet": "CJfWg3dq5WVQRinjUzi7HFYng1rNqKJ8jeDDQWgKR7No",
+  "server_time": "2026-12-06T12:47:30.505Z",
+  "repo": "bundle:fd8261762ed439970a2f9addc3172a494323558c",
+  "commit": "580b17f143ed3cdb3c8226106284bb5c56d9e720",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
