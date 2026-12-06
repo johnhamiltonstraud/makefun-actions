@@ -2,10 +2,20 @@
   "wallet": 13142,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13142-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T03:34:53Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2KTTJ-BRMD6-1W5P9-0ZK67",
+  "submission_id": "01a2496e-7364-714e-9e77-754221d9bbb8",
+  "title": "Neutral Codex",
+  "payout_wallet": "53j6XchxXL6z1H11c6SRh1Y7ZJZVDdLGqYRgrjLVs4r7",
+  "server_time": "2026-12-06T03:38:24.830Z",
+  "repo": "bundle:a8ea70e62c77a950d90bcc585997b3a0e70936a8",
+  "commit": "174af4150929625412134b97829ba228c3cf7c2e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
