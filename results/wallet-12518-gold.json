@@ -1,0 +1,21 @@
+{
+  "wallet": 12518,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MNN55-K1V2C-8HT71-YYX8Y",
+  "submission_id": "01a24b1b-b105-75af-8d8f-e6e6076923d4",
+  "title": "Bold Pendulum",
+  "payout_wallet": "CAxairWXAYskyQA3uVjhczofCzdRSzSHGVDFMJH9j2wo",
+  "server_time": "2026-12-06T11:27:15.705Z",
+  "repo": "bundle:74deb16d64b2e07f4992248fba52db4d00a1c2e9",
+  "commit": "ca156def036344445a15727ff7b02a36ccdbc205",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
