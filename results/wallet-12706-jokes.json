@@ -1,0 +1,21 @@
+{
+  "wallet": 12706,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9SZPQ-1CZQX-3X9T2-Q0FVE",
+  "submission_id": "01a24a9a-966d-7279-b12b-930dc8f56e9f",
+  "title": "Cosmic Ember",
+  "payout_wallet": "6GQVvFEK2pDcsJTSbKMG6BfXqRxfnKqA7YZP89DTE9wd",
+  "server_time": "2026-12-06T09:06:14.757Z",
+  "repo": "bundle:82784926b89b4f049e9c2af9414b60fe8c71a171",
+  "commit": "702b742049473c165bc3572d739e7cf4dcc63324",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
