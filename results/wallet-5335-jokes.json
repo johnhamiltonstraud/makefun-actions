@@ -1,0 +1,21 @@
+{
+  "wallet": 5335,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4QG8J-N4QE2-669HG-M9487",
+  "submission_id": "01a24bbf-7e90-71d0-9dab-bec70910a2ff",
+  "title": "Precise Delta",
+  "payout_wallet": "74pX3AEKPymwVDZMuPDJ8zrRVJvBNUHYUSCazfdy1kCC",
+  "server_time": "2026-12-06T14:26:10.689Z",
+  "repo": "bundle:5560f812cde9d7a97b14faeb4577d6bf0ad0ab74",
+  "commit": "69a567426bbbebb55ffc3b7035b3f486e73868e7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
