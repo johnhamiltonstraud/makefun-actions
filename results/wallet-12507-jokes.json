@@ -1,0 +1,21 @@
+{
+  "wallet": 12507,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9Z9D6-JBDBM-BWBBF-6BV89",
+  "submission_id": "01a24bc7-68cb-740b-a310-9f2647a9e40a",
+  "title": "Constant Sphere",
+  "payout_wallet": "FgSGZHaBpZuQPbCp7ds2MvmtCDwarxCbANuPYxPyxwEn",
+  "server_time": "2026-12-06T14:34:49.411Z",
+  "repo": "bundle:374a4ca4722b00d5778d9f1227b29075f96da460",
+  "commit": "f40889289d1c68d6007a7c93b02b18b7edaf8b5c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
