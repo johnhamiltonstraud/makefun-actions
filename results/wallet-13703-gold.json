@@ -1,0 +1,21 @@
+{
+  "wallet": 13703,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D9J28-Z1KZN-AG49H-GEGHN",
+  "submission_id": "01a248f3-eb2e-77cf-847a-6d5ea2e142ac",
+  "title": "Oceanic Delta",
+  "payout_wallet": "2DjywFyK1iuw5BR4sAm11gVqKXVZFMaXopf3BuoLY9GD",
+  "server_time": "2026-12-06T01:24:34.718Z",
+  "repo": "bundle:11907a2f7a2d79e17a24f0a5cc3ff7f124de930e",
+  "commit": "b51940c69cfbe0192c05c6c4c4b4c0f54d24bbc3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
