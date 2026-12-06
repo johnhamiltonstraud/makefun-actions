@@ -1,0 +1,21 @@
+{
+  "wallet": 12668,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QF2RW-D9C5Y-H1SS8-4TZKR",
+  "submission_id": "01a24aac-f0eb-72be-a849-b7341010f47c",
+  "title": "Limber Mosaic",
+  "payout_wallet": "C2GLCrYs4EBLZTMu7yyoRd5JT4TVhajHZ3fSUAUMNggW",
+  "server_time": "2026-12-06T09:26:17.572Z",
+  "repo": "bundle:050ce44b25045ce2357774739d09e8630c8085f3",
+  "commit": "ad0f530f619f9579613df61f31201a144e35e425",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
