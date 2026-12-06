@@ -1,0 +1,21 @@
+{
+  "wallet": 8564,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GSHD4-9XDB2-QN43D-V2BD2",
+  "submission_id": "01a24bc9-bf2d-7163-9711-f706ea3ef3a8",
+  "title": "Prime Apex",
+  "payout_wallet": "EJaZnHg7vt4iad6RqQv9oXLypDAJKNN7an444JcyCtyW",
+  "server_time": "2026-12-06T14:37:22.591Z",
+  "repo": "bundle:ffaf27e652e5a11a5e19479e44ec0130ca480c48",
+  "commit": "78f7aba579ac2121fafe30252e3508b52f8684ef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
