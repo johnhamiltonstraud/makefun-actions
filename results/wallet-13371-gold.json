@@ -1,0 +1,21 @@
+{
+  "wallet": 13371,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S3VTF-1ZB71-69HMV-18CCM",
+  "submission_id": "01a2496f-8fb1-72e7-b731-68ec6be9fd51",
+  "title": "Patient Radius",
+  "payout_wallet": "Auy1e3jwbDAE1yjMvn7FuvwYU6b7CiB5EquikKMqBYCS",
+  "server_time": "2026-12-06T03:39:37.771Z",
+  "repo": "bundle:00f1c562fa9c20c1b942cce17e567bbd844e9331",
+  "commit": "f74bf08c1f8f927bc33152700b6731653ab5e139",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
