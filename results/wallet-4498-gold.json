@@ -1,0 +1,21 @@
+{
+  "wallet": 4498,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7V7PE-DF6FD-EBTGG-FR6Z7",
+  "submission_id": "01a24b38-ff45-7320-b83d-9111a26735e8",
+  "title": "Cardinal Foundry",
+  "payout_wallet": "31cpGZkmCddL4uQSmbAT4a49Hco7zFidqqLWgaFBFNjY",
+  "server_time": "2026-12-06T11:59:16.285Z",
+  "repo": "bundle:e887180064fe186e4ed922c22bed9d0b5644ff33",
+  "commit": "d535b4a2119592fc5b6c073b865dcfd005da0634",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
