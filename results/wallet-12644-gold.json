@@ -1,0 +1,21 @@
+{
+  "wallet": 12644,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EK9GS-NQFCA-09EC5-0N9JF",
+  "submission_id": "01a24ab6-8012-7547-9d21-1d37ddbf3b3c",
+  "title": "Hale Horizon",
+  "payout_wallet": "9TY9dEKfRbk9nX2h8Ureai44UE4YEGCn8jr1JpakavRG",
+  "server_time": "2026-12-06T09:36:44.043Z",
+  "repo": "bundle:bd8859922e99784d4003e933fd5e83ae7f71aada",
+  "commit": "42b9dd171b6e46daca067851ae4d601c550da942",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
