@@ -1,0 +1,21 @@
+{
+  "wallet": 13904,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XD7B7-HSVXM-7E8W7-DR7J5",
+  "submission_id": "01a248b1-25da-76dc-b3ff-96226ed69490",
+  "title": "Fresh Delta",
+  "payout_wallet": "7JGAPVDvkEwNFC5x3pBHjGTbnUnsVJL8RV2g8yJCJmkR",
+  "server_time": "2026-12-06T00:11:38.832Z",
+  "repo": "bundle:984783a3508a0c793666e10734a76fa08d95ec83",
+  "commit": "87568f935f5be51fa189c1a3eb56777cd2346083",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
