@@ -1,0 +1,21 @@
+{
+  "wallet": 8488,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H34TQ-29QXG-GJG1P-FH8KS",
+  "submission_id": "01a24bf6-2456-706f-b1f9-84c77f13821d",
+  "title": "Cardinal Pulse",
+  "payout_wallet": "G1ENYj1sTo45gwEAHdP4xSJPP35XMzB9m35joReLM4hM",
+  "server_time": "2026-12-06T15:25:51.905Z",
+  "repo": "bundle:585fb97db7d06d156ff7462610bc0bd42ddc4b3e",
+  "commit": "5ba23efc272ffca4c05fd82df1c8c6948bc62108",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
