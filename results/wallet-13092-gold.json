@@ -1,0 +1,21 @@
+{
+  "wallet": 13092,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GPK1W-1M4ZD-C45K1-NN1F1",
+  "submission_id": "01a24a33-7670-7165-8fa5-159a5d643d6f",
+  "title": "Merry Lantern",
+  "payout_wallet": "E69VHRHBeWQcVKb2Wc6KUXLgTUtzbu94oKPZp3c6xRgL",
+  "server_time": "2026-12-06T07:13:36.114Z",
+  "repo": "bundle:733e6e5d930b2d15fbbfae0829e68b1a56ef3fe5",
+  "commit": "dff1401e8f55a0fefa22be8a345e96a76b6dbb55",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
