@@ -1,0 +1,21 @@
+{
+  "wallet": 12661,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GVG0D-J3W2E-3RD2T-PHA4F",
+  "submission_id": "01a24ab2-2185-769f-bcaa-5f6658de1ddc",
+  "title": "Mild Prism",
+  "payout_wallet": "4gqY3HfG6Er8MDn4UvUHC4uayNucHvYQGU5NvQf1zKZg",
+  "server_time": "2026-12-06T09:31:57.689Z",
+  "repo": "bundle:5f543c7d38edc629dc05e5598448c1337740bfc2",
+  "commit": "2f358154234caf1b7412c8fa3f6abd22f1a5c9b8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
