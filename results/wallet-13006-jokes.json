@@ -1,0 +1,21 @@
+{
+  "wallet": 13006,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SN5K0-XFXEF-ME3D9-49467",
+  "submission_id": "01a24a0f-d827-7024-81c2-eb3f734eaa9c",
+  "title": "Cogent Pendulum",
+  "payout_wallet": "L3TmtYgDUT5L1u63K8TYc43fepKUZqzamGQaDWHr8S9",
+  "server_time": "2026-12-06T06:34:42.075Z",
+  "repo": "bundle:a9f1143b498f9b0cd4532b8b06855bee62793e09",
+  "commit": "e0e7990c54bd5011fbb6eae1d70d04d24793f5da",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
