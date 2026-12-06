@@ -1,0 +1,21 @@
+{
+  "wallet": 12790,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6C54E-5P6JP-G017A-GJN62",
+  "submission_id": "01a24aed-1fea-7551-8b5e-6e42a25dea57",
+  "title": "Mindful Galaxy",
+  "payout_wallet": "4mYMaNPr3eyC1z9e4LeGQZzhkLSciMYohR7CDH1p4K49",
+  "server_time": "2026-12-06T10:36:23.894Z",
+  "repo": "bundle:a4eb279bcf56a82ae02af5362fe1385102dc10af",
+  "commit": "3e87d371ee4f5fe052c37faf08f77ba1fa7f9873",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
