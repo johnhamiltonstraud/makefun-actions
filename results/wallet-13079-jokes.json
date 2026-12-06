@@ -2,10 +2,20 @@
   "wallet": 13079,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:20:01Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CV6B5-9SQPA-4967E-FHF63",
+  "submission_id": "01a249c9-f184-767e-b83e-a7c64163c945",
+  "title": "Oceanic Cipher",
+  "payout_wallet": "FmLeDNDniXVURPxQrxbaXDi4wmt6r54UeQ6dYmzm72iq",
+  "server_time": "2026-12-06T05:18:21.048Z",
+  "repo": "bundle:15ed8736c8eb78d8893b0b5efbec7cc5b60e5913",
+  "commit": "d1dc17fc803b1f382ef3631851ddeab92297eb78",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
