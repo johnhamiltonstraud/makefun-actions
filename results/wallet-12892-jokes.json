@@ -1,0 +1,21 @@
+{
+  "wallet": 12892,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T7C0D-MN0M4-95Y2W-EKXW7",
+  "submission_id": "01a24bde-2619-75b0-a360-e442016abab5",
+  "title": "Cardinal Vector",
+  "payout_wallet": "3Phw4pXsESoyPHd4TqLCkGR65oXEmjmDB55MVepSqfkv",
+  "server_time": "2026-12-06T14:59:39.661Z",
+  "repo": "bundle:0e7b65da545c9cbf1c2c31c57a8fc78fc5352d81",
+  "commit": "e1875658754105536096b01fb0bbe9c0dc7b0bae",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
