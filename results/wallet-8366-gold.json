@@ -1,0 +1,21 @@
+{
+  "wallet": 8366,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VBBSP-80GJ9-8E3SD-7R17Z",
+  "submission_id": "01a24bde-886a-739e-b2e1-efb8e0d03e29",
+  "title": "Graceful Quadrant",
+  "payout_wallet": "EeiuHwfzXLA9N3VqfYXsz6csL5MmT24g4HWV6jsceDnW",
+  "server_time": "2026-12-06T15:00:04.825Z",
+  "repo": "bundle:fc3ec4a0673dc031805afbe0c60c1fec6d578949",
+  "commit": "ea10cd55ce5a24859fad842590723b320c4302d5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
