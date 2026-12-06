@@ -1,0 +1,21 @@
+{
+  "wallet": 12869,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K3F3N-XZPKP-XG8HM-SRNZ2",
+  "submission_id": "01a24ac1-7467-7659-bbe3-c57418ec8da3",
+  "title": "Novel Nova",
+  "payout_wallet": "8ox5i1LHmDuFuSyZarZzmPJVN4rjX8SjvPAt5B87pRVo",
+  "server_time": "2026-12-06T09:48:41.953Z",
+  "repo": "bundle:fd9d93e5c19981b4ba90c783643613178980266b",
+  "commit": "aea4c2a87e8dbd5616f9e4bcb639baaf2c285a12",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
