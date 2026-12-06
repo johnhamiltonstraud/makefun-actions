@@ -1,0 +1,21 @@
+{
+  "wallet": 12854,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HD72H-WNE05-ESKBM-AXJN4",
+  "submission_id": "01a24a56-b8be-7345-bbcf-e99852475a78",
+  "title": "Frank Eclipse",
+  "payout_wallet": "1GgMCJ9UyKPr1vYhvsiXGDb1hsCLfaChzngMmNQDm7j",
+  "server_time": "2026-12-06T07:52:07.081Z",
+  "repo": "bundle:45d37fc3a84f544b612786fb8f5571084a5d7423",
+  "commit": "2c3b79a3fb824baefb8dd882211ebfeaf8057a1c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
