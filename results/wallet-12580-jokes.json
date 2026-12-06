@@ -1,0 +1,21 @@
+{
+  "wallet": 12580,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WMFQM-CMFQK-Z3M33-KBM24",
+  "submission_id": "01a24ae1-ebe2-71f2-8dab-ea3f68e11ee0",
+  "title": "Onward Proton",
+  "payout_wallet": "CMVuFnDN6no9wkXCYHcdv865Gs5ST78NjtAFxXWLgrVz",
+  "server_time": "2026-12-06T10:24:09.649Z",
+  "repo": "bundle:e6d906142a522582af2b1263186fc049a5a5e182",
+  "commit": "b37f93e52e7bdb54391ef7fd3b61bb8f8b02cc10",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
