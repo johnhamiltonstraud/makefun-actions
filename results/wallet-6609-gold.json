@@ -1,0 +1,21 @@
+{
+  "wallet": 6609,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XS2DS-CKE3Q-PGW8E-W3V4A",
+  "submission_id": "01a24afd-6e01-76f6-8416-61c25a6b5f9f",
+  "title": "Placid Codex",
+  "payout_wallet": "4NmvAa642L7fBMd7y3WLnCL7XzkZZFQjHmz4Lfg4UcUu",
+  "server_time": "2026-12-06T10:54:12.474Z",
+  "repo": "bundle:1b38e88fac570e97d2c98642db6f7fa8d0dd4902",
+  "commit": "ee4fc1bb5e565feb556cf402b0cc3d7a6873aef7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
