@@ -1,0 +1,21 @@
+{
+  "wallet": 5406,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5RCZ5-YPRJX-1RG8A-SA2B6",
+  "submission_id": "01a24bf5-eab3-7708-902c-237b3b5b3f5c",
+  "title": "Graceful Plasma",
+  "payout_wallet": "3wYDNVN1VAvZ4jHTg1wQDAKPskcMgAWXKip2erPkhucX",
+  "server_time": "2026-12-06T15:25:37.319Z",
+  "repo": "bundle:203b481b726fad8d5b9dff29b93e050c9d797488",
+  "commit": "62ab0fbf85e41d4b44480a78747d5294d331bbe9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
