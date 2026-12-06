@@ -2,10 +2,20 @@
   "wallet": 13159,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13159-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T03:20:59Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q3CJ1-0DGJE-1DJB6-TE2F6",
+  "submission_id": "01a24962-e6c8-76fd-baac-991ed6a15129",
+  "title": "Adept Oscillator",
+  "payout_wallet": "B34UaX3QooV9AT1yGYQXyFfDB8SCbUNvDfDKXuaFBajJ",
+  "server_time": "2026-12-06T03:25:48.079Z",
+  "repo": "bundle:89f6da6cb7ca03487812ddf7f09a8ae6cdbcd11b",
+  "commit": "7e7fed4c417e0b8b9038e46cc0752769237105cb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
