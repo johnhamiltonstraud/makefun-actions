@@ -1,0 +1,21 @@
+{
+  "wallet": 12570,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MWHD8-432W7-9MWDP-DBM7Z",
+  "submission_id": "01a24af0-20ea-77f8-8d29-639766ae44f2",
+  "title": "Agile Echo",
+  "payout_wallet": "9WBp8AGTK9RrsrLSAyAx437eeqgt5qC1f43n6p9YHw63",
+  "server_time": "2026-12-06T10:39:40.757Z",
+  "repo": "bundle:9b5af304189a738bd13c2fd45377caf4c4d4e5aa",
+  "commit": "ad34a74df3500e50e54cfa6e767a0f3d0d75d9a8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
