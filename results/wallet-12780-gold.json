@@ -1,0 +1,21 @@
+{
+  "wallet": 12780,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WMVMW-HNBWZ-1QFTC-5DR7Y",
+  "submission_id": "01a24a69-7a91-7111-b2f8-d0239ddfe1a9",
+  "title": "Mindful Pixel",
+  "payout_wallet": "7hzf4REaM2xkaZhJz1JgHFd7F3KYRcAdGue56r7VLpkM",
+  "server_time": "2026-12-06T08:12:36.359Z",
+  "repo": "bundle:55515c003ce74ef2d149ce3195d54f6a428b9f7b",
+  "commit": "25607910e57c57e8917ae736b16dee18c407b1f0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
