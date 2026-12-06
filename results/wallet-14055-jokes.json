@@ -1,0 +1,21 @@
+{
+  "wallet": 14055,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D6FQV-D660K-7Y1KS-4GJ05",
+  "submission_id": "01a248a9-0b56-7144-9d65-fe21aed1ed98",
+  "title": "Onward Lever",
+  "payout_wallet": "z1chCDRiYLQhf1qtw6ssSeLZWDsSTjY7L9X6M3kgpde",
+  "server_time": "2026-12-06T00:02:47.756Z",
+  "repo": "bundle:a1bbfa28301b9630aebde7232efd4a9816df4627",
+  "commit": "a19b8506d9bf7d1a1eba2cf65a141321d7ff4dd9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
