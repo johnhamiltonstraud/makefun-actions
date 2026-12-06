@@ -1,0 +1,21 @@
+{
+  "wallet": 13003,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9P212-4KKKW-TDZPF-1ZGEP",
+  "submission_id": "01a24a10-731f-73bd-be9b-f016e6b6817d",
+  "title": "Exact Matrix",
+  "payout_wallet": "GU1STskt5px9NFfvKdgb9fD6HLTQTWWS5H7ySHv1N3tA",
+  "server_time": "2026-12-06T06:35:21.748Z",
+  "repo": "bundle:4893d1ccade23ae8ee17c24ea784ad49ed46c1ff",
+  "commit": "97fdb545875cc0dd8a4ec4cb766266bb5b2e7b60",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
