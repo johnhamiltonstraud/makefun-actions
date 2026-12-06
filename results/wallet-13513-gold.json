@@ -1,0 +1,21 @@
+{
+  "wallet": 13513,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HZFV4-3E784-AGKM4-7A8DS",
+  "submission_id": "01a2493d-04b4-7275-b1a2-339017c5e5aa",
+  "title": "Limber Nova",
+  "payout_wallet": "CGTKS74Cy4TWGDRW1PCzypVfpLcjTrDA7g5yEh9qoxrB",
+  "server_time": "2026-12-06T02:44:25.385Z",
+  "repo": "bundle:85938811f9aab3fedb66c4df853faa1cd3a9ebd1",
+  "commit": "0499d2c1c70f24bd401d7fafc77b19f2ecc85a58",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
