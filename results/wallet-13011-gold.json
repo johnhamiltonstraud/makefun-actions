@@ -1,0 +1,21 @@
+{
+  "wallet": 13011,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-42V1Y-HGYDS-GYPYV-NYZKT",
+  "submission_id": "01a24a85-dfa3-7167-b9a2-7e8aab9fa9a6",
+  "title": "Bold Lantern",
+  "payout_wallet": "H6UN6a1EXNp7Y8iPSL7gNr8nx4XcjFDDytsYbvbzNXWK",
+  "server_time": "2026-12-06T08:43:37.244Z",
+  "repo": "bundle:182141672f9b2cb05f1d4df8169368f442c2230a",
+  "commit": "d3315d6d49b755ea21b188a0c8cfc4251f117de5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
