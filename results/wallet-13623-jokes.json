@@ -1,0 +1,21 @@
+{
+  "wallet": 13623,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6HPG1-B0KXK-P0DSC-9ZWAX",
+  "submission_id": "01a24bdd-002c-7130-ab7a-9bc46f077e38",
+  "title": "Immense Horizon",
+  "payout_wallet": "6xQiCYVpnWgwMDytzaj1aYs6hXQrBEd85NZNT7RooFh1",
+  "server_time": "2026-12-06T14:58:24.229Z",
+  "repo": "bundle:f869b110c3cf172e93784f7515cfe40552b9a96f",
+  "commit": "f86aa103430e8c9d55cfc3fe20b25202cb6524ba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
