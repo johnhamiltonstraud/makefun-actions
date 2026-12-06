@@ -1,0 +1,21 @@
+{
+  "wallet": 12562,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q6RFP-67HQR-HPBN8-RH6CV",
+  "submission_id": "01a24af7-9303-703d-9c5c-9c5b284c6b12",
+  "title": "Cosmic Nova",
+  "payout_wallet": "9BhoMDUY2KKjqPBpyfK7T9T4UQLaicWK7B3ft3y5bJx4",
+  "server_time": "2026-12-06T10:47:48.727Z",
+  "repo": "bundle:069c149d9b6d584ff006bcf517053a52cb95b4a1",
+  "commit": "0bb28b61b136b59c029c788758611ba4e3f930f4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
