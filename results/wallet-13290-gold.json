@@ -1,0 +1,21 @@
+{
+  "wallet": 13290,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WGETV-B7XBC-BGBC4-QPB0J",
+  "submission_id": "01a249e3-c6d7-7394-800a-bd9582f450ee",
+  "title": "Blithe Atlas",
+  "payout_wallet": "8VxzuhcpPtAfmMCNPG6Bsrpt6Qk8qNgdHGqn8sQDrBkW",
+  "server_time": "2026-12-06T05:46:34.066Z",
+  "repo": "bundle:c4e129857d855b5e5096ccae3f84b78107ad986a",
+  "commit": "b1f552f0fc3eedf267d31ea744b490e40b441aef",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
