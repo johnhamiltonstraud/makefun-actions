@@ -1,0 +1,21 @@
+{
+  "wallet": 12578,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A5GWK-Z6HBC-5DV36-YD314",
+  "submission_id": "01a24aeb-36cb-770d-872e-0be65c0b30f7",
+  "title": "Hopeful Galaxy",
+  "payout_wallet": "9MAiU6671PwoYTko8kik6q5LCqW4mnHbMqNubqwNEyWC",
+  "server_time": "2026-12-06T10:34:18.689Z",
+  "repo": "bundle:a6d3d2e8e3fe9cad034aa625512f1c5fa27f30ed",
+  "commit": "3a2ae3b0d2fbf9bebaaaade5cb6d1332c32eb540",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
