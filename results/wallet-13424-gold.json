@@ -1,0 +1,21 @@
+{
+  "wallet": 13424,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SPM5V-YBS2K-EGKNJ-0S4YN",
+  "submission_id": "01a24949-dfd7-7732-876f-8e3f35d57f0c",
+  "title": "Grand Delta",
+  "payout_wallet": "4ywxNfN5Z3bnnSmabgwhB3G3bR4A2K4KuXa7iVKagPwD",
+  "server_time": "2026-12-06T02:58:27.919Z",
+  "repo": "bundle:7c8fdb19155fc8c158a7750d21b31a5d3e973e2f",
+  "commit": "0e6f2b535a7cbd72c2aa4fcf7913f4ccb3c8ebed",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
