@@ -1,0 +1,21 @@
+{
+  "wallet": 12801,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XY5PJ-4J51Z-JBE9Q-KGFJJ",
+  "submission_id": "01a24a69-4387-7199-a183-d798c820baee",
+  "title": "Marine Cipher",
+  "payout_wallet": "Chaer3mmXAJR7yJ7T7YaXwnYnNJHRBv5P8Yu23sMS9hB",
+  "server_time": "2026-12-06T08:12:22.273Z",
+  "repo": "bundle:c9ae263c4114cf85034136ed9bb64943882df46f",
+  "commit": "0831023b4c19c14e5d986a85621542cf28a90f16",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
