@@ -1,0 +1,21 @@
+{
+  "wallet": 8493,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V0Y76-GP5HF-BGNNS-CJ575",
+  "submission_id": "01a24bfe-7d31-771a-9c62-8c9d0c609c15",
+  "title": "Level Ember",
+  "payout_wallet": "BQiuwYLk3f6bqf5oi6jMrvutN4CW4bUuxCUuhvxCpKYy",
+  "server_time": "2026-12-06T15:34:59.113Z",
+  "repo": "bundle:24b0e719492e9df3ae6bca94afc0bd64cb0bfc69",
+  "commit": "c5bcffbdb0834a98cf1eb8caaa6f9e3f1196281d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
