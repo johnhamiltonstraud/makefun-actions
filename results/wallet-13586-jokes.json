@@ -1,0 +1,21 @@
+{
+  "wallet": 13586,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YEB3P-R9TVY-GM3C4-DV10R",
+  "submission_id": "01a24c11-be04-7503-a091-89412e7d29d5",
+  "title": "Neat Gauge",
+  "payout_wallet": "9TFgNkoY7zhDULs3iH4DFunezDa6B6JhTZVpSpLHJZcX",
+  "server_time": "2026-12-06T15:56:00.892Z",
+  "repo": "bundle:8f1049d65397443a1515aa39a8b50140fa700b7c",
+  "commit": "621f34424b0a470a20bec3b668bd4953d22433b0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
