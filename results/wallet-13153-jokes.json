@@ -1,0 +1,21 @@
+{
+  "wallet": 13153,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H02BM-H1KNM-JWD71-RGF3C",
+  "submission_id": "01a2495e-ed12-71ae-82cd-7a861a29c64e",
+  "title": "Bold Zenith",
+  "payout_wallet": "EurFT7y5UVmVy3tkesnuzTB8NXXNugzTyzJAwN4DFco1",
+  "server_time": "2026-12-06T03:21:27.560Z",
+  "repo": "bundle:091450e99c4db49177c2390cccfb9b3aa3ba5bd4",
+  "commit": "aa9cfdfff198f79de56e4a7a5a71149dd77c5616",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
