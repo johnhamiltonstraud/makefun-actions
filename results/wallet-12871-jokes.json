@@ -1,0 +1,21 @@
+{
+  "wallet": 12871,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GASR3-W0RZV-V4RNG-3NXD4",
+  "submission_id": "01a24a4a-196d-71d4-8eda-e815c144ec0b",
+  "title": "Fleet Lemma",
+  "payout_wallet": "BDrXWqgd46FygQPhMyNYWda1m5vGYgyiCD1TMsUeEwgL",
+  "server_time": "2026-12-06T07:38:19.861Z",
+  "repo": "bundle:1003810270f7b83249c123655e4a00007c3c8277",
+  "commit": "cc08482f80f40a46999e44f82dac07a41b0a08cc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
