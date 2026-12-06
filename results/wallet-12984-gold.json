@@ -2,10 +2,20 @@
   "wallet": 12984,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12984.json not in archive",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:48:06Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZYHS2-N0326-PTG9W-5CCEV",
+  "submission_id": "01a24a24-d3f4-7126-9b36-afce51d9d0d5",
+  "title": "Clear Helix",
+  "payout_wallet": "5mcrsVoKpBNiigCpwK1wXbwtSSeAetUPvd7PgGh7FxFB",
+  "server_time": "2026-12-06T06:57:37.252Z",
+  "repo": "bundle:1a3819917fd0d1e43a92dc23b203b7a2ff3424b2",
+  "commit": "335750cb5831233c88430b5351e9a22e7653ac0e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
