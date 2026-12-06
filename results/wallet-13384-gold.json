@@ -1,0 +1,21 @@
+{
+  "wallet": 13384,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EXP7E-NA7DT-0DGQA-SEWZW",
+  "submission_id": "01a2496b-72aa-759c-a979-6bfe6e5b055b",
+  "title": "Azure Cipher",
+  "payout_wallet": "6Lxe1M7cMRvKser2kS4iaFVzfeBpHqGFdqcg9LqWdPsV",
+  "server_time": "2026-12-06T03:35:08.178Z",
+  "repo": "bundle:96600245c55865ee7bb7ba782d85b6141289a7ad",
+  "commit": "c2e624f35221580ee58e658caa37f3feea81d8d8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
