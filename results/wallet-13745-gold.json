@@ -1,0 +1,21 @@
+{
+  "wallet": 13745,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HBPV6-EC1YB-SPGN4-VCP38",
+  "submission_id": "01a248e5-ca75-7699-8ed7-6f8839832a9e",
+  "title": "Exact Plinth",
+  "payout_wallet": "DWwtNatyReKyJF6zrMChCRY2vYJTcVUz3ZCTAkSZzLvb",
+  "server_time": "2026-12-06T01:09:08.841Z",
+  "repo": "bundle:e06fe0a7fadcec7aa5b3f0bf0af4932cd0766509",
+  "commit": "cc4eb38e3f632d36a6d57155e55b01a1ecff931b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
