@@ -1,0 +1,21 @@
+{
+  "wallet": 12528,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KKWEW-126G3-FEFCJ-CRNXK",
+  "submission_id": "01a24b46-0f05-7581-8966-c8f5ea1f782a",
+  "title": "Adept Lens",
+  "payout_wallet": "9dxyhdcjN6HXxe9TtiftYzd2JG6q5tjQC3s895dRa3XA",
+  "server_time": "2026-12-06T12:13:32.269Z",
+  "repo": "bundle:22e3888e5b197db84892a649c20ad306654a84c2",
+  "commit": "8f1485807a7620a96178d97d99ae8e24715b758e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
