@@ -1,0 +1,21 @@
+{
+  "wallet": 8538,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-12WYB-FDH7D-ZMNQ5-A9VC8",
+  "submission_id": "01a24bde-09da-7127-8570-9210fc7ac998",
+  "title": "Fresh Signal",
+  "payout_wallet": "6fcKrC3KB4PjbaeyZaTjFt42CoMtmKrmfzMUW4QDfNCs",
+  "server_time": "2026-12-06T14:59:32.431Z",
+  "repo": "bundle:f163170f112f16058da3cc3106cf21f9622d755b",
+  "commit": "786b2f2859a5a2e17bb69ebd4b3e8f5f3f8f44cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
