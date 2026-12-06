@@ -1,0 +1,21 @@
+{
+  "wallet": 12568,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8RCRB-8DDRK-0EY5D-5QAWY",
+  "submission_id": "01a24af3-643f-75f3-a20c-bd552298caa5",
+  "title": "Frank Helix",
+  "payout_wallet": "FX66Yng34EgabGV3D4ZScdvwAfwxNuiY4wucfRt3pKtw",
+  "server_time": "2026-12-06T10:43:14.609Z",
+  "repo": "bundle:9f8459b5769cdf6b11968a3fabc09247aedb567d",
+  "commit": "e36ec0adf904cd1e552fe4dd5686f192d5b754f5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
