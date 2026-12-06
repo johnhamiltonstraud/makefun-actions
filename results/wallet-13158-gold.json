@@ -1,0 +1,21 @@
+{
+  "wallet": 13158,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BJEQ7-09KJE-EJQ2T-M6P52",
+  "submission_id": "01a24a07-54e4-75a2-bec7-d17d141de3e9",
+  "title": "Fresh Kernel",
+  "payout_wallet": "DaUbFpdXfQtJ8m4nMDDcEaau9B7x3spPUBzpWNybyowE",
+  "server_time": "2026-12-06T06:25:24.182Z",
+  "repo": "bundle:f13dbd1c27218a8d74147519a3936dba39153f71",
+  "commit": "fc725ec71dea185c75a9c705a38b6b216c8062e5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
