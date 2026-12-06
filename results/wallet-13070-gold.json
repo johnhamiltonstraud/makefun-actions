@@ -1,0 +1,21 @@
+{
+  "wallet": 13070,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1SWP6-A20ZH-M5E9M-RHF94",
+  "submission_id": "01a24a52-0dc6-7567-b836-cbf660430717",
+  "title": "Firm Sonar",
+  "payout_wallet": "7M7N8Ex1oA4sK6SU7eDwphbyck6XLN4y1A3QjnSdWxTC",
+  "server_time": "2026-12-06T07:47:01.177Z",
+  "repo": "bundle:de1063dcf32c520511eb9369a842514f84ad8479",
+  "commit": "5f89769145e4758f877d53cf0ddd86b15448242d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
