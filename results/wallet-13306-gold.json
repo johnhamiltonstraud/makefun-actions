@@ -2,10 +2,20 @@
   "wallet": 13306,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:34Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DB534-4NC2B-C0SR4-M3SEN",
+  "submission_id": "01a249d3-aa5c-777a-8db5-0f25ba97d860",
+  "title": "Ardent Nexus",
+  "payout_wallet": "Fuw8dfBDyWvJyu4dszfp83zkm8Ac1jdbjsZAZrqnNNtZ",
+  "server_time": "2026-12-06T05:28:58.196Z",
+  "repo": "bundle:e1f0f30ba38574d01c7bd9b307507e38621365bd",
+  "commit": "d24f60f8975dc7342f93d39cd137d45fde2f337d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
