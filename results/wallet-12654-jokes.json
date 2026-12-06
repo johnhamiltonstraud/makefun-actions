@@ -1,0 +1,21 @@
+{
+  "wallet": 12654,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MBT3F-ZKPA8-58X2X-08CW4",
+  "submission_id": "01a24ab6-925f-74ba-9e95-c365c0ee1212",
+  "title": "Candid Nucleus",
+  "payout_wallet": "GnUW9npxqYJPiiRoE8eERVWN6CFfBNtJEVohJYjXV2tZ",
+  "server_time": "2026-12-06T09:36:48.729Z",
+  "repo": "bundle:d90b8dfe794a132420c953e68fd1bd9eef560e3b",
+  "commit": "3efe80d8aa4186fdc58352cb5c15b3fcb323b957",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
