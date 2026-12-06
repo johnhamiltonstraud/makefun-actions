@@ -1,0 +1,21 @@
+{
+  "wallet": 13319,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F38EJ-5EYQJ-MRJDJ-5J261",
+  "submission_id": "01a24912-bba2-742d-b436-7e725afc07fe",
+  "title": "Acute Flux",
+  "payout_wallet": "Ar7RejEgyvjxqaWAbRPRdacL3QknfgnockxLZNFJitpZ",
+  "server_time": "2026-12-06T01:58:14.169Z",
+  "repo": "bundle:75f507f7cfbe589b5f02c8b8b078877c05a22937",
+  "commit": "1f1c93df09d6e9b6df8603c43db7b51f7885338b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
