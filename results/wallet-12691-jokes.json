@@ -1,0 +1,21 @@
+{
+  "wallet": 12691,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X8YTV-G97VQ-JYKY4-TG3A4",
+  "submission_id": "01a24aaa-4336-7541-9e02-7bf3ae72fb4f",
+  "title": "Graceful Plasma",
+  "payout_wallet": "GgH2RCYppWFxPVD4LzvMMPcS7JEB2aYTj8WVjfLKEhup",
+  "server_time": "2026-12-06T09:23:22.029Z",
+  "repo": "bundle:6ad272ec681d6c404b51ef9739143129d7e32c28",
+  "commit": "fc677053ecf151b9d667f974131b58f65404c0ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
