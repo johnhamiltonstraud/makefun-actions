@@ -1,0 +1,21 @@
+{
+  "wallet": 12603,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3BTQR-BK6VQ-7NZJB-8J5Y4",
+  "submission_id": "01a24be3-ad2d-75f5-b893-2deb8257aedf",
+  "title": "Fervent Galaxy",
+  "payout_wallet": "AGycuX3EJ3fGtuMC32BE8ypi3ZBjf5J5F57LdKTT9kso",
+  "server_time": "2026-12-06T15:05:41.913Z",
+  "repo": "bundle:abcb50413b762b4c6f134890739780893df4c5cd",
+  "commit": "178cfd3db4d5d8668d32718cb981e6c222acdeda",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
