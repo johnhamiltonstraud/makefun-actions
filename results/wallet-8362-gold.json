@@ -1,0 +1,21 @@
+{
+  "wallet": 8362,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-66CFT-ZBGT5-2KW40-YQW0E",
+  "submission_id": "01a24bb2-0cba-7202-86a0-6459d201e0b6",
+  "title": "Civil Signal",
+  "payout_wallet": "8ReQi88WFfyEbjyeSo273giD8qFW7iUBpoADmnMF9egT",
+  "server_time": "2026-12-06T14:11:29.580Z",
+  "repo": "bundle:4fdb9d34c18a995e98842ac537c12106947b9c39",
+  "commit": "83df7a732b606bd7519db62ff222526279398e39",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
