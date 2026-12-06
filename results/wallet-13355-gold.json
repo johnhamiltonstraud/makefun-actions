@@ -1,0 +1,21 @@
+{
+  "wallet": 13355,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NSZVQ-0S0EB-XN57X-DYQGJ",
+  "submission_id": "01a2497a-6c01-7300-b546-6e439144c0c4",
+  "title": "Cogent Forge",
+  "payout_wallet": "4J1tD2yo5oxWsFxms6LDbRRMwyJgCy3rLfDKbq7jAcHZ",
+  "server_time": "2026-12-06T03:51:29.525Z",
+  "repo": "bundle:0c6c85d6e9b8adc7ec8b5b240a14af94d2c98909",
+  "commit": "4cb2a09b54db95c7aa5450ef8c49fcdbc332a813",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
