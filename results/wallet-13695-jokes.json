@@ -1,0 +1,21 @@
+{
+  "wallet": 13695,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MBZ3V-GAADH-Z4C20-SEAVM",
+  "submission_id": "01a24ad2-ceca-7275-8f96-9d1269bbd188",
+  "title": "Candid Ember",
+  "payout_wallet": "5A28dbCfSDFjmSdGqyU2zETfHaJgRn8DJbKD5dbaunEy",
+  "server_time": "2026-12-06T10:07:39.195Z",
+  "repo": "bundle:dfe00a956e34fb7ca82c9a00df3810ec3ffe1d42",
+  "commit": "e5d8db8daa4024db2e14665d215df9d999252c6c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
