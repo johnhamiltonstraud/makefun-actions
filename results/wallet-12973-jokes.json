@@ -2,10 +2,20 @@
   "wallet": 12973,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "prompt",
-  "error": "gen-wave5-prompt failed",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:51:59Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YV3EX-SM484-1MWG1-6SM18",
+  "submission_id": "01a24a26-0f7d-72dc-9b91-c7b08050cc51",
+  "title": "Incisive Oscillator",
+  "payout_wallet": "AEusTxihpRnaXd7RZcUM5GxULkxFQ8jZWRYq8ZqZEXEC",
+  "server_time": "2026-12-06T06:58:58.034Z",
+  "repo": "bundle:a1516b54d6bd2e1ed47bbfd1e809ce3058199141",
+  "commit": "6a215aaa5cd901e5457150d0c2dfa34e1759874f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
