@@ -1,0 +1,21 @@
+{
+  "wallet": 11335,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DQWK2-6JTRY-DT4DY-DGWBJ",
+  "submission_id": "01a24bae-e603-7710-bcec-67af7e009466",
+  "title": "Oceanic Cipher",
+  "payout_wallet": "F3Q72mYBa9GnE3Vv7A966gk54KYEBvTobyAVFyqPzWTw",
+  "server_time": "2026-12-06T14:08:03.067Z",
+  "repo": "bundle:e31f8ed2170a0a93b17ae2664cb31523b22f8523",
+  "commit": "044cc06eeb448853d6498f6ad482567cb0a18bf2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
