@@ -1,0 +1,21 @@
+{
+  "wallet": 13578,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6X5RS-HF5WT-2FRMV-4D2MF",
+  "submission_id": "01a2491c-bac6-72e6-b84f-a20a5a554e99",
+  "title": "Prime Sonar",
+  "payout_wallet": "3YDyrWdLHt8xaCMMVUU3mL8JpdXxWAwenyy1727QKf1A",
+  "server_time": "2026-12-06T02:09:09.304Z",
+  "repo": "bundle:6ec952b0220ad45940a514f4eb04687f435cc77e",
+  "commit": "3d818d74320b141719dfeb2da74646e63b42cafd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
