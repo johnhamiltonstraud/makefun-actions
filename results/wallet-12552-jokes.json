@@ -1,0 +1,21 @@
+{
+  "wallet": 12552,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WMF75-89HN9-HZR4V-Y496Y",
+  "submission_id": "01a24b08-13f2-752d-a5bf-12742941a00b",
+  "title": "Agile Lever",
+  "payout_wallet": "CjoFeSk8ry5raG7Jy5vdSRaZKSexSSee2yt6G7GYN4Gm",
+  "server_time": "2026-12-06T11:05:50.297Z",
+  "repo": "bundle:7a2fd743c9dc55050dd329668a482a974ad82d00",
+  "commit": "0f84dc244d98b401844076abad51022776c37a0a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
