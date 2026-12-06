@@ -1,0 +1,21 @@
+{
+  "wallet": 12725,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QTRTP-YJEZJ-WN7DM-YX3W3",
+  "submission_id": "01a24a86-5477-76d0-8275-f52999e8bc67",
+  "title": "Adept Mirror",
+  "payout_wallet": "CyN6sPVAzQA8tXmeYKMFQhyM6TuZG1LFL2EogsTmeMEH",
+  "server_time": "2026-12-06T08:44:07.149Z",
+  "repo": "bundle:ad1f35bbbef1e7e9eb2549c95d1c337a0353d118",
+  "commit": "8809b7de4a5eaad2adc241a185a635597ed38c2c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
