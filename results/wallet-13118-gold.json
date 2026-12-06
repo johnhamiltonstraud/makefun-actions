@@ -1,0 +1,21 @@
+{
+  "wallet": 13118,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S3FM5-RMSCM-Z7WQ5-6MCXM",
+  "submission_id": "01a24a11-7f51-7057-a639-719328099bfe",
+  "title": "Native Ember",
+  "payout_wallet": "DUkRBt6wrVmNqCn5L1E2iUSuTiwy1HTziaKSowKzUBdi",
+  "server_time": "2026-12-06T06:36:30.404Z",
+  "repo": "bundle:8812d88de4970b1346d6de45eaf50983bff28e42",
+  "commit": "e0648db9b63d15110ba2efb05f8a1793d5e1ae4d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
