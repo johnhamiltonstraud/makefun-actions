@@ -1,0 +1,21 @@
+{
+  "wallet": 13209,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XRQ1W-WYT75-5VB8M-DWVDS",
+  "submission_id": "01a2492d-12d0-723c-a8f3-a0d598451ddb",
+  "title": "Modest Codex",
+  "payout_wallet": "3QBLxHk2zw2oLZcSUHAvfwAvYFdnUrmpwSuk7dU3bAdH",
+  "server_time": "2026-12-06T02:27:00.421Z",
+  "repo": "bundle:a55f08091038358f177f7c1f70675d624129e471",
+  "commit": "638f7c7d75fa9cca57381561549c492a1c87119a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
