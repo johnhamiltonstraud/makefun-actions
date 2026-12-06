@@ -1,0 +1,21 @@
+{
+  "wallet": 13019,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-06GCQ-26EVH-VAT29-GFDE3",
+  "submission_id": "01a249fa-39dc-74b0-8bf0-5bf0ace92cba",
+  "title": "Native Foundry",
+  "payout_wallet": "8zAB26ikkbdKhFMPiDDsmznMH294KoUiuZcZyQ5vMj4x",
+  "server_time": "2026-12-06T06:11:05.290Z",
+  "repo": "bundle:b87a45389292361ddcba0a27180fdeda840a6f84",
+  "commit": "245374056597fe7f2db8ace87a642e23fca6e279",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
