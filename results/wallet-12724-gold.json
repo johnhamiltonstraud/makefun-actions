@@ -1,0 +1,21 @@
+{
+  "wallet": 12724,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-57R7D-44P9B-MXHS0-FTFVX",
+  "submission_id": "01a24a85-e678-76ad-b9c4-e4acd1cdda59",
+  "title": "Polar Corona",
+  "payout_wallet": "CcENxd6gaSGupRma2ui6NNzGcxH4wUnHqecbsEMrpvy9",
+  "server_time": "2026-12-06T08:43:38.993Z",
+  "repo": "bundle:f1121b8e339d64e45244650e0df4807ad0eaeeab",
+  "commit": "53d6166376bc145452a768db31dd84b5b6345d6c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
