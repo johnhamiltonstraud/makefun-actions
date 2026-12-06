@@ -1,0 +1,21 @@
+{
+  "wallet": 13663,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KXDX2-87V70-E48CT-GAQZC",
+  "submission_id": "01a248f5-58b0-7309-a01e-898514fcf1d9",
+  "title": "Ideal Filament",
+  "payout_wallet": "FMYu946iRqMoEhQbJqYqxmewmPesK1Qmqw4VnNfMaWTA",
+  "server_time": "2026-12-06T01:26:08.274Z",
+  "repo": "bundle:9748d3c41ca5eed54ab11736d52cddb88f89f187",
+  "commit": "934c33044e2dd7e9d779de96f6ebfef4102e52c3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
