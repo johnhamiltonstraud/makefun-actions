@@ -1,0 +1,21 @@
+{
+  "wallet": 13909,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FG2XZ-NDW7K-DFT5X-B5W47",
+  "submission_id": "01a248b0-6a45-7730-9620-c65898c08ba5",
+  "title": "Adept Nexus",
+  "payout_wallet": "CLxD18vsddgDCZWgmVewyzL7AUqT1RC4LPagshNCPoKw",
+  "server_time": "2026-12-06T00:10:50.809Z",
+  "repo": "bundle:984e5e8d824c4a020308f0e60afabd5aa04ff5a6",
+  "commit": "d7a0bc684f96066b1a9279926f377bba9101b7c9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
