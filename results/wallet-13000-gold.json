@@ -1,0 +1,21 @@
+{
+  "wallet": 13000,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YDJJQ-YYCHV-SPNYJ-DT5MW",
+  "submission_id": "01a24a92-c460-719c-8fb1-8d1d2b31e8f3",
+  "title": "Hopeful Ion",
+  "payout_wallet": "GLA5MD8tAu659o7s7n96KudB2LAYWPSBPrzD8GqDQDRy",
+  "server_time": "2026-12-06T08:57:42.229Z",
+  "repo": "bundle:bb136732fee42f17fc385f3af9d6edb5bcf3b80b",
+  "commit": "46d4e59e76c29ce089a9db6fd4a1edcad0308d9e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
