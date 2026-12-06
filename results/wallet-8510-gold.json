@@ -1,0 +1,21 @@
+{
+  "wallet": 8510,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SMZ6F-01KDR-9E55D-Y295S",
+  "submission_id": "01a24bde-57c4-72b4-a7e4-95b3c3e8248a",
+  "title": "Modern Vector",
+  "payout_wallet": "42GQU7JVHuA3brwG7nKfw55xCBtaxefcJzULwJQbTZPk",
+  "server_time": "2026-12-06T14:59:52.382Z",
+  "repo": "bundle:c14f69babda9afef9d49bed0bb4fe97bc858c190",
+  "commit": "466c91b6d47ff2e8161e55180ac776df3eba29f0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
