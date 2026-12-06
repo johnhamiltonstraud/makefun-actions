@@ -1,0 +1,21 @@
+{
+  "wallet": 11379,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ECKS2-HKJE2-NGST6-SAQAB",
+  "submission_id": "01a24b9f-d0bf-7672-8d02-84876508bb88",
+  "title": "Azure Lever",
+  "payout_wallet": "72BC94JAzVViLKLJVTVM8p7YRqQvSJph1yGSimoxtPXN",
+  "server_time": "2026-12-06T13:51:34.585Z",
+  "repo": "bundle:9e27f418ea653c30291c742496d6f2d45d010df9",
+  "commit": "85d0fb17584915e41f1db4e5c6782713c01b4ce4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
