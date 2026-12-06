@@ -1,0 +1,21 @@
+{
+  "wallet": 13204,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7C49B-RRRCP-5P8DP-XVMDE",
+  "submission_id": "01a249e8-79cd-73af-9763-7613f1408568",
+  "title": "Blithe Gauge",
+  "payout_wallet": "H8gvJNprUgcz3vA7YQ7pZ5aFk11LXiC3aBau3R7jxVVK",
+  "server_time": "2026-12-06T05:51:42.019Z",
+  "repo": "bundle:c93c865274cb0da76f7b83aa578d99985e95f530",
+  "commit": "cfcd2937be06bf77e4a03a055d5381151fcfe580",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
