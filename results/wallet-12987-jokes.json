@@ -2,10 +2,20 @@
   "wallet": 12987,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "prompt",
-  "error": "gen-wave5-prompt failed",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:51:26Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0AXRK-D62H9-36NBP-NFRNQ",
+  "submission_id": "01a24a24-46a4-72a7-881a-e44b75fdd2c3",
+  "title": "Modest Kernel",
+  "payout_wallet": "Dsmr9dVoNzWT5TejdiYnFFEwG9nydhEBR8yZXaELJWGP",
+  "server_time": "2026-12-06T06:57:01.081Z",
+  "repo": "bundle:b72ebf1336b415cc8060a3e1081aabc38e49fc74",
+  "commit": "650730409b62ced19ac04e10779148ba9c06f20b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
