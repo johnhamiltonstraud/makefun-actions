@@ -1,0 +1,21 @@
+{
+  "wallet": 13136,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ES30S-7XD32-MD3EH-2GXRD",
+  "submission_id": "01a2496b-55be-71aa-9977-6dc9190f35e1",
+  "title": "Austere Kernel",
+  "payout_wallet": "BzMNGyfoWgQLgAnYmmYPMBX3tKwJ8yvtDTw8uuKAfF8W",
+  "server_time": "2026-12-06T03:35:00.793Z",
+  "repo": "bundle:60a5e059fcfc3c8dff29af5da233c8eb6d52e6b7",
+  "commit": "b48ed506dfdee56085ffa92504a2b64696a9aad2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
