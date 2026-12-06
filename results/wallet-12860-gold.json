@@ -1,0 +1,21 @@
+{
+  "wallet": 12860,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ETS9R-KDZEF-85XDN-ERCW0",
+  "submission_id": "01a24a57-0c4f-7226-9c33-0bd4c7002b54",
+  "title": "Luminous Radius",
+  "payout_wallet": "EcfEuMtYzAAivunQZnDkKJABZCEjM7JS3edu2ReNm5VP",
+  "server_time": "2026-12-06T07:52:28.483Z",
+  "repo": "bundle:524cfea327485265a07e0176825f9fd8f1e92935",
+  "commit": "17b24821b0e65ffc3b5ed5abf6e6e07961a55481",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
