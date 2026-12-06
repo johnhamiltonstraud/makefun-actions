@@ -1,0 +1,21 @@
+{
+  "wallet": 12544,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0BYQD-W4RRZ-5MTWP-G2WAT",
+  "submission_id": "01a24b08-41d6-77ba-80c4-c04c90a936ef",
+  "title": "Latent Sonar",
+  "payout_wallet": "5bZhJAcV3bR73MnwEKtU1ZNqwykarruMHhcWeohHnkex",
+  "server_time": "2026-12-06T11:06:02.055Z",
+  "repo": "bundle:53780c47fffa94d3c0cbf57b5dc2bc4a8e095ab0",
+  "commit": "98aad609373b9ebe0a0464d817c198120d81f000",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
