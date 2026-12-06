@@ -1,0 +1,21 @@
+{
+  "wallet": 13140,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MR03V-Y4WZA-5R9B0-TQ2AC",
+  "submission_id": "01a24a10-a22b-752d-b200-8b52ff33f131",
+  "title": "Marine Gradient",
+  "payout_wallet": "7kRNvvjFeVz5aDTEYC8B4pyXszxJZsQPRMUGJuSMz4q5",
+  "server_time": "2026-12-06T06:35:33.765Z",
+  "repo": "bundle:2c12fe876d8bc0fb2ec312ac607cd2f0a5856f73",
+  "commit": "146c7cc8d15ca7791fb5ea7214c6e094b85e4be2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
