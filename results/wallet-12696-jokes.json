@@ -1,0 +1,21 @@
+{
+  "wallet": 12696,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V5XFW-MRFG7-TJWMT-K7Z9F",
+  "submission_id": "01a24aa1-ec66-7134-953f-ba810b957985",
+  "title": "Cardinal Pulse",
+  "payout_wallet": "7hpHSu263DUmREK3yxASch1HWryC9XDd3bZxxqX1uMPC",
+  "server_time": "2026-12-06T09:14:15.516Z",
+  "repo": "bundle:5925b3e80056156df27e4cf6128d38b07be2ce65",
+  "commit": "49bb1399163a2f542b04ad2a1eeaa934e6303e5a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
