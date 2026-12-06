@@ -1,0 +1,21 @@
+{
+  "wallet": 13136,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F1RA8-8V7NZ-FWE5F-QJ9A0",
+  "submission_id": "01a24a0f-e2bd-7383-8ebc-c1ddeb4d1318",
+  "title": "Deft Gauge",
+  "payout_wallet": "BzMNGyfoWgQLgAnYmmYPMBX3tKwJ8yvtDTw8uuKAfF8W",
+  "server_time": "2026-12-06T06:34:44.788Z",
+  "repo": "bundle:f4473a1bdbc3fe6c6082ee7558a7e236c7f82ca6",
+  "commit": "603272743c03149ca4a117a26b1bb41bca1f07ca",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
