@@ -1,0 +1,21 @@
+{
+  "wallet": 13266,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S8E17-XMR34-KJXT2-Y0FHG",
+  "submission_id": "01a249f0-c888-77d3-90a4-68467f40db0b",
+  "title": "Novel Helix",
+  "payout_wallet": "49WvgKPQYperi7yuGaGiC7sNAvEspwAVjuKxw7juZ6QA",
+  "server_time": "2026-12-06T06:00:46.187Z",
+  "repo": "bundle:e0cfc56286f5a39d92ec3351760bd04345275efe",
+  "commit": "f31e65e7f42d21281fb54636b143f4bc7dcc5da7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
