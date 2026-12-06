@@ -1,0 +1,21 @@
+{
+  "wallet": 12889,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7ND2N-CQBEC-K91PX-3R22P",
+  "submission_id": "01a24a45-de7e-7495-bc07-e7e075bfb0f6",
+  "title": "Exact Crystal",
+  "payout_wallet": "E462bQ62RH6nVQJA8n9uAX8K8jKE9EmsR85ZycGMtk3K",
+  "server_time": "2026-12-06T07:33:42.645Z",
+  "repo": "bundle:548cc33cd30e1eb60ae52cc60514ae898f4378d5",
+  "commit": "c1a31a42ad56315a8ccad9e871a9771795ef2aa8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
