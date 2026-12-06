@@ -1,0 +1,21 @@
+{
+  "wallet": 13160,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HPTJT-6EGMP-B3VSV-DXS3N",
+  "submission_id": "01a2494f-ea9a-763c-828e-ad2c4d50811c",
+  "title": "Native Apex",
+  "payout_wallet": "3dV2cJv3Rz44BzeSBR46F5d9BXXmxzTAVbXJ6vVQid2j",
+  "server_time": "2026-12-06T03:05:03.893Z",
+  "repo": "bundle:602c1ec0847bbc78a7d923969a869b9143d5adac",
+  "commit": "c63b3257d8330f18b35c107483744ea0c272fd0b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
