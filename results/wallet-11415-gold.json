@@ -1,0 +1,21 @@
+{
+  "wallet": 11415,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GMP3Q-931BR-4XK32-5Y4RX",
+  "submission_id": "01a24b79-9176-74d9-905c-437e3d7e79d7",
+  "title": "Poised Signal",
+  "payout_wallet": "2j6yFLafowWmTWdtNzTGUSaKKiesgyBmxWQV1QWBnT3P",
+  "server_time": "2026-12-06T13:09:48.009Z",
+  "repo": "bundle:d52ef2a0ff02cf1820bd2311f1f375e3952c48ec",
+  "commit": "cb8b66615ee0bfe3632a90e94939af94f379bafb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
