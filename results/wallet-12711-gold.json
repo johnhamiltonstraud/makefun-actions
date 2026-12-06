@@ -1,0 +1,21 @@
+{
+  "wallet": 12711,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SVH03-HQPCJ-FHX1W-0YDX4",
+  "submission_id": "01a24a93-0301-738a-9938-a2143c4f3d43",
+  "title": "Level Magnet",
+  "payout_wallet": "Bt2BVmRU6jQ9JVV373vdTiKhTp4pnKJe4Jov16iBeuN6",
+  "server_time": "2026-12-06T08:57:58.235Z",
+  "repo": "bundle:3def2502694a03a2379c39f431385a825ebdade7",
+  "commit": "d9b8bf69d79304621d1214788d9826b7b0801d76",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
