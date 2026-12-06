@@ -1,0 +1,21 @@
+{
+  "wallet": 13360,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GXX6P-6H0KF-BJV8K-PBMT3",
+  "submission_id": "01a24976-2f45-70c3-a03e-f3b6bfd89447",
+  "title": "Fresh Glyph",
+  "payout_wallet": "3Vb6uuCTSCxmmYGtJBZYaPwD9qFCkZ7td6y99UwT4Fqe",
+  "server_time": "2026-12-06T03:46:51.816Z",
+  "repo": "bundle:ad79f5fed333ef9a9e36dadda6a493efa3477f6a",
+  "commit": "13eed8c4dacbf898d4e000e00cabcd8f1dcb457a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
