@@ -1,0 +1,21 @@
+{
+  "wallet": 12652,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B9QP9-C1GZF-9RE8F-YKFDR",
+  "submission_id": "01a24ab6-ed87-728c-8eb5-6e2c8a9accd7",
+  "title": "Lucid Lever",
+  "payout_wallet": "CmLWg3KqC3S1xZyKtunqYykfJw4viMSLLgy51THRNAvi",
+  "server_time": "2026-12-06T09:37:12.062Z",
+  "repo": "bundle:236e77e36dee7ad1b14beb7f62bc66d09e0688ce",
+  "commit": "30e8e101b2e818e187ec6281054e46735ba3e24a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
