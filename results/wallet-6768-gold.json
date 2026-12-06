@@ -1,0 +1,21 @@
+{
+  "wallet": 6768,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E8S40-DP3N1-9BTTN-6W2CA",
+  "submission_id": "01a24ad3-333d-73b3-b804-8ed8988b8589",
+  "title": "Cardinal Horizon",
+  "payout_wallet": "63oy1sqMA676s3eUBi1uNpjjFK38oYo8bCaCAkz4uoQy",
+  "server_time": "2026-12-06T10:08:04.918Z",
+  "repo": "bundle:ac218af39c5935cb1109c17565c00a87582903b8",
+  "commit": "67514d132a1a4b5274d8eb1eb64702afa8f0238e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
