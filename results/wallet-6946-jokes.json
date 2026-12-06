@@ -1,0 +1,21 @@
+{
+  "wallet": 6946,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SMX08-KNAMR-DK3DT-ZZYDK",
+  "submission_id": "01a248cc-2222-73ca-9113-54075f2dd3a4",
+  "title": "Azure Delta",
+  "payout_wallet": "4vRVUNWCyq6Y8nz3o8QNe7WPLcQbJiZs5UmExNRuBc1C",
+  "server_time": "2026-12-06T00:41:07.354Z",
+  "repo": "bundle:e1bfc4a68c0b893eb241d69390bd5ce410e68abf",
+  "commit": "9e8be37434293d3d9bf248006ee55cdd45295239",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
