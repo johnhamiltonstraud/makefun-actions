@@ -1,0 +1,21 @@
+{
+  "wallet": 13000,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-A74E2-W49TD-8JTT8-FZZY2",
+  "submission_id": "01a24a14-af63-74e3-b586-d19a3953f4af",
+  "title": "Cosmic Mirror",
+  "payout_wallet": "GLA5MD8tAu659o7s7n96KudB2LAYWPSBPrzD8GqDQDRy",
+  "server_time": "2026-12-06T06:39:59.319Z",
+  "repo": "bundle:2c95933e707f404ddf8190fd62d694997c1e0aaf",
+  "commit": "0365d65fd157a7af5c2639a0b5c60c7f58c4874f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
