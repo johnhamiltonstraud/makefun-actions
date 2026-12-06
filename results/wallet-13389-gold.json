@@ -1,0 +1,21 @@
+{
+  "wallet": 13389,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NFBXN-GQZR2-J6G33-XVNH3",
+  "submission_id": "01a24961-4c0e-7187-9d81-3d08baa8a39b",
+  "title": "Immense Locus",
+  "payout_wallet": "BJR5xd75UnTADePHm9bh48ijXy6cgCYawrQGmooMNaLH",
+  "server_time": "2026-12-06T03:24:02.945Z",
+  "repo": "bundle:5cbcad64ecb226b4d014a0ca7b22b26228abfcdc",
+  "commit": "2031313d1badae044908a12041ce9a6672eec2cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
