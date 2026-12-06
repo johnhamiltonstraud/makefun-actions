@@ -1,0 +1,21 @@
+{
+  "wallet": 14097,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z074J-XH772-PSAYS-X9P6Z",
+  "submission_id": "01a24c5b-b703-74cb-9eda-edef0d98b6d3",
+  "title": "Modern Sphere",
+  "payout_wallet": "9tgEs6jjjXxYejNm9mavco9CDCFa5iirQfJx6ugpaxtd",
+  "server_time": "2026-12-06T17:16:48.745Z",
+  "repo": "bundle:bd2c3d8e43af0475ba6d995242ca013138ebd34b",
+  "commit": "e3ef461b7b9850cba262d0b3576409a05072f9fd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
