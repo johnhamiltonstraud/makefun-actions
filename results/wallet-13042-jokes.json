@@ -1,0 +1,21 @@
+{
+  "wallet": 13042,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WPV2M-CMV6M-A6807-D4HW0",
+  "submission_id": "01a249f1-b3a2-730c-b9ee-9085383a3cc9",
+  "title": "Immense Nucleus",
+  "payout_wallet": "6u5fRD8QXMvhrp7Dctp4xkUL3R2XrvBvKngCgSNchQP",
+  "server_time": "2026-12-06T06:01:46.623Z",
+  "repo": "bundle:38b4e1503c0a29fafea9e89e85d513866bd43ec4",
+  "commit": "76c5d75ce4e5d56e2d6a8ccaf1b4e900fd85874f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
