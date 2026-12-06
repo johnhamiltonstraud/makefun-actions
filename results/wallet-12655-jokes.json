@@ -1,0 +1,21 @@
+{
+  "wallet": 12655,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ADKZ8-SZEBT-DJFBN-JJD47",
+  "submission_id": "01a24ab6-3a68-71dc-a232-6f81550bdb1d",
+  "title": "Fresh Nexus",
+  "payout_wallet": "DRQQsw9ugLvuimNKxLQfMspppwEkBTUzGL2Wk7hXXscf",
+  "server_time": "2026-12-06T09:36:26.198Z",
+  "repo": "bundle:59c424a16500a35366ab4b58e1cd2a95fefcfc3b",
+  "commit": "a8773cfb442c6b44b1f6e8b4b901981c2bb16673",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
