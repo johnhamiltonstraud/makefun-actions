@@ -2,10 +2,20 @@
   "wallet": 12976,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12976.json not in archive",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:48:13Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K5KPB-KHAB0-RH9P2-Z01VA",
+  "submission_id": "01a24a23-81f4-71f7-985c-49dee4d9fc62",
+  "title": "Patient Zenith",
+  "payout_wallet": "5LaccjSXrm8yt3tmjdEeak6x1bxwAbQDd5vAX7JX8TNs",
+  "server_time": "2026-12-06T06:56:10.731Z",
+  "repo": "bundle:66e29b31329153e8c119a6e158ffe6af353671cd",
+  "commit": "337429baea177693d071210ad734ee74e23c0120",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
