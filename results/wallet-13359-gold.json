@@ -1,0 +1,21 @@
+{
+  "wallet": 13359,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SQT4M-T4P4W-HRKQ1-2GN07",
+  "submission_id": "01a24976-3004-7566-9480-4dfa9869b933",
+  "title": "Incisive Ion",
+  "payout_wallet": "4rg1C4vLeFcWByWAaQ9NycViEVoFwKe3TJoy9C8y5ADi",
+  "server_time": "2026-12-06T03:46:52.023Z",
+  "repo": "bundle:b9e5bc4e9d031a80b01c3f3cc2e32ca5bac31998",
+  "commit": "22d288e756c6e059156824aa0b66afec6057588b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
