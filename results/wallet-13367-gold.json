@@ -1,0 +1,21 @@
+{
+  "wallet": 13367,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HM86R-RWCPN-5TGCT-0YNTA",
+  "submission_id": "01a24970-2bcf-7200-aab1-f73d4b1b46ee",
+  "title": "Cogent Zenith",
+  "payout_wallet": "EnFpxm42EGJfbvALGaDVsmGp5fFeb54UwujUorCFYQpm",
+  "server_time": "2026-12-06T03:40:17.732Z",
+  "repo": "bundle:cbb6a4e69ab434ea4fabf220e4db2da64267e496",
+  "commit": "27fa0c760ff1f55958390c6152c9da2fff2cb9e9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
