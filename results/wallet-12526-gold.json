@@ -1,0 +1,21 @@
+{
+  "wallet": 12526,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K589D-9NE9M-MN3ZN-BR5BT",
+  "submission_id": "01a24b46-2a8a-7732-84f8-6e8155a6b3c6",
+  "title": "Cardinal Aurora",
+  "payout_wallet": "BGWBoDdJkP97iWmjZ9WrYbDmhNewwL1FAAp271QtuBV5",
+  "server_time": "2026-12-06T12:13:39.332Z",
+  "repo": "bundle:8d6e4d164142f36561046ff01847578a0a863cf7",
+  "commit": "64cb1d16f7c7f8bd87218b393169c26a1c4c5467",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
