@@ -1,0 +1,21 @@
+{
+  "wallet": 13094,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1JTCX-YEE5S-57GZY-1KQC7",
+  "submission_id": "01a24983-f858-75ff-a43c-ba6429439b82",
+  "title": "Fair Pixel",
+  "payout_wallet": "HSJ8BGefk5SdmgT9pA3WZPULJA55YUeH9MACSdYKuGJY",
+  "server_time": "2026-12-06T04:01:55.278Z",
+  "repo": "bundle:7848b4cef2db36fe292de872dae4f7430d246afc",
+  "commit": "feab3c3e8e4a38ef7a22ef7042bb297998cda28c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
