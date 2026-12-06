@@ -1,0 +1,21 @@
+{
+  "wallet": 13212,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-600GR-CHBA1-YJTB7-N9E4X",
+  "submission_id": "01a249f5-d5e3-76ac-9774-2c555755f100",
+  "title": "Fleet Ion",
+  "payout_wallet": "2HZJu16ycotwkehbyHy2JtCZgVqMoHoKWPVAb7RTXVNW",
+  "server_time": "2026-12-06T06:06:17.565Z",
+  "repo": "bundle:2efecc50162245dd4a3b6d21aa8643a33a85cb59",
+  "commit": "d7e78e79c3ba5e4933fb66e68ac0d5746145f556",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
