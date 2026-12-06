@@ -1,0 +1,21 @@
+{
+  "wallet": 12910,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CHK7Q-ZP0V0-PCZSD-4GR6H",
+  "submission_id": "01a24a37-32ed-77e0-9a6a-eb8fed33816e",
+  "title": "Marine Lemma",
+  "payout_wallet": "EDeesoNBHkfv443iiJfpTzwetpYwBWq8Bw7bC8WTCNRC",
+  "server_time": "2026-12-06T07:17:41.222Z",
+  "repo": "bundle:7b443edfc80cb0959002585c1b9cb976db19cd0f",
+  "commit": "7dccdca7c0c5ebf16941f87c53821d400a534c3b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
