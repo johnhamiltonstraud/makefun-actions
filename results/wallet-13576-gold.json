@@ -1,0 +1,21 @@
+{
+  "wallet": 13576,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1M3AS-VGX5A-98GWB-1B53C",
+  "submission_id": "01a2491b-5b84-7704-bde9-898a0a898709",
+  "title": "Ardent Meridian",
+  "payout_wallet": "AEsfMb9kL1rDeWmGgJGfDMEpW7TYAp8yjww9AS2QjREy",
+  "server_time": "2026-12-06T02:07:39.384Z",
+  "repo": "bundle:3b65486a0e3b7a6e6fdfc0d1227490fffad74d58",
+  "commit": "5740f1176b8448fccb15f57ebc0954e33017b5cc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
