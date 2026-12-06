@@ -1,0 +1,21 @@
+{
+  "wallet": 14022,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4N3V4-CE205-GXTV4-AWXAF",
+  "submission_id": "01a24c2a-06e0-75ee-8944-3e76f4fff24e",
+  "title": "Polar Crystal",
+  "payout_wallet": "9VNPEt4SuYK685K8P7jPpRS7iBUs28MBYXX2BF5kv4P9",
+  "server_time": "2026-12-06T16:22:32.409Z",
+  "repo": "bundle:575a3157ca66fa764d356e6dabcca27a51fb76ac",
+  "commit": "13f60489f17bfd0ccc4ecb3302f57357563f48f9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
