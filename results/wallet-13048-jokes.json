@@ -1,0 +1,21 @@
+{
+  "wallet": 13048,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-15QNB-7EZRN-DNKBY-HXMJ7",
+  "submission_id": "01a249ef-eb29-772b-b4ee-61c397f985ae",
+  "title": "Immense Pendulum",
+  "payout_wallet": "A4JLD2qsxVkV3sWDY8fdbAMTd1NjVYbKupQJxhEgJT8j",
+  "server_time": "2026-12-06T05:59:49.795Z",
+  "repo": "bundle:ddb94536b2f743697bc1341c81e2803315aa676c",
+  "commit": "0df566dc238a50a0749752dcf961fc80978b5eb8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
