@@ -1,0 +1,21 @@
+{
+  "wallet": 8392,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8Y04F-57Q1T-1FDDQ-752E4",
+  "submission_id": "01a24c02-403b-701f-ac3c-2eb8758ac232",
+  "title": "Firm Node",
+  "payout_wallet": "8t4hVpt8mPnV6QJ6r2e3B57PrTPcX9719MogV7SMBHqf",
+  "server_time": "2026-12-06T15:39:05.637Z",
+  "repo": "bundle:b93f5d15d0cba963461a5bbb2295e3a761e102f5",
+  "commit": "0512ccd0f641cb96873125b144c9c0d98203187d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
