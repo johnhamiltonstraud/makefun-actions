@@ -1,0 +1,21 @@
+{
+  "wallet": 12719,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-522ND-XXVJQ-QE11V-X3YPS",
+  "submission_id": "01a24a92-dfe6-73b1-a6b2-02f16de5be70",
+  "title": "Luminous Quadrant",
+  "payout_wallet": "JDgfodHpjXXnRsqHmJL2peXCQwf2kn8sHNB6aGhS2wyk",
+  "server_time": "2026-12-06T08:57:49.268Z",
+  "repo": "bundle:f2d8a62a618b05aa2b726629e3920a0d4a8acedd",
+  "commit": "0f9845b1df9253473b857cdeedad10a7c5affc0b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
