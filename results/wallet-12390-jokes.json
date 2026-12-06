@@ -1,0 +1,21 @@
+{
+  "wallet": 12390,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EJ6KX-77WG7-480SH-EB24W",
+  "submission_id": "01a248c0-fc57-7706-a2c8-5a5961b25d39",
+  "title": "Polar Plasma",
+  "payout_wallet": "DpAKtUh777kQBiVGWhH4bqsFK7bURDbjzmxGQPfL15kD",
+  "server_time": "2026-12-06T00:28:56.769Z",
+  "repo": "bundle:82a2ff0d96ddb44afb0ee57a2238f2c454b07b66",
+  "commit": "80354bfacfd51e9aba4cee23f2374b298052fa87",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
