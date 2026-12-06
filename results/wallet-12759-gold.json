@@ -1,0 +1,21 @@
+{
+  "wallet": 12759,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RYVYZ-5AH5Y-V2FEA-77VXZ",
+  "submission_id": "01a24afd-444d-7308-88aa-d6edb5b6b5a3",
+  "title": "Ample Nova",
+  "payout_wallet": "9WzZDNh5zP1Ts5Ab1AdsQ3pnp5mXqinvfBbnbyL1enga",
+  "server_time": "2026-12-06T10:54:01.722Z",
+  "repo": "bundle:6ceaa2c493c79d7e6d6b3ba53f8735c22a4b123a",
+  "commit": "28a27a312dd93853e4411bdd454c59e9f6325341",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
