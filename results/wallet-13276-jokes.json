@@ -1,0 +1,21 @@
+{
+  "wallet": 13276,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-331G8-0BDAW-X60GR-B2741",
+  "submission_id": "01a2492c-ee07-74ad-8552-71e8fa10bdd9",
+  "title": "Poised Radius",
+  "payout_wallet": "Do82oYn4JQjD94vx5iaYTJ7T5X1HqDvKqaYC3MVBA6cc",
+  "server_time": "2026-12-06T02:26:51.005Z",
+  "repo": "bundle:fd42b4cbd174703637caeb3c53e355b245c87b41",
+  "commit": "4bc05c75900214887fa5efe82a686cc79ab097fa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
