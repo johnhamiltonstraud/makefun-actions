@@ -1,0 +1,21 @@
+{
+  "wallet": 13167,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SSP05-9A300-VN8D6-S6HT8",
+  "submission_id": "01a249f6-9624-73fe-99fa-6ce41ce6656b",
+  "title": "Polar Parallax",
+  "payout_wallet": "HmQPLojaLVEZeXCs2KjFsDERMFBZ6FTMkuPPLvchVp9A",
+  "server_time": "2026-12-06T06:07:06.769Z",
+  "repo": "bundle:cbda71e4f8c34437c33b83cb1f8740e4059da00a",
+  "commit": "c43e189e83bfc1236cc9177250d72c9e3b0e8fc5",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
