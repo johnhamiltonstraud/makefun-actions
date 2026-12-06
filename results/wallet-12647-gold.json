@@ -1,0 +1,21 @@
+{
+  "wallet": 12647,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-01HEV-XQMBW-WABY7-7K3Y4",
+  "submission_id": "01a24ab6-8160-7757-a115-7306a7145f07",
+  "title": "Constant Apex",
+  "payout_wallet": "CPkqthgVbxQLsG38E73hrL5hqRq5FFMfTimncHjgDwXD",
+  "server_time": "2026-12-06T09:36:44.369Z",
+  "repo": "bundle:100e5adfe52c32694c6ec370d0e9a284a8907320",
+  "commit": "216b987f0a2120898ddece3144cf418ae23664c4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
