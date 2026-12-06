@@ -1,0 +1,21 @@
+{
+  "wallet": 8068,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R25AG-3Y2NG-ZRF59-7HEG6",
+  "submission_id": "01a24bf4-ef89-7093-9850-56410c67045b",
+  "title": "Blithe Signal",
+  "payout_wallet": "WdaxiW2bxwZTWE9c7ZMSYm1KKsQsw2H6BKTxuXofXYW",
+  "server_time": "2026-12-06T15:24:33.020Z",
+  "repo": "bundle:3ea1f9637fef045916a400ade550cf5e508f34c3",
+  "commit": "3f1458f2f97aec2791bf58a613e343f2475b0a50",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
