@@ -1,0 +1,21 @@
+{
+  "wallet": 8481,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-69E0M-N7ADK-H7WB2-KJSS6",
+  "submission_id": "01a24c07-22ae-742f-9a56-4fbb8fbe88c1",
+  "title": "Poised Lattice",
+  "payout_wallet": "7L649DFwHBSib7SpCBChRPuo4HSVcPjybiHmbS1enBKx",
+  "server_time": "2026-12-06T15:44:25.766Z",
+  "repo": "bundle:e7793665c723eb0b4b54922bcc9a6ee0c6831580",
+  "commit": "936bad7bc9506fa4d04f34a48532fe3ec6cc3c28",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
