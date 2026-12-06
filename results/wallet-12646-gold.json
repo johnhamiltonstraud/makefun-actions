@@ -1,0 +1,21 @@
+{
+  "wallet": 12646,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3EXFC-ZGKJN-Z95F5-YM3JC",
+  "submission_id": "01a24ab6-6a86-7338-82ef-dee731a7b3ca",
+  "title": "Boreal Sphere",
+  "payout_wallet": "2rpEzZ2PijycWVUs97prVSyBeuDaYWd6V3xQRY4f6EBk",
+  "server_time": "2026-12-06T09:36:38.524Z",
+  "repo": "bundle:2812a8f00e7d561f90a1057b2973850ceff229ad",
+  "commit": "57c8e4f4509e0ce4f3d860ba971a154860f714ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
