@@ -1,0 +1,21 @@
+{
+  "wallet": 12270,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EK6S0-GMAAQ-K59GX-RZEH8",
+  "submission_id": "01a24b91-7b81-733a-b4fe-2fcdb33f4ed4",
+  "title": "Candid Plinth",
+  "payout_wallet": "3knCZMgF6pV4GdULDruXoBN8jH6hVfK7JKtRDs5mboWq",
+  "server_time": "2026-12-06T13:35:55.259Z",
+  "repo": "bundle:32ab751c61c079aed9153a5dff2e99d4b5c8cd30",
+  "commit": "46df8a97005681096bebf580c98e1f71d965446b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
