@@ -2,10 +2,20 @@
   "wallet": 12504,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w12504-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T14:39:02Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8KGDW-1FB7R-4R11W-VDKMB",
+  "submission_id": "01a24bcf-d2c7-720e-ab08-59b6cad52448",
+  "title": "Hale Obelisk",
+  "payout_wallet": "3iaRKXXDYcxFeBFqUDUqgmpeh59wz3FpbZZQ4KAhks8P",
+  "server_time": "2026-12-06T14:44:00.826Z",
+  "repo": "bundle:3c86a46a407f778f6686372807654ed6868de631",
+  "commit": "a4361af727ce951a5d759e0c161af9d8e4295a12",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
