@@ -1,0 +1,21 @@
+{
+  "wallet": 11419,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JA9EX-FDMVQ-6DCFJ-SEYX2",
+  "submission_id": "01a24b67-0370-77c9-abb3-24d0055487ef",
+  "title": "Agile Nova",
+  "payout_wallet": "F42k37VqF1sSyFTfTscxsuM1pbHAqM94nBzJniGRxnbE",
+  "server_time": "2026-12-06T12:49:32.010Z",
+  "repo": "bundle:5f9d7cf89a896550a6571b383f7b9b7599919181",
+  "commit": "f11ea7dfba95b8504fc6b225a90304c7e18b5c6f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
