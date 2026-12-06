@@ -1,0 +1,21 @@
+{
+  "wallet": 13829,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D7M76-3T8D1-BKM7T-WZ6V7",
+  "submission_id": "01a248c3-571d-7171-929f-46e8cb95ee75",
+  "title": "Deft Pendulum",
+  "payout_wallet": "HMfrZKqZmtFbPRxMz4ozdEjdHyRPi45KBNCuerrDBrdD",
+  "server_time": "2026-12-06T00:31:31.032Z",
+  "repo": "bundle:fb5cc0b707b40b86af1066135335b0d97b12900c",
+  "commit": "f27a2371d5b73d9ca07f0e79308963c580e1074b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
