@@ -1,0 +1,21 @@
+{
+  "wallet": 12582,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JFSAP-92145-RSTF0-232XK",
+  "submission_id": "01a24ae1-b3b7-77b8-aa45-b917c7ec81c9",
+  "title": "Pure Proton",
+  "payout_wallet": "128ev7uLfkM5jH8Qpt8BMXXvzKPcV4W5fzkMW8eFWwGw",
+  "server_time": "2026-12-06T10:23:55.293Z",
+  "repo": "bundle:5dc0807eee13f9643866a37614691c7a360f3761",
+  "commit": "12ecff9fd1a63d76671bde41c8fc5fd982cb60ae",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
