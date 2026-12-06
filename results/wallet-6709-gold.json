@@ -1,0 +1,21 @@
+{
+  "wallet": 6709,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7M67G-0W5VW-AQ4TA-N9D0J",
+  "submission_id": "01a24ad3-25b0-7307-a907-4896b4a39203",
+  "title": "Cogent Galaxy",
+  "payout_wallet": "FZBHV6Fob7axzLTwS29pP3nGokxw1cianqaMyQKdMeaL",
+  "server_time": "2026-12-06T10:08:01.445Z",
+  "repo": "bundle:df5343f3663722a884e696e230f6ec46805e7db1",
+  "commit": "d31feb23df11d16bad3e3a231ba97a6b67e17dd7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
