@@ -1,0 +1,21 @@
+{
+  "wallet": 12266,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q3AV0-ZYM0M-55EXE-3BQ5G",
+  "submission_id": "01a248c6-4a74-72ce-945c-ef0616de8e0f",
+  "title": "Neutral Magnet",
+  "payout_wallet": "2SKMGboE8vYHqzs642BR7c79Bkgm4RakWR5Zk15FxoNq",
+  "server_time": "2026-12-06T00:34:44.449Z",
+  "repo": "bundle:9383a7a7a95175e9146ce92da584de74a4a9a429",
+  "commit": "0285597867dd4f99c9d9da680d4112247b0757e7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
