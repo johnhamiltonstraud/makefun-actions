@@ -2,10 +2,20 @@
   "wallet": 13080,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:20:21Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DS0E6-NT62Q-ZVGR0-2QYW4",
+  "submission_id": "01a249c9-20fe-7586-9d56-bc080ab38c8e",
+  "title": "Hale Gauge",
+  "payout_wallet": "7VZQCgzTHtNFVpnbrVHZXG1B3XnEfvQ2ZoXsXqp7gHQY",
+  "server_time": "2026-12-06T05:17:27.671Z",
+  "repo": "bundle:5cc745e2295cf8bfe47279f6899244d36ce98f71",
+  "commit": "37d1fac22b5f0b5a132bc6f900596b3aa48c126d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
