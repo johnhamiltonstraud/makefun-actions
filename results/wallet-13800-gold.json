@@ -1,0 +1,21 @@
+{
+  "wallet": 13800,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2R24K-W816F-8V9BA-XAFCA",
+  "submission_id": "01a248d4-6f9c-71ab-a0f1-5a47dff5237b",
+  "title": "Lucid Zenith",
+  "payout_wallet": "8qX3UTZnMmiKx6AQWf3KFjRV6aRgEUs3X9P8vw8pNifv",
+  "server_time": "2026-12-06T00:50:11.467Z",
+  "repo": "bundle:3ff36f21194d92c6866750ec81ce01503ececbdd",
+  "commit": "af4e33bb190a387c7810eb5ea8188deea6820d60",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
