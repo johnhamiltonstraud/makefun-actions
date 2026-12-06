@@ -1,0 +1,21 @@
+{
+  "wallet": 13521,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0X2BX-ZBJRD-MG5AZ-FHQKM",
+  "submission_id": "01a24938-46c9-76fa-a8d8-450c7f5a431e",
+  "title": "Deft Nexus",
+  "payout_wallet": "56ModwXypkuPMgsKAZbzPS4xs7H8DQoQ14tWmdHQMvH9",
+  "server_time": "2026-12-06T02:39:14.624Z",
+  "repo": "bundle:4f674c9479bea5b5dd4e4f786993c770e77099c7",
+  "commit": "d4719d5c3cc15655ce76279f33b526d20b95866c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
