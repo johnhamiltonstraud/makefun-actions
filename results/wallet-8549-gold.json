@@ -1,0 +1,21 @@
+{
+  "wallet": 8549,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y380Y-N65WG-KEDZE-RANKC",
+  "submission_id": "01a24bc8-fccc-7251-b2ea-7b78379b146d",
+  "title": "Candid Ember",
+  "payout_wallet": "7mepqhJRZP3LVez9N2dfsjtiJShpeUNfnmhRUtc4Akay",
+  "server_time": "2026-12-06T14:36:32.836Z",
+  "repo": "bundle:bd0b5b995dba28abcda608d68cd30a0b90676407",
+  "commit": "e00fbd21edcffbb793adca7332208b0b60376d62",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
