@@ -1,0 +1,21 @@
+{
+  "wallet": 8502,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QV0PV-15PEB-YZ3VK-24QKR",
+  "submission_id": "01a24bf4-b1c9-7251-bd9a-fb1baef1d697",
+  "title": "Pure Prism",
+  "payout_wallet": "2ZQposncTcTjV5xEwnseb47uDzZ61U516p3gxLBADT6F",
+  "server_time": "2026-12-06T15:24:17.203Z",
+  "repo": "bundle:e48aeb62cfb66de5b26231ee385e532eacfca8b4",
+  "commit": "1ba190c59e61c10685e2373c40671d8a168632ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
