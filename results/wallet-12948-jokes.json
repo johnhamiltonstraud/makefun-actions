@@ -1,0 +1,21 @@
+{
+  "wallet": 12948,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BR1ZE-D5ZD5-B5VEM-TGGFT",
+  "submission_id": "01a24a32-20cb-718b-b244-9ba2bcb19cbb",
+  "title": "Marine Prism",
+  "payout_wallet": "3tJKrLfbgqhftfUHV83aWuaSHK6CtCoStHLanM3p6r5z",
+  "server_time": "2026-12-06T07:12:08.889Z",
+  "repo": "bundle:839a9bfa0e0c5bce49af8f02b258909c41c36b13",
+  "commit": "5969f4a8a1cb8955cb4d6fde639933714fff6bde",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
