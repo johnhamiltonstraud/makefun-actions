@@ -1,0 +1,21 @@
+{
+  "wallet": 13650,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ESZ4N-70DXP-XAGZD-JQGKA",
+  "submission_id": "01a24908-b474-7630-a676-6d72e7f8e4f3",
+  "title": "Candid Orbit",
+  "payout_wallet": "HzFU9sr1dLHsuJL6Jn9q6fZZ7tMnBMuqWqvSpUtii4U1",
+  "server_time": "2026-12-06T01:47:16.968Z",
+  "repo": "bundle:59cd9af661a3ad6ef88f3284801524ab141b843b",
+  "commit": "95f758bb4459964c326458da6deb511b53dd32eb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
