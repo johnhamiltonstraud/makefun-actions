@@ -1,0 +1,21 @@
+{
+  "wallet": 13150,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TEDWJ-E0J12-18TJV-GVJBX",
+  "submission_id": "01a24963-908a-77aa-992f-7b3892f4a664",
+  "title": "Pure Sphere",
+  "payout_wallet": "BwvfTwKgJuK2K6KpJTjQ5jxFTtet6PBgwutF3VkS72d",
+  "server_time": "2026-12-06T03:26:31.546Z",
+  "repo": "bundle:4cb2e4e3a0e627aa5ed53f2aa90a53e731a4a3df",
+  "commit": "25513b2bd644aedbd4615bb2a02bb36273e6b199",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
