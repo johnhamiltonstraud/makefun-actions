@@ -1,0 +1,21 @@
+{
+  "wallet": 3989,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YY7CW-HR3C5-R491W-0A2JP",
+  "submission_id": "01a24c1a-ea6b-72ab-8fb9-8e6bd378d34d",
+  "title": "Limber Plasma",
+  "payout_wallet": "8NL2pLRMNc51aDzUxdFDLLdhgy2cc4hvejDh4sPs8fEy",
+  "server_time": "2026-12-06T16:06:02.072Z",
+  "repo": "bundle:aa902ba478ad8b80d05bd87e636aef6e84ffc192",
+  "commit": "f3b3dcb91c921340f356d3422ffa450b9e59dc7f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
