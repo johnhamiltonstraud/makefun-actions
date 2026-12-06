@@ -1,0 +1,21 @@
+{
+  "wallet": 13520,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W9AMZ-7XMS5-0PFT4-NT4VK",
+  "submission_id": "01a24938-588c-728b-9dbe-e0216c920557",
+  "title": "Civil Zenith",
+  "payout_wallet": "CKLuKje5ipnXA3q3rV5ZDoyCHTuZVcXGH3QVzxVLxWYG",
+  "server_time": "2026-12-06T02:39:19.160Z",
+  "repo": "bundle:c03c59fdb80d534e5c936b57c568e7ff03254226",
+  "commit": "ae3e816c646fcf445ce84a241952f012c2248e1c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
