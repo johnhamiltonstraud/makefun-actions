@@ -2,10 +2,20 @@
   "wallet": 12974,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12974.json not in archive",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:48:17Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4WRM0-093Y1-FGA3F-JR4MS",
+  "submission_id": "01a24a23-9420-7504-ae2d-b25ca7962995",
+  "title": "Hopeful Proton",
+  "payout_wallet": "GToFZTuUAbF9QhCkcY95NgAHPXx77DJMRDSDjHMHZssc",
+  "server_time": "2026-12-06T06:56:15.370Z",
+  "repo": "bundle:00bf0eb02645790e674db1632004fb93adea0877",
+  "commit": "a2dadc7a9e7b867b34a19af9dd691b26b73d8cee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
