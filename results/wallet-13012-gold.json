@@ -1,0 +1,21 @@
+{
+  "wallet": 13012,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MTW8D-HZPR8-8CEPH-GCB39",
+  "submission_id": "01a24a86-4a4f-71ae-bbd9-ca60c1f17a7e",
+  "title": "Pure Vector",
+  "payout_wallet": "4nPUHY9m4GsJT5AGMAGwWZoU7wWbGY2LSUC7jv9cEe88",
+  "server_time": "2026-12-06T08:44:04.552Z",
+  "repo": "bundle:fd60de4fa522f520ceb3caf42e896fd289a086fe",
+  "commit": "6cf3c5a307a14c872963a7e633dc2edb36aa305d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
