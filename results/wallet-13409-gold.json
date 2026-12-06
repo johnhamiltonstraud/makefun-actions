@@ -1,0 +1,21 @@
+{
+  "wallet": 13409,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-G8QD8-GH78M-TZ1Q1-1KVYS",
+  "submission_id": "01a2494a-65bf-7152-919d-52578d361685",
+  "title": "Frank Nucleus",
+  "payout_wallet": "dw75N8c7wkp3MfLePDUUTGWS9GeT9kiphdVGuK1Kwaf",
+  "server_time": "2026-12-06T02:59:01.624Z",
+  "repo": "bundle:bfb9fa5a78c6643129dc50afcd03235eb64ba86e",
+  "commit": "071c71ad707c24c20058bb1f98afd719514df669",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
