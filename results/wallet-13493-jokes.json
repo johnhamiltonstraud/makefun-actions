@@ -1,0 +1,21 @@
+{
+  "wallet": 13493,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MJDH8-GYR45-RS8C0-G56QK",
+  "submission_id": "01a24c16-1f6e-71e3-816c-f281bfeef0f1",
+  "title": "Limber Meridian",
+  "payout_wallet": "FubQ1XopW75KBrYGHVMdcEEavrrmmQymw5txMmF98AXm",
+  "server_time": "2026-12-06T16:00:47.973Z",
+  "repo": "bundle:a786c2baa9789d523c090bb20f3e8619c5cdc347",
+  "commit": "9df1c70159aa64c3715e4064d898f24b25c0d9bb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
