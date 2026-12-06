@@ -1,0 +1,21 @@
+{
+  "wallet": 12818,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V7ZYV-QD5V8-AAWER-ZPR16",
+  "submission_id": "01a24a63-7360-7748-b415-55d6c5502540",
+  "title": "Merry Pulse",
+  "payout_wallet": "2pg3M3dCQDRU2DKyHzvL4qQwugShiWvRGEWgoM3F3MeZ",
+  "server_time": "2026-12-06T08:06:01.215Z",
+  "repo": "bundle:af9cb811ef75196d75c9c000139ecad7bc5e03f8",
+  "commit": "0360a2276490cc6dce536e28946461a91352e755",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
