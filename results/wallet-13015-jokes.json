@@ -1,0 +1,21 @@
+{
+  "wallet": 13015,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-32ZQ8-ZSCYY-EX5KC-XVBKA",
+  "submission_id": "01a249fb-41bd-7022-a3a5-465e05763c8b",
+  "title": "Marine Pixel",
+  "payout_wallet": "F9rYkZnZzKVspmMJhSLj18kTK3prqDKG9BBXCLGH81F2",
+  "server_time": "2026-12-06T06:12:12.763Z",
+  "repo": "bundle:931de9e230706b120073bfd45187760d8422b604",
+  "commit": "9dfaa9a62c895e044e98233ac87d04ad3c87b043",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
