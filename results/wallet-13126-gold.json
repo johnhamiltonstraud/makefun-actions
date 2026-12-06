@@ -1,0 +1,21 @@
+{
+  "wallet": 13126,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-XKPZ8-NC570-PW307-VF51V",
+  "submission_id": "01a24a10-250e-734f-93cf-1db3c03cae18",
+  "title": "Agile Axis",
+  "payout_wallet": "DfsUjMeg7RrPsM31ULguDN8MT5tNDN4bYKtTjZWuYKJk",
+  "server_time": "2026-12-06T06:35:01.661Z",
+  "repo": "bundle:c05f0ae30ee222d2c83d69d702d84d02a04f1c64",
+  "commit": "1233c31bf2e7079aa9e0846baf7b3210f8e9ab3d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
