@@ -1,0 +1,21 @@
+{
+  "wallet": 12697,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X929Q-BSRM0-0HGKG-M35C4",
+  "submission_id": "01a24a9f-6b03-751c-b773-cded4e6710b4",
+  "title": "Oceanic Parallax",
+  "payout_wallet": "Bc6guQ5U9n2bNfjy9TLTpNZTK7tbdtq7rLZC7RfcoTLE",
+  "server_time": "2026-12-06T09:11:31.319Z",
+  "repo": "bundle:751bf0e936ed7e65533b064386eb631d8ac35951",
+  "commit": "2721ae6cfed54c59cad2c722eeff2d00cf5a23a1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
