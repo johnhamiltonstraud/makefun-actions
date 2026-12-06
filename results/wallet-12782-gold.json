@@ -1,0 +1,21 @@
+{
+  "wallet": 12782,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z1JMH-567DX-CAYP8-W6858",
+  "submission_id": "01a24a69-d9a5-769f-9b22-0afadb35b03c",
+  "title": "Pure Mosaic",
+  "payout_wallet": "BmQvZTA4noJaNCRUbdSuZQBDE3gM5sfefciyLbJi15TZ",
+  "server_time": "2026-12-06T08:13:00.693Z",
+  "repo": "bundle:720d6a099576960e0df13521710380ac15ac247e",
+  "commit": "e567c31d24a99ea93599383559ba1b0ab889e849",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
