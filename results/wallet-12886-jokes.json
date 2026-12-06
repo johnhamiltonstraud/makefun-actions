@@ -1,0 +1,21 @@
+{
+  "wallet": 12886,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CZPMC-PYH16-HGTJZ-VQ2X5",
+  "submission_id": "01a24a41-a324-74c7-8730-0cb8226c3ce0",
+  "title": "Limber Zenith",
+  "payout_wallet": "AJXHdeiQCPJ1nTUMYrnMHUW1H5Ryzhqw9aQwzfJKtMZc",
+  "server_time": "2026-12-06T07:29:05.305Z",
+  "repo": "bundle:eaf8665202bd9697800ca92f871c0ed640305cfe",
+  "commit": "aa0d1708f8cdef9c13cd259e81868f8d59a52878",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
