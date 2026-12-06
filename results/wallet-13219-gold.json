@@ -1,0 +1,21 @@
+{
+  "wallet": 13219,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K8H5V-G8JQ3-8561J-GS4TJ",
+  "submission_id": "01a249f1-e63c-75c6-af38-68831ff2999e",
+  "title": "Luminous Magnet",
+  "payout_wallet": "GEfCwU6eBgw4uHymR5dBuuuyWvr1D2UtfQKhVbFpUJUS",
+  "server_time": "2026-12-06T06:01:59.604Z",
+  "repo": "bundle:2b9bb3047d85ee08a73d5d379790919edb1846b4",
+  "commit": "81a9ed7480249fb366653b716e9487b70ab8404a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
