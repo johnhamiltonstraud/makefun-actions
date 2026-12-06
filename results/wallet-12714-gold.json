@@ -1,0 +1,21 @@
+{
+  "wallet": 12714,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-THWZ0-YVTGM-Y4A5Z-A12YP",
+  "submission_id": "01a24b16-b321-711a-8f05-b779a0432d23",
+  "title": "Luminous Apex",
+  "payout_wallet": "Ac4nvC56F3A8xvEFFABNLTc2YpfxnLWo7A5i16ajrBUd",
+  "server_time": "2026-12-06T11:21:48.569Z",
+  "repo": "bundle:095447af73860ecc101494716b876a00c119e231",
+  "commit": "2dc2eed7250c29d40681701a422eecfdbdf0a937",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
