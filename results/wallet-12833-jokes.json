@@ -1,0 +1,21 @@
+{
+  "wallet": 12833,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2RQTY-EH9M5-JAX2A-KN1TS",
+  "submission_id": "01a24a5a-bb24-7735-99e2-f27144d2a122",
+  "title": "Novel Nexus",
+  "payout_wallet": "FM1PToPABxx7mQtV43wkPuwiqskwwAKtBZUv4vuCh52y",
+  "server_time": "2026-12-06T07:56:29.851Z",
+  "repo": "bundle:6d2ce4235533e5afae009b1062e4784b5ae2ab3f",
+  "commit": "cf50df7f88901fcdca41004e33106659455cc2da",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
