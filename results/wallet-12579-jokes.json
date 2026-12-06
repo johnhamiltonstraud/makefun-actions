@@ -1,0 +1,21 @@
+{
+  "wallet": 12579,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VVSCD-Z62YG-505CS-PZYYR",
+  "submission_id": "01a24ae2-28c3-75db-a2ed-b41c3c33c702",
+  "title": "Polar Aurora",
+  "payout_wallet": "Dd8gFaJFGvwgaedZ5cpxzoyPiLwDpfn8knomvf9A4XWr",
+  "server_time": "2026-12-06T10:24:25.269Z",
+  "repo": "bundle:5d3f938404e3bbe04f0c8aa3ad568d2bcbbb68e3",
+  "commit": "375a704721543c30a0b34fa90470ebb4b406aefc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
