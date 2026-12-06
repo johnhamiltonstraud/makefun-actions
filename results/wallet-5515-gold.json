@@ -1,0 +1,21 @@
+{
+  "wallet": 5515,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W7GZV-Z8KQ8-FDHJF-3YZ34",
+  "submission_id": "01a24c14-6af0-73c4-a12c-5e0a28593971",
+  "title": "Modest Filament",
+  "payout_wallet": "HbFwarB2XKAbys4xoVS9xHVBKyp93CEjMio4sCMD29sF",
+  "server_time": "2026-12-06T15:58:56.228Z",
+  "repo": "bundle:fcb5e049d8aa1c3f48ba39e978752c70a70e8f3d",
+  "commit": "f433776aeec17e7a128094210ec862b641a107e4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
