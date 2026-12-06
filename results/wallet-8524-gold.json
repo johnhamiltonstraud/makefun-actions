@@ -1,0 +1,21 @@
+{
+  "wallet": 8524,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AGSSG-XD43Z-7DTX6-6122Q",
+  "submission_id": "01a24bf5-10b7-7250-aa6d-e9b963e0e7d3",
+  "title": "Placid Pulse",
+  "payout_wallet": "DDtYjXfA4xBiBBmBvsRcj6CSqYhgfAE5uHLzKxj6cXhK",
+  "server_time": "2026-12-06T15:24:41.514Z",
+  "repo": "bundle:91fbbc09289235e15be6229248d8d42d7e26032d",
+  "commit": "cefb894da4d4f36f2f412dce03bc8a938483cb7e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
