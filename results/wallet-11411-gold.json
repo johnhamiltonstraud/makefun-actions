@@ -1,0 +1,21 @@
+{
+  "wallet": 11411,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZHPDC-E5RK2-RPAPA-8XS5K",
+  "submission_id": "01a24b65-fa82-7392-b64e-2de7d6bf41bd",
+  "title": "Immense Photon",
+  "payout_wallet": "3cBBXNhmwyPA4zuy3TyAGpiyAQqtJykWethk5NdCiG7o",
+  "server_time": "2026-12-06T12:48:24.186Z",
+  "repo": "bundle:c7d8c47d6e52c1b10b3856289a6bc5998820d6ba",
+  "commit": "cf4e95e67927f9ef93cbf56aa0d58c99a7a026a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
