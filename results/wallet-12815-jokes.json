@@ -1,0 +1,21 @@
+{
+  "wallet": 12815,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1H9QB-4B5HW-P107X-GJH47",
+  "submission_id": "01a24a6a-2450-7477-8bc4-5406e9eb3e59",
+  "title": "Native Equinox",
+  "payout_wallet": "Bm9soQPZnTzb4RmTeTY4M2srukuAG6KEs99WoG7ezFfr",
+  "server_time": "2026-12-06T08:13:19.817Z",
+  "repo": "bundle:d0f37c13f83b7fbde9dfc8f109e13be952f3e61e",
+  "commit": "328fd7bd1f0e9bcf7a1057cab901f9e5e0ee129b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
