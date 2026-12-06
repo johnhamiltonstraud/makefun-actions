@@ -1,0 +1,21 @@
+{
+  "wallet": 12869,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VD8SK-83SA5-3QFE2-5K84K",
+  "submission_id": "01a24a4a-5b5f-75f5-9f99-92a265155e7d",
+  "title": "Austere Lattice",
+  "payout_wallet": "8ox5i1LHmDuFuSyZarZzmPJVN4rjX8SjvPAt5B87pRVo",
+  "server_time": "2026-12-06T07:38:36.757Z",
+  "repo": "bundle:81de8f92416cd0a99aefb91131bac30ebd1dbba7",
+  "commit": "7feb25d90657e4443ea37142acb8a765a2226de0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
