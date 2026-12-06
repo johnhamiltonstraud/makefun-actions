@@ -1,0 +1,21 @@
+{
+  "wallet": 12730,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QJEVW-TR7QV-R38BJ-S1RYW",
+  "submission_id": "01a24a87-bae4-72fc-9038-085df6d08389",
+  "title": "Oceanic Vector",
+  "payout_wallet": "3ybbwtYsHgCGqYrZLsQbXp7DB4NJsS2cE1rs4e1PG1hM",
+  "server_time": "2026-12-06T08:45:38.906Z",
+  "repo": "bundle:6a998517e62149b1591b3429d28da55a5cc47d47",
+  "commit": "c04c4ada5ab6528664a455e6ed01dac92476d32c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
