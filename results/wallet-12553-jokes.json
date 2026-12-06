@@ -1,0 +1,21 @@
+{
+  "wallet": 12553,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YNW7N-89E2T-4JQDJ-NRBW6",
+  "submission_id": "01a24b08-50d1-7623-b355-d5a36b96d6fb",
+  "title": "Deft Pulse",
+  "payout_wallet": "9HPPtq4sXQvRtLFwkRWbnn7eZbwSQTrsV4rJBPQ9PbHx",
+  "server_time": "2026-12-06T11:06:05.896Z",
+  "repo": "bundle:f5703e5da700e0e049de2a8cf61bd4fb176c7dd5",
+  "commit": "296661c6f4d6a18e18bea5feb863af1ff8962be3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
