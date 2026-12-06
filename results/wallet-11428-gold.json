@@ -1,0 +1,21 @@
+{
+  "wallet": 11428,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3RXEB-R392W-7VX5H-G7TZJ",
+  "submission_id": "01a24b74-3638-7068-99f6-50290ac0b7b2",
+  "title": "Open Palette",
+  "payout_wallet": "GbyACzxWvaENCnALn4svdV3mexQRufVvUz9W61oCejAv",
+  "server_time": "2026-12-06T13:03:56.978Z",
+  "repo": "bundle:87ae3d6291aef71bb04ed9a63b4c17670e899307",
+  "commit": "3466d06628fe11ebbbf8f867f660b2053dc71136",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
