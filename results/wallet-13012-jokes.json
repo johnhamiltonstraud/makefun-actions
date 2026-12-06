@@ -1,0 +1,21 @@
+{
+  "wallet": 13012,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SFX2S-JDNQ3-VMA54-7CGG6",
+  "submission_id": "01a24a0a-5e2e-701d-98e5-c28528498713",
+  "title": "Onward Plasma",
+  "payout_wallet": "4nPUHY9m4GsJT5AGMAGwWZoU7wWbGY2LSUC7jv9cEe88",
+  "server_time": "2026-12-06T06:28:43.174Z",
+  "repo": "bundle:fbbaa9c30b975dab69d47ebdb4e9a4411e9e5f88",
+  "commit": "cce9ca39c6fd90480e72f30eb21f79ce78ea0fda",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
