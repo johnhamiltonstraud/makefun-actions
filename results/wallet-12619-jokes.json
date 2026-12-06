@@ -1,0 +1,21 @@
+{
+  "wallet": 12619,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3ZQHE-AK60Y-677FJ-N7GKG",
+  "submission_id": "01a24ad8-99a3-774d-8086-ed5673b345bd",
+  "title": "Frank Proton",
+  "payout_wallet": "2NcBzACJEHrngmLXFsMnmUN5jd2xXXkQrysFhKC5WMMT",
+  "server_time": "2026-12-06T10:13:58.811Z",
+  "repo": "bundle:2d8482d40205431deae2200d8a70f3b62e0d513d",
+  "commit": "812c44937311d4794ce417c6676e6b7f5826585f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
