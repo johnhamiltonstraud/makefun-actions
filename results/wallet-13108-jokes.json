@@ -1,0 +1,21 @@
+{
+  "wallet": 13108,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RYDA2-YK43J-0WP9A-W9F78",
+  "submission_id": "01a2497f-37f7-77dc-994a-f6e18177c096",
+  "title": "Cardinal Mirror",
+  "payout_wallet": "9cDuYv23Cwbr8G2aQ6aLnponDVprvcqga5VyAJJWDXnW",
+  "server_time": "2026-12-06T03:56:43.884Z",
+  "repo": "bundle:2de34762aa8f5531ae51471ca17883e8c4aa5dd4",
+  "commit": "c6cc6d7584115fb84d1c8ad6a1aa9a7185e9db47",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
