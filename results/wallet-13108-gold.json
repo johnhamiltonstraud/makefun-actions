@@ -1,0 +1,21 @@
+{
+  "wallet": 13108,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BE15G-GWSXG-TWR34-H72KT",
+  "submission_id": "01a24a11-a203-7387-8945-71991ee6c8ac",
+  "title": "Fair Pulse",
+  "payout_wallet": "9cDuYv23Cwbr8G2aQ6aLnponDVprvcqga5VyAJJWDXnW",
+  "server_time": "2026-12-06T06:36:39.291Z",
+  "repo": "bundle:22e27052dd823f30a7463d232479b50a498c47f9",
+  "commit": "0535d7adfd6c05d6076c21006709af7cb3008300",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
