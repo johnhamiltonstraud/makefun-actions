@@ -1,0 +1,21 @@
+{
+  "wallet": 12670,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HF2JS-H6SGE-ES4W6-51MTH",
+  "submission_id": "01a24aaa-e137-7634-bb33-ccae966d8de9",
+  "title": "Limber Magnet",
+  "payout_wallet": "6Y6qefC9EuCJ2Ywediaq43fMpEptXPctuPsDfCDKv5Yt",
+  "server_time": "2026-12-06T09:24:02.478Z",
+  "repo": "bundle:dc5559b65b23ff31bf92a6a863827070471fca6b",
+  "commit": "f0b805578417fb260f79a346448f7bbac640b501",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
