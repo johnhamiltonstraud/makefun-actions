@@ -1,0 +1,21 @@
+{
+  "wallet": 12516,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QV3KF-ZTJ5K-0PG18-M6A21",
+  "submission_id": "01a24bba-9e27-73ec-ab65-577cf5511f3a",
+  "title": "Cardinal Nexus",
+  "payout_wallet": "HfVyDmqHU3EYeBHJJWB2cKBRPxE8FfLKTfoeWjRftUHY",
+  "server_time": "2026-12-06T14:20:51.105Z",
+  "repo": "bundle:631c99f7fbf1f700ddb6247c461625476689520b",
+  "commit": "879a3e6d883c028663df65ff51f81177b104b950",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
