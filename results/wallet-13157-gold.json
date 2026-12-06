@@ -1,0 +1,21 @@
+{
+  "wallet": 13157,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GCXQP-QDW86-G4V77-T9E9X",
+  "submission_id": "01a24a81-efa4-7166-8681-1aec633930dc",
+  "title": "Cardinal Galaxy",
+  "payout_wallet": "56BogLh4vJWq6gVikwkJ8sSAkXBkHR3pTi759oHHcZrd",
+  "server_time": "2026-12-06T08:39:19.195Z",
+  "repo": "bundle:be8d0c0668fa2fa4b4d837208e279684d7d8086c",
+  "commit": "3c72cac9eff5cb54ae7ecc88a6f5ce205eccc7aa",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
