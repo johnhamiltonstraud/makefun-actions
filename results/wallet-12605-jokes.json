@@ -1,0 +1,21 @@
+{
+  "wallet": 12605,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1WJK1-08HN9-D7EA4-G7621",
+  "submission_id": "01a24ad9-3072-7310-9b2f-14a6f76743b0",
+  "title": "Constant Sonar",
+  "payout_wallet": "HBLBCFR9J7YgnYJD2FNb3MVd6cN9CQLgbmcxZ2dCz6Eg",
+  "server_time": "2026-12-06T10:14:36.903Z",
+  "repo": "bundle:994333962c42d360f6562da1de5f3a914a029019",
+  "commit": "072176f3d79cb7ac8d5feb8e8411ee38bfc9d1a8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
