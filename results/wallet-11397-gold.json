@@ -1,0 +1,21 @@
+{
+  "wallet": 11397,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-75SGQ-ZGX9P-0ZYVR-FSDG5",
+  "submission_id": "01a24b8e-8ec1-77ea-9f66-1a40f56e27ae",
+  "title": "Blithe Flux",
+  "payout_wallet": "7L59xZEMeZo4ueFt23UBczhwDP8CEkV1qrLxjH53ChLq",
+  "server_time": "2026-12-06T13:32:43.577Z",
+  "repo": "bundle:51b9d53f07b8bf495b3d173441b2509ea3b085d4",
+  "commit": "036621385a473cd2e4d58504019cf801664ae679",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
