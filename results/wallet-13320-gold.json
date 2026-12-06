@@ -4,8 +4,8 @@
   "bounty": "gold",
   "status": "not-submitted",
   "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13320-gold.log artifact)",
+  "step": "build",
+  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
   "lanes_tried": "codex",
-  "at": "2026-12-06T04:15:02Z"
+  "at": "2026-12-06T04:24:37Z"
 }
