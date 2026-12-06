@@ -1,0 +1,21 @@
+{
+  "wallet": 8400,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-APM9J-XNJN8-70VC7-A1A2J",
+  "submission_id": "01a24c02-14b2-772e-9117-55d832951c29",
+  "title": "Graceful Zenith",
+  "payout_wallet": "HTKTeqP3LmovaMSUxD84pDDCx8AD57AqkDp62v9UzgKn",
+  "server_time": "2026-12-06T15:38:54.499Z",
+  "repo": "bundle:cd7164d829eac99ab56e583d5a3d386baa5c7e58",
+  "commit": "1d65fb4de80b7397fd29ab9ecf611948afd0dbd6",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
