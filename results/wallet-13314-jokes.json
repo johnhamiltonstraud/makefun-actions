@@ -1,0 +1,21 @@
+{
+  "wallet": 13314,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-D8MPP-HDQ88-3AH45-C7TZK",
+  "submission_id": "01a24917-b572-772a-a31c-99bf8b4ebd92",
+  "title": "Patient Palette",
+  "payout_wallet": "Dvhbw5hJkbp85Q5i7wrwgWriAKdm1FW2mj1ZYkhZeYNv",
+  "server_time": "2026-12-06T02:03:39.866Z",
+  "repo": "bundle:c40090f20480ed443e8da4aacec35db511bd4e2e",
+  "commit": "b4a0ceda4982d7b0e03b435e8b408b90afa88121",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
