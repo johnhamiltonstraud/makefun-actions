@@ -1,0 +1,21 @@
+{
+  "wallet": 12829,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BYGD7-FFT6V-0710K-GSR01",
+  "submission_id": "01a24af9-c848-72e0-b396-67026282c1e1",
+  "title": "Fresh Galaxy",
+  "payout_wallet": "CJSejgCg5coX3bMYSqDStwH9uzaD8aofKkRRydcX2V5d",
+  "server_time": "2026-12-06T10:50:13.430Z",
+  "repo": "bundle:440aa4e0ff84406ce6558a94d42aa430f1c90e68",
+  "commit": "4cc0c86f7333ec47845dd72a6881e0694ab16ea4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
