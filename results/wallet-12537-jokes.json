@@ -1,0 +1,21 @@
+{
+  "wallet": 12537,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C2H26-VPJ9E-1A25A-9ET0M",
+  "submission_id": "01a24b0f-c337-70ad-99c1-eef28f5b21ae",
+  "title": "Cosmic Magnet",
+  "payout_wallet": "A6f4EjWaqh6njTctqa8L7GJAidT6vhArC5n1CWAnSC1r",
+  "server_time": "2026-12-06T11:14:13.899Z",
+  "repo": "bundle:14335045ff2427134e7488f36bcbcc01f91f0498",
+  "commit": "c2b04c0cea7ad41f4e7f2bbb41ad6d99dff20a4a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
