@@ -1,0 +1,21 @@
+{
+  "wallet": 12707,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y05AZ-F9EV8-M02EW-MWKGX",
+  "submission_id": "01a24b1a-92ac-7381-abd0-7c1b4e473393",
+  "title": "Fair Eclipse",
+  "payout_wallet": "jXrE5pSvqRqPXohSSK6KC6HwU9iwLoGzqZ1pAosTEUw",
+  "server_time": "2026-12-06T11:26:02.404Z",
+  "repo": "bundle:86af4d80580f7da6ae3441633a7e9ed4da9706e0",
+  "commit": "1d9fb7446483798c2a5e7085b79a3f658c43f501",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
