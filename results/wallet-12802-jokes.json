@@ -2,10 +2,20 @@
   "wallet": 12802,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w12802-jokes.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T15:05:24Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P43JN-5906D-KPRCQ-MYVKS",
+  "submission_id": "01a24be6-e5d9-76ed-9ac4-24782b68fcac",
+  "title": "Acute Axis",
+  "payout_wallet": "8uyDMbN6MJSSKUwwVmj7uhgJrtU9kbWfJtRBMs9V5Pne",
+  "server_time": "2026-12-06T15:09:13.039Z",
+  "repo": "bundle:42c3544e08a22cfb47c4df09aad7f6e41bcf6df0",
+  "commit": "9ff8d1e9286eac353fc947a227e920d0c3206412",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
