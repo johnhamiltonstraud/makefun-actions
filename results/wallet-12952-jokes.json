@@ -1,0 +1,21 @@
+{
+  "wallet": 12952,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-YK994-Z25FJ-440XN-PHXEN",
+  "submission_id": "01a24a31-b65c-71dc-97f1-5f26c4af35a0",
+  "title": "Marine Filament",
+  "payout_wallet": "EYxjPxvjdj2uUQGWJDkuF4kLjRuEKavBZQFxMNpcRzVQ",
+  "server_time": "2026-12-06T07:11:41.644Z",
+  "repo": "bundle:0d610b437b189deb98306845f625dd3f604c70b3",
+  "commit": "87f95bf94b1560df01b704ea8c7a9f9274c789d1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
