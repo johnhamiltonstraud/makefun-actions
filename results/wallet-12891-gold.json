@@ -1,0 +1,21 @@
+{
+  "wallet": 12891,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6JP1F-FQ0BW-1RW3Z-7J8RN",
+  "submission_id": "01a24a37-b799-7125-a191-b3a98528c43e",
+  "title": "Boreal Nucleus",
+  "payout_wallet": "GqE6y6PseAAWUUERukoUC7boqxkzGWJtje7eu9pS2JWG",
+  "server_time": "2026-12-06T07:18:15.185Z",
+  "repo": "bundle:b6c04688c412f7d2b9f6973dc62a89d1b1749bba",
+  "commit": "283829fadd594ecba6a05c1bc614cdecb6d7da40",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
