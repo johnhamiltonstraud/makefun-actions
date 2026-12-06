@@ -1,0 +1,21 @@
+{
+  "wallet": 12533,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J29NE-THC8Y-DMDSH-J82XW",
+  "submission_id": "01a24b13-0a31-7201-b180-1df63b0bd352",
+  "title": "Blithe Aurora",
+  "payout_wallet": "EgciPto2CgzKd9Hnb1hNCGWCD29otXtdXnp8pexheRTi",
+  "server_time": "2026-12-06T11:17:48.717Z",
+  "repo": "bundle:53b6bc8e031a2ced2ffc630f11d4f03acad38c58",
+  "commit": "b6ac002386297aa2eb51bf838050d38efd03b026",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
