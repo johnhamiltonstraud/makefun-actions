@@ -1,0 +1,21 @@
+{
+  "wallet": 13062,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DTZ2S-0B0M7-Y0QXE-ENCD3",
+  "submission_id": "01a249d1-b27a-7019-bd39-5d41bcf75b83",
+  "title": "Deft Nova",
+  "payout_wallet": "EPCQa364Btnw2zcw1RrvuXxgy6mkM8Nr85R6McwayRC9",
+  "server_time": "2026-12-06T05:26:49.196Z",
+  "repo": "bundle:e2739dcc562b8e32760efab01fd03020c3cc5a22",
+  "commit": "2d27546475923bf8f7a88c169ec5073b6691f91d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
