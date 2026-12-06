@@ -1,0 +1,21 @@
+{
+  "wallet": 13910,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VDBK9-3A8KZ-FEANH-KG7DN",
+  "submission_id": "01a248b1-f9a1-77cf-8ed8-b35ea34f6992",
+  "title": "Azure Lemma",
+  "payout_wallet": "4q4W5k7EHcLnEon5wA23awMQd9ABvuDRSw4CDf31AHbT",
+  "server_time": "2026-12-06T00:12:33.046Z",
+  "repo": "bundle:e94864162dc5626bb5e843d7c44a45022d30a5c7",
+  "commit": "26a543222b70a2345bedff0047848aeabdbcca10",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
