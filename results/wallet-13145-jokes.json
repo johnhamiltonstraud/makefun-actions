@@ -1,0 +1,21 @@
+{
+  "wallet": 13145,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CABTC-MZ2JB-MDQY8-9VN7X",
+  "submission_id": "01a24a04-8e2a-7462-a1ed-36bdb2a792de",
+  "title": "Plain Pinnacle",
+  "payout_wallet": "3BwMQgJFdpXW8uhe1kMM1mPch9faTsaf9AfXWHrrd68m",
+  "server_time": "2026-12-06T06:22:22.241Z",
+  "repo": "bundle:9cee6108d30e100b7a61783b10596943ce4f543e",
+  "commit": "206a096561badd035cbeab269628d3191a7801ab",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
