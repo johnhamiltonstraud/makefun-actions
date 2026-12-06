@@ -1,0 +1,21 @@
+{
+  "wallet": 12900,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6F73T-0X407-X5Y2K-PF5FD",
+  "submission_id": "01a24a37-3d42-759e-a5b4-f22ff7eb0ed0",
+  "title": "Deft Parallax",
+  "payout_wallet": "EkrVTXEZv9XNwHFbjBDPotZT6fe4Wxi4P7aHRq8w31xk",
+  "server_time": "2026-12-06T07:17:43.863Z",
+  "repo": "bundle:4478b97690cbf813b40df5b62db0a27e32dfd3f6",
+  "commit": "58adbb2f27c0a14f307a9abaa1b7fbdcb2d9b48d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
