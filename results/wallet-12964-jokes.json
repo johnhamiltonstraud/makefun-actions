@@ -1,0 +1,21 @@
+{
+  "wallet": 12964,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KETWF-ABC25-92PRM-3KHAV",
+  "submission_id": "01a24a3c-4d68-70a3-85f7-f995cd3e41ea",
+  "title": "Acute Photon",
+  "payout_wallet": "Gbr5dHsAHxUM8fPJgmhfS3AbKL6QgvXNkq9dcXqTurh7",
+  "server_time": "2026-12-06T07:23:15.466Z",
+  "repo": "bundle:907bdbb1c5cb58f342a00534af2392b93ceb62bd",
+  "commit": "8946a278261d66dd449a09cdb210512727a60811",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
