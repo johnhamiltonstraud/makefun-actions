@@ -2,10 +2,20 @@
   "wallet": 13305,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:42Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WMKNZ-1MX6G-MBKH2-AJGTG",
+  "submission_id": "01a249d3-b8c0-752b-82de-3b4f5a697e4f",
+  "title": "Onward Aurora",
+  "payout_wallet": "Cq5QApd1uEfpCC5p8NbaxW8Ty67K77Mu1bn46mk41Nnf",
+  "server_time": "2026-12-06T05:29:01.877Z",
+  "repo": "bundle:199aa6c013e872ec63d47d23c5c36f31d6dbcf70",
+  "commit": "0d19e93981e2c91709a3fc92687a6bb722d42ba1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
