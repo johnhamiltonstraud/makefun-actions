@@ -1,0 +1,21 @@
+{
+  "wallet": 13149,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-AYMRZ-NP316-W1355-3MKG1",
+  "submission_id": "01a24a07-2c96-7464-9dd2-30e564ddacd3",
+  "title": "Luminous Glyph",
+  "payout_wallet": "Cwa7enPvPDavtc2nVs9849xmaPA5Gm3cDbbn2udNnxoc",
+  "server_time": "2026-12-06T06:25:13.392Z",
+  "repo": "bundle:f42474ff8ece5618775a0ad4d060cb8880ba5a37",
+  "commit": "62e24b7e4f0a08d26934f654526fe8f7864ca0e2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
