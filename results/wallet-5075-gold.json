@@ -1,0 +1,21 @@
+{
+  "wallet": 5075,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-35BXV-E63VH-ADEAD-MZ172",
+  "submission_id": "01a24ad7-c35c-77e6-b492-7874047d3a31",
+  "title": "Native Lever",
+  "payout_wallet": "HoTMZSmpk3RRGY8sv5Ud77x3fVC7qosDg3BBzr5hNu3J",
+  "server_time": "2026-12-06T10:13:03.941Z",
+  "repo": "bundle:f00f874a118310ff26b02e0f7d214ebc88f0b109",
+  "commit": "bf3a3ecfbd1e88000af5cfc0bbc8033f67088753",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
