@@ -1,0 +1,21 @@
+{
+  "wallet": 13916,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9DBQV-MTBXK-XAMPH-JPYTR",
+  "submission_id": "01a248ac-82db-705d-8a41-55d6051fb368",
+  "title": "Candid Obelisk",
+  "payout_wallet": "BwrUwNtPBs26po7fDfLKMEy83yF7wRWGKzqBbJmmJsdg",
+  "server_time": "2026-12-06T00:06:34.956Z",
+  "repo": "bundle:26f5685a261a829d9e18f535c32a265088af016d",
+  "commit": "2971da5265639ed997beb6bcfdb5f6e8d556a023",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
