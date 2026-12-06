@@ -1,0 +1,21 @@
+{
+  "wallet": 12620,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-S1GC6-XY7CS-5EB6D-2HMMC",
+  "submission_id": "01a24ad2-e4d4-7315-9a5b-bbe3f36e1d18",
+  "title": "Marine Sextant",
+  "payout_wallet": "Hf73d4UDbAsncfcdGJDB3oDPWTFnhveGfcC7RLoU4Dpf",
+  "server_time": "2026-12-06T10:07:44.844Z",
+  "repo": "bundle:28906251139da835552d038a643a7e432d1c54c5",
+  "commit": "0d8f82789318e25e1e8c18a19187ee7e652c23ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
