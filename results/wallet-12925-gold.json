@@ -1,0 +1,21 @@
+{
+  "wallet": 12925,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1MJCZ-H0HQG-7GJ3B-9MKGP",
+  "submission_id": "01a24a2d-728d-71a2-bf26-164a19af91e3",
+  "title": "Limber Cipher",
+  "payout_wallet": "5fJqLS3gtj1qXkRzdn3w6g5KYxp9UWZReipkG9zQLuco",
+  "server_time": "2026-12-06T07:07:02.145Z",
+  "repo": "bundle:3eb9342039d26d80a89f1d796c5c615127ee983d",
+  "commit": "9461f9d7c06a15950586805d7bed3f6a74a5304c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
