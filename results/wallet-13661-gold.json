@@ -1,0 +1,21 @@
+{
+  "wallet": 13661,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z687Z-SMCSQ-GNMJ5-3M7XS",
+  "submission_id": "01a248f8-1671-779e-b129-caf12baee0e4",
+  "title": "Prime Radius",
+  "payout_wallet": "9GMTNLC2U41YhgM8zmdvvou4Bh4DpvWeah3jNmfC2r1c",
+  "server_time": "2026-12-06T01:29:07.875Z",
+  "repo": "bundle:92b9255612b685a6b995e7ecfc498ef930d55483",
+  "commit": "65985e1d7422dacfa558eee31e16b1122c1bedba",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
