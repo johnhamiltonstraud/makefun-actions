@@ -1,0 +1,21 @@
+{
+  "wallet": 13081,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2BRF2-3PRXD-G78J6-9Z52Z",
+  "submission_id": "01a24a42-22df-75c4-b766-7440288766cd",
+  "title": "Cogent Corona",
+  "payout_wallet": "GtAymXMNpTeYQq2JWizhzGnVsX6pdZUbd1zZEc7kpNU8",
+  "server_time": "2026-12-06T07:29:38.008Z",
+  "repo": "bundle:b6feb6b241bc519e40f1b8fc5cdc555cf0e55f1a",
+  "commit": "f2df4cfa0e1bde0774e6ca75eccd3515afffca2d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
