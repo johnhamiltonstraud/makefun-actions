@@ -1,0 +1,21 @@
+{
+  "wallet": 13468,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3P9HY-ACPEV-5HNXR-PQSQA",
+  "submission_id": "01a2493c-f5d3-71f8-8b00-b310f9504036",
+  "title": "Polar Plinth",
+  "payout_wallet": "BA9bZmBKFBLEoY9WtuH6cqqtaAsdwv9SLu5xqqRtmZMV",
+  "server_time": "2026-12-06T02:44:21.557Z",
+  "repo": "bundle:dcc59fe772de701a1cdb3549b23c62f3be2c1321",
+  "commit": "5684cc9271abef42038de0e6b59ac3f5dd479ee4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
