@@ -1,0 +1,21 @@
+{
+  "wallet": 12811,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3RTT0-4FASG-WVGGK-RA1PP",
+  "submission_id": "01a24aed-1c81-75a3-8118-86700b20665d",
+  "title": "Lucid Delta",
+  "payout_wallet": "GnDDnSZFWN2m2iQvvvZbV3TNAJEW5E8KDEGxFmMm27vb",
+  "server_time": "2026-12-06T10:36:22.993Z",
+  "repo": "bundle:44bcd9d11e5e923ced8e222fe7d36235be67a32b",
+  "commit": "bc77c0d305ffc0d287b4f9262d2226309a8b7d8a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
