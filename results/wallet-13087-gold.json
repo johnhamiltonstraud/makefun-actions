@@ -1,0 +1,21 @@
+{
+  "wallet": 13087,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GEDRN-CPWZG-1VTTQ-AQ6J1",
+  "submission_id": "01a24a1e-c5ef-7386-a273-3ca891bb0006",
+  "title": "Luminous Lever",
+  "payout_wallet": "7KYQb2WC5mwq2Ro8AqsemkB6XdwYhv6V2bAbEEMnkRCp",
+  "server_time": "2026-12-06T06:51:00.457Z",
+  "repo": "bundle:646c79f7231bc5ba3ea9852fb12b5a2a350de7fa",
+  "commit": "4a8047a2cc7ac3e1eb66885ff9b4b61542228824",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
