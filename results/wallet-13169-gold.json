@@ -1,0 +1,21 @@
+{
+  "wallet": 13169,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-WA3FK-JSD9D-SHVEZ-JTV1G",
+  "submission_id": "01a24a01-2cbb-7471-9c7d-f53653e5b28b",
+  "title": "Agile Lever",
+  "payout_wallet": "BXyUDF5ybgaDhYg9sDddukLHsBqiMRUjS5hPaboQe3LT",
+  "server_time": "2026-12-06T06:18:40.689Z",
+  "repo": "bundle:a1b5f20e916005853ec1092b9605190140a6aeb0",
+  "commit": "c3ae64df7534f0db3098b455e898c20846953bdf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
