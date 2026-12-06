@@ -1,0 +1,21 @@
+{
+  "wallet": 12733,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VNTQZ-QMDSF-JF3PR-TKCM5",
+  "submission_id": "01a24b08-63cc-70d2-96cd-55d3a9d3a597",
+  "title": "Cardinal Orbit",
+  "payout_wallet": "6srVbb918YP6Li35wfgbbBQye6zzfrmgzJYVKVpZDZfp",
+  "server_time": "2026-12-06T11:06:10.740Z",
+  "repo": "bundle:d608eb20052a332b845bbe1236b9b64a5edfc566",
+  "commit": "80e0ff1cd600c01b66e1bf44edc96c6fdac717e0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
