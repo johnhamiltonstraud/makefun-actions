@@ -1,0 +1,21 @@
+{
+  "wallet": 12804,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-21TWS-PJ4B5-T4EJ3-XY96N",
+  "submission_id": "01a24a69-471e-7097-aaa0-46ac87418a5a",
+  "title": "Neat Ember",
+  "payout_wallet": "2npsMBKVG6ZwfrS8UBEFibwzzdcfVJPZDyStiAwuF3x3",
+  "server_time": "2026-12-06T08:12:23.185Z",
+  "repo": "bundle:cd8417113cf6609e3083eea953505fd420f1b40e",
+  "commit": "e2fec71a065ef01ecaa98b7570abc17f28db32c8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
