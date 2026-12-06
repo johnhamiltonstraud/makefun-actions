@@ -2,10 +2,20 @@
   "wallet": 13310,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:52Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Y18N9-5BK8Y-PQQ73-9CBQJ",
+  "submission_id": "01a249d3-09f4-7342-ab0b-48e2eb95bccd",
+  "title": "Luminous Relay",
+  "payout_wallet": "D7etJSKuDAhHYVYVqPU6N32w5LnjZjk6VeMDeZYdFDve",
+  "server_time": "2026-12-06T05:28:17.129Z",
+  "repo": "bundle:98ab888158c9ce04394be29393294efa09ed3aab",
+  "commit": "6cfc20a608eb82155db27f5ff9e459329ce29387",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
