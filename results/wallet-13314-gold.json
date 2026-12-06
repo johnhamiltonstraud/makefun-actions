@@ -2,10 +2,20 @@
   "wallet": 13314,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:22Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KP5EJ-682X2-X2C84-49W46",
+  "submission_id": "01a249d2-ecba-7458-ac77-e83b210feedd",
+  "title": "Proper Index",
+  "payout_wallet": "Dvhbw5hJkbp85Q5i7wrwgWriAKdm1FW2mj1ZYkhZeYNv",
+  "server_time": "2026-12-06T05:28:09.636Z",
+  "repo": "bundle:ebbaeb5756560b96a099aa44ae0bba79fa690dc7",
+  "commit": "3823031ea7e83a7a8133ae9a1c2084bfb1557fd9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
