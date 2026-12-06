@@ -1,0 +1,21 @@
+{
+  "wallet": 12577,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z1AF1-SPYT2-3S48V-RE447",
+  "submission_id": "01a24aeb-73de-735c-b675-af509d2639ef",
+  "title": "Ardent Horizon",
+  "payout_wallet": "5JnqunvdqEqNesxPPQBh2MEqjuoq7RZH1SXsEy5hD3KJ",
+  "server_time": "2026-12-06T10:34:34.326Z",
+  "repo": "bundle:d29484c16c3a0664147ec3e831b0c4ecfb51c7bb",
+  "commit": "696b69f50437e44fe6b61c64dcde990df97c9e51",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
