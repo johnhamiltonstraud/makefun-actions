@@ -1,0 +1,21 @@
+{
+  "wallet": 13009,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-DT4TB-13QAW-GGTGH-16PKZ",
+  "submission_id": "01a24a8e-fd84-751f-a4e2-1bd537b0c06f",
+  "title": "Civil Oscillator",
+  "payout_wallet": "3MUGRKqqK9ajowPAKP6NuFbrY15P7qdmr9Aqof34wE58",
+  "server_time": "2026-12-06T08:53:34.719Z",
+  "repo": "bundle:086a458c233188e1e06c622198cf263ed3b9744c",
+  "commit": "97cd5fb7313f11b7d9131d6af5fc1035d886018b",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
