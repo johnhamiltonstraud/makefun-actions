@@ -1,0 +1,21 @@
+{
+  "wallet": 13633,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QCPZ1-JK928-8DKMD-WC07M",
+  "submission_id": "01a24c11-ac5e-7570-9914-61913951852f",
+  "title": "Exact Foundry",
+  "payout_wallet": "2eLiTda8nSjiWVwVF8YXQZRB9eMreLqXS9fCfBYePgD6",
+  "server_time": "2026-12-06T15:55:56.372Z",
+  "repo": "bundle:eb7140eb4cda19101c6bab01fdfe1770f0511306",
+  "commit": "ca463573501b3b89306d0985567b691bebf2c472",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
