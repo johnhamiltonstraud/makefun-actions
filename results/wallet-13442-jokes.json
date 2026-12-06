@@ -1,0 +1,21 @@
+{
+  "wallet": 13442,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TE1F1-XF0A3-5ENHH-RJRAQ",
+  "submission_id": "01a248eb-b12f-75b2-9571-be0a5d9c2923",
+  "title": "Fervent Index",
+  "payout_wallet": "3uWUDVHJ4zTS4upx5isayZRPNE2RByCEMVFNpKEE9JZ7",
+  "server_time": "2026-12-06T01:15:35.559Z",
+  "repo": "bundle:4ae904a181ef720a6e011357805edd46a4c9a4c4",
+  "commit": "500d5aa8db70bb5c76f158841337b976e0c411d8",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
