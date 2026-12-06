@@ -1,0 +1,21 @@
+{
+  "wallet": 13798,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZTS50-JGQS7-CHXT4-MDJ6K",
+  "submission_id": "01a248d4-352e-725c-8c80-4f2ce64fa5ca",
+  "title": "Neutral Lens",
+  "payout_wallet": "FXPCWqVdAw9wJj11skquRtBS4AZqeug8hTCcmtCQJSG4",
+  "server_time": "2026-12-06T00:49:56.517Z",
+  "repo": "bundle:95bb6555449f6901080c15a54c50265e69f7baf8",
+  "commit": "b92db9f7cb725db183e3b178d10d725109c95c33",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
