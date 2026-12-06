@@ -1,0 +1,21 @@
+{
+  "wallet": 12924,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q7T25-MASYR-0SVFC-TMXZP",
+  "submission_id": "01a24a2d-9b9d-756a-85df-27249e6dbaaf",
+  "title": "Limber Plinth",
+  "payout_wallet": "43hma4RVWWtnivuLusJuG7ciNt9qe6d2S5h2EvL6srAr",
+  "server_time": "2026-12-06T07:07:12.657Z",
+  "repo": "bundle:e921df061a6174bd25b6741719d38c1082d4b921",
+  "commit": "95a06c6f5a4f6946f13bb37f6286d90c03743052",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
