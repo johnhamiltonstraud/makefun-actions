@@ -1,0 +1,21 @@
+{
+  "wallet": 12874,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-0V7YN-B6MT2-SCS0W-SHXXV",
+  "submission_id": "01a24a49-c1f0-75b5-a255-2e838e212780",
+  "title": "Mild Gauge",
+  "payout_wallet": "AGNr7u9UU2ujHJivTdMwTuET5GH7vdKvB6Y2hiTKqUo1",
+  "server_time": "2026-12-06T07:37:57.472Z",
+  "repo": "bundle:e9b17920a6cfd97a4c6c96e0bd4240ac10596caa",
+  "commit": "efa9fbe00dcd0024489347362b4a120035d7d767",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
