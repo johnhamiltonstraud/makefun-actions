@@ -1,0 +1,21 @@
+{
+  "wallet": 13352,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CJ2X2-3RV69-RA6CE-AAZ0K",
+  "submission_id": "01a24979-9af0-71e3-a6bf-683f2aca1e47",
+  "title": "Frank Lattice",
+  "payout_wallet": "99ADUoCQV2vcmj5ZBCfHzZRUrqjsWEMrULa8abnjceBN",
+  "server_time": "2026-12-06T03:50:36.002Z",
+  "repo": "bundle:b75e4495aaf3e76201dd8b057dca4a0a566b97de",
+  "commit": "fec7016a10a2cafb340bbeaac90e76cf5c9d6504",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
