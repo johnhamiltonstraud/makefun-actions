@@ -2,10 +2,20 @@
   "wallet": 13001,
   "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
   "bounty": "jokes",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "prompt",
-  "error": "gen-wave5-prompt failed",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:50:59Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HZW7M-SWXKX-XZDHN-16B39",
+  "submission_id": "01a24a23-e2aa-72fa-b32a-65decad6a75b",
+  "title": "Cogent Gradient",
+  "payout_wallet": "Cp8VQ48N6w2fwSvevwKFx9FCJPhvhoKTWzXx4qipUue7",
+  "server_time": "2026-12-06T06:56:35.483Z",
+  "repo": "bundle:b804a0ac34c6ded18327a083bfa7aa35f5786d99",
+  "commit": "d61b5f6d63a7294b7412f945ec639fd2c3c60ba9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
 }
