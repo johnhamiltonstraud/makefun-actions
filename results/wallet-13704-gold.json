@@ -1,0 +1,21 @@
+{
+  "wallet": 13704,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H2FEF-X1ZYM-0BJ5W-D5WQH",
+  "submission_id": "01a248f3-cf59-77e9-b907-6359cb48acb8",
+  "title": "Mindful Nova",
+  "payout_wallet": "AK39ctwWLDv8GBsDNf1WvVqrVDfRMiQYqQSEqedSg8sm",
+  "server_time": "2026-12-06T01:24:27.588Z",
+  "repo": "bundle:1990a3369aa52d34d58201c567059fc6690c07d3",
+  "commit": "b8f7e19ea99b515cb2160e470f90c5e0eeaaf510",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
