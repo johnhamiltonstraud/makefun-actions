@@ -1,0 +1,21 @@
+{
+  "wallet": 5897,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BPQZC-JRSCS-32ZGM-7RPCJ",
+  "submission_id": "01a24bc4-27ed-77bf-baf8-14f624528bea",
+  "title": "Mindful Zenith",
+  "payout_wallet": "AqSjSS9wcWfQQUSUVG2MnYxYyRC2zrjE8MxDc9YEuih7",
+  "server_time": "2026-12-06T14:31:16.186Z",
+  "repo": "bundle:4150e8df081124d9722cb92ebfa5ae896dc733bb",
+  "commit": "0e1b44e8a2f697dd81c016603543a547132f9755",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
