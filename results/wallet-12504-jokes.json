@@ -1,0 +1,11 @@
+{
+  "wallet": 12504,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "submit",
+  "error": "finish step failed (see finish-w12504-jokes.log artifact)",
+  "lanes_tried": "codex",
+  "at": "2026-12-06T14:39:02Z"
+}
