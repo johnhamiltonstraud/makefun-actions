@@ -1,0 +1,21 @@
+{
+  "wallet": 13190,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4AHFE-2SAXX-ZZZCY-FS96J",
+  "submission_id": "01a249f5-f30f-76e9-b806-101700b777f6",
+  "title": "Elegant Galaxy",
+  "payout_wallet": "6g84pnsSDmg6EMd9QWrwXm5NKAXscgHLTqo5FrMBKgNY",
+  "server_time": "2026-12-06T06:06:25.032Z",
+  "repo": "bundle:7cca77c0c066d0ea9784dd6b713df14e0ccd6bba",
+  "commit": "da02c502738246a23ee50d5e31b34cde43f26963",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
