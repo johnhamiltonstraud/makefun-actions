@@ -1,0 +1,21 @@
+{
+  "wallet": 13654,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-35XAT-ER9GT-SENSD-42EMQ",
+  "submission_id": "01a24907-fd0a-71c3-9df6-ccd12e7f3eb7",
+  "title": "Merry Lattice",
+  "payout_wallet": "7KD5gKWXvfJNqh4MTHjT49DnqHzQRwHK7yhk1yDjAP8r",
+  "server_time": "2026-12-06T01:46:30.013Z",
+  "repo": "bundle:3b9900851ab98c9cd1426745a62e58a0c91780f8",
+  "commit": "c2efcaa0ea7af355f1efa424f9b11aab44966d7a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
