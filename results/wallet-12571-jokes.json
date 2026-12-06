@@ -1,0 +1,21 @@
+{
+  "wallet": 12571,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-MZA7B-2HQTA-HSXW6-PW2D0",
+  "submission_id": "01a24aef-cd11-7223-b436-677bd8bef1c8",
+  "title": "Oceanic Relay",
+  "payout_wallet": "2p6w7S93XB3m1EhcyN2WobEP7NXxUtEsYov8S5XbVKsj",
+  "server_time": "2026-12-06T10:39:19.152Z",
+  "repo": "bundle:752fcd01fc6031e23ff0615e29a8dcb2819d40d9",
+  "commit": "30b895b8e4527e59830f1436a65ba50cfdde8a2a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
