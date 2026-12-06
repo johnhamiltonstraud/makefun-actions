@@ -1,0 +1,21 @@
+{
+  "wallet": 13793,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-P6KY2-4DM8K-BS0YD-P7C48",
+  "submission_id": "01a248e1-2285-76a1-aa36-258396cea1f7",
+  "title": "Poised Eclipse",
+  "payout_wallet": "5M5mA2A9yd5EGcXFRvjFMJHQ36cNabJxW97c2drPxMmw",
+  "server_time": "2026-12-06T01:04:03.683Z",
+  "repo": "bundle:5770b2db683bca085f366d3c9b15af326fdd204e",
+  "commit": "d5865cc0942e791cd69f02248984ed672ccd5d3e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
