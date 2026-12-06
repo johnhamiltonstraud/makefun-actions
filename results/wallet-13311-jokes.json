@@ -1,0 +1,21 @@
+{
+  "wallet": 13311,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-PPPAA-DP5DZ-AN83Q-W1ZC8",
+  "submission_id": "01a24913-706d-71d0-939c-f2af84226050",
+  "title": "Boreal Proton",
+  "payout_wallet": "C5cTALE2uomL8YJHjBpUR9jKvqq2TfadV7ScL53xEGhZ",
+  "server_time": "2026-12-06T01:59:00.453Z",
+  "repo": "bundle:c1c958520e48ae35a3c1c76886ac9dd6e892357f",
+  "commit": "68875fca6b0b2bafdc29bbb34d2b847723deab9e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
