@@ -1,0 +1,21 @@
+{
+  "wallet": 12630,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BSH16-C0RBK-QJQSN-DGM4A",
+  "submission_id": "01a24ac5-011d-745c-8247-116c2f6f5832",
+  "title": "Cogent Magnet",
+  "payout_wallet": "8T8HEaec7mbLqTpzHYEP4YsZGipWKpfckmrr4X2rCty7",
+  "server_time": "2026-12-06T09:52:34.580Z",
+  "repo": "bundle:792b216ff30b39b0f0d39563e0e2cafba84a2f28",
+  "commit": "cecc9e7c5d7a6064c423ddfe641bf870dc425e03",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
