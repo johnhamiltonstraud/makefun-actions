@@ -1,0 +1,21 @@
+{
+  "wallet": 13286,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EY111-VP9XB-QX8BQ-CTJ2C",
+  "submission_id": "01a24927-baca-7748-8d0b-34f60b8c236b",
+  "title": "Boreal Vector",
+  "payout_wallet": "AKZy3s12CvCefGLRqp72bYZMJjfsDx3Qat435ouTBM4b",
+  "server_time": "2026-12-06T02:21:10.206Z",
+  "repo": "bundle:42cf00262a0092e6d80e6033773c43313e077c71",
+  "commit": "5e42bb655909bac81721acb1fd2b7c310e0bcd7f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
