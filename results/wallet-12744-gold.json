@@ -1,0 +1,21 @@
+{
+  "wallet": 12744,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-63JVA-ESEK8-5PQP1-7446T",
+  "submission_id": "01a24a77-0c7f-73b0-82b0-640ac0da0444",
+  "title": "Civil Pulse",
+  "payout_wallet": "E1fKwNPoPs2bccNwb3Ux2ed31bdGtmnei6XdggC9EFaV",
+  "server_time": "2026-12-06T08:27:25.678Z",
+  "repo": "bundle:d04acd5fbb18dabc4a5f148ffa06ff06bb5129df",
+  "commit": "922577f6b266b62142e02583d74609a4a276a193",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
