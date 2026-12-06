@@ -1,0 +1,21 @@
+{
+  "wallet": 13018,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CCDAD-0B86X-FKH0Z-PPEA0",
+  "submission_id": "01a249f9-eec1-70ab-ac69-66595648b1a7",
+  "title": "Clear Quill",
+  "payout_wallet": "FSU96w7NxCTpyNGUxLRjqGXDEuwegCWt2DDGMhjxQ5je",
+  "server_time": "2026-12-06T06:10:46.068Z",
+  "repo": "bundle:a727f8772e2b8fedda8dabbf362f074d5041daec",
+  "commit": "2e1340dd13005f6b0e93ec3f536bbe447eeb5f2d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
