@@ -1,0 +1,21 @@
+{
+  "wallet": 12776,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ANVX3-YK4FR-ADHSA-54327",
+  "submission_id": "01a24afc-f210-7617-bfc6-f304f37d9a67",
+  "title": "Hale Mosaic",
+  "payout_wallet": "5ftU2oKP6CdzWhnfbReM3g4sjuKbFhmoBumjcEQFxu4u",
+  "server_time": "2026-12-06T10:53:40.742Z",
+  "repo": "bundle:0b2161839f8ae4db5b8bf9ad374a60bdb9e6b2b5",
+  "commit": "c9f28204fe1872f566fefa2fc43f0b962f317661",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
