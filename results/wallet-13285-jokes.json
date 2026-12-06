@@ -1,0 +1,21 @@
+{
+  "wallet": 13285,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FSAGN-26YGK-WQF29-29XBD",
+  "submission_id": "01a24927-ac97-74fa-9741-06c8d90c5906",
+  "title": "Adept Pinnacle",
+  "payout_wallet": "98ZYTbLdAq27nDyDUGVpkB3qPPWa8bew2oQYjin5aQMK",
+  "server_time": "2026-12-06T02:21:06.570Z",
+  "repo": "bundle:0024cdcb5fd42252acfad0baec9e29e7192f45cd",
+  "commit": "04c61065290fd4a0f87dbb85a298f99ebaed8f3c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
