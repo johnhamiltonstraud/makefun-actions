@@ -1,0 +1,21 @@
+{
+  "wallet": 13516,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ESH6M-68Q19-70SEY-ZVAZ1",
+  "submission_id": "01a2493c-5059-7174-a117-1b31fc93e377",
+  "title": "Deft Atlas",
+  "payout_wallet": "9wqvG7GJoYdVqyDahLH5fxKB84FYE1AQ1TzVzLuuPfqu",
+  "server_time": "2026-12-06T02:43:39.210Z",
+  "repo": "bundle:a93725f7f4b0d2f3a1b2ef220797723ec49d6bbb",
+  "commit": "a02e409b801b17c9508eb47cffa9b042184970c9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
