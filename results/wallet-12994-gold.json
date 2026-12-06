@@ -1,0 +1,21 @@
+{
+  "wallet": 12994,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FJEQA-BE8DA-FFWKJ-PEGX1",
+  "submission_id": "01a24aa2-8477-705d-b7e9-b9462366c594",
+  "title": "Ample Ion",
+  "payout_wallet": "CNCYvCE9RW9jtgkpGqRFJPUkTV2WS5makr594otYzo3i",
+  "server_time": "2026-12-06T09:14:54.448Z",
+  "repo": "bundle:9428653b43e13d17da1ff4733dc97772ffe610f1",
+  "commit": "5bb7b1d70aa8ade946f2136b7cbb360e0d699e41",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
