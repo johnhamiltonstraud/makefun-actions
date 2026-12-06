@@ -1,0 +1,21 @@
+{
+  "wallet": 13099,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T68CA-98B4W-SG5V0-MEGM4",
+  "submission_id": "01a24a10-523a-7447-a089-1f9b44a3aa23",
+  "title": "Limber Crystal",
+  "payout_wallet": "FtTsTXmyzVehLPo5XdPzqNbYQsjUAckQ8ebb7xzW4jNs",
+  "server_time": "2026-12-06T06:35:13.329Z",
+  "repo": "bundle:132699a8dcd7b181afcf81118fa55a052948fa28",
+  "commit": "5a1cf8c96ca6ab32ff25932cbaef1da71b32a1cd",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
