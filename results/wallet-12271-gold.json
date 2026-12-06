@@ -1,0 +1,21 @@
+{
+  "wallet": 12271,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5017V-5GMCS-AMAQ1-AVJCX",
+  "submission_id": "01a24b56-6339-772c-8690-208bf547e376",
+  "title": "Exact Nexus",
+  "payout_wallet": "3wFQY8SShrUQwy2maDwvXMrubCEqBTcBwyqaYz18PCs9",
+  "server_time": "2026-12-06T12:31:22.411Z",
+  "repo": "bundle:39f5f6554c94cf40e2b2e3ec5377a2a796eaf79d",
+  "commit": "5c2cbbcd0aca8a50210c39d144aa302eaf9dd408",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
