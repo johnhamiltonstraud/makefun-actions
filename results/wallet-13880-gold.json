@@ -1,0 +1,21 @@
+{
+  "wallet": 13880,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GNVJN-B1VQ6-AS18F-WDD79",
+  "submission_id": "01a248bf-225d-73f6-8acd-8830a9b27c41",
+  "title": "Lucid Obelisk",
+  "payout_wallet": "9vY3NeeTmnSM8EC5ZFJxjHQKcrUX9vsk76JRPwMWGR1P",
+  "server_time": "2026-12-06T00:26:55.364Z",
+  "repo": "bundle:d61d33d8de422fd3a242ef9aff4a3d44fe1b9321",
+  "commit": "c56cdd061942d7813f0a76fedcbc12ee0d20309d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
