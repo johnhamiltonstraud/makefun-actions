@@ -1,0 +1,21 @@
+{
+  "wallet": 13063,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7GPK6-K8CGE-6PP3M-8HRQN",
+  "submission_id": "01a249d0-d421-7661-a2c8-19fb7ef45cc6",
+  "title": "Placid Lens",
+  "payout_wallet": "5tiNFQC8xr4gp2duxhyzWjK24idD1VUUnhscHDHyEE9N",
+  "server_time": "2026-12-06T05:25:52.281Z",
+  "repo": "bundle:e86bf0a3a13525ed7168b5d34af847e1a9d8a9d3",
+  "commit": "8cef845b9702afa731e59d2257cfec8d593abcdf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
