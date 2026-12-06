@@ -1,0 +1,21 @@
+{
+  "wallet": 13330,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RW96K-FSKME-BAXYX-G11VZ",
+  "submission_id": "01a2490b-3bd9-7520-a3d8-3913a4248645",
+  "title": "Fervent Meridian",
+  "payout_wallet": "7xbnevK4paEXvt4TKpY6QyS2NjJJQRtQ6kMXLjoqcuyw",
+  "server_time": "2026-12-06T01:50:02.701Z",
+  "repo": "bundle:a22a82ce0c0b60021cf5f24d347921d81a0b8626",
+  "commit": "87533a371024d9a0f58a070eaacf1ac339b46fe7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
