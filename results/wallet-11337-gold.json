@@ -1,0 +1,21 @@
+{
+  "wallet": 11337,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-H5VRR-RN0NB-1H4P3-B2SQS",
+  "submission_id": "01a24baf-5022-721d-9b94-a32256108e98",
+  "title": "Grand Axis",
+  "payout_wallet": "7YRqkbip3pKhCqqD7FptwDdRxNDVfxQ9nufTfKc4dSmW",
+  "server_time": "2026-12-06T14:08:30.226Z",
+  "repo": "bundle:80bac676dc82d2a0f6de7d1ec6be219f660f61c1",
+  "commit": "c3ce6e0bb416054e2072b81dcae8463da44e56bb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
