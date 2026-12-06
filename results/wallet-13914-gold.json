@@ -1,0 +1,21 @@
+{
+  "wallet": 13914,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HMT98-Y290A-5HT3J-R0Z2M",
+  "submission_id": "01a248b0-1842-7184-a8e7-02eb7902fddd",
+  "title": "Fleet Pendulum",
+  "payout_wallet": "9a1X4iFGFCmYv7AW1NfoSNXKtRCcUc2aNQQGztAE3d3r",
+  "server_time": "2026-12-06T00:10:29.812Z",
+  "repo": "bundle:952862a316a928c70c870baa0efb5973cbc31a62",
+  "commit": "c4b1b402ed282fd9961b17c0639adef378b68f40",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
