@@ -1,0 +1,21 @@
+{
+  "wallet": 13015,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TT7KP-BP6HT-687K0-QDNP0",
+  "submission_id": "01a24a76-666a-74d6-acb5-eadde6c91677",
+  "title": "Candid Equinox",
+  "payout_wallet": "F9rYkZnZzKVspmMJhSLj18kTK3prqDKG9BBXCLGH81F2",
+  "server_time": "2026-12-06T08:26:43.169Z",
+  "repo": "bundle:96e68551f67ea9f757f5256b0f793b8b0d7399d6",
+  "commit": "1b346e0ab5a96eadc5369063530151400ee7723a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
