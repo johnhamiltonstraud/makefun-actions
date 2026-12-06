@@ -1,0 +1,21 @@
+{
+  "wallet": 14035,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F4H90-E5VXX-A5SQR-AACN0",
+  "submission_id": "01a24c17-05ec-71b2-846e-3133d59aef09",
+  "title": "Boreal Radius",
+  "payout_wallet": "FwU2s8KngNLHxswsBtNjRytjEGpTcoQ7CyYZQvu2uKKT",
+  "server_time": "2026-12-06T16:01:46.980Z",
+  "repo": "bundle:f15d85f5b9027aa3ae058d1280c24b1a15baccd0",
+  "commit": "9f10855e7adb56d7bba9aaba43798c9d58cfda4d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
