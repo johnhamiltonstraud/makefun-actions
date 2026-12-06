@@ -1,0 +1,21 @@
+{
+  "wallet": 13121,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F6V5D-M45JT-5MTZD-B6CFH",
+  "submission_id": "01a24a11-68b3-764d-a429-2af3ecafadf8",
+  "title": "Placid Proton",
+  "payout_wallet": "HV1crxuMNb1uv9L1nPyMVvcizHKAc9h5KbvjjUxwZwFt",
+  "server_time": "2026-12-06T06:36:24.620Z",
+  "repo": "bundle:71586178986b6be52ae8f48052fbff687006f1ff",
+  "commit": "f08d454d6cfb522fa0cda8b5b2364e2400ac2360",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
