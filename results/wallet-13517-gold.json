@@ -1,0 +1,21 @@
+{
+  "wallet": 13517,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7WAE8-JVWC6-AT47E-4QHY6",
+  "submission_id": "01a2493c-c1b1-77e6-9925-2428e02c2724",
+  "title": "Fleet Delta",
+  "payout_wallet": "F21Nx3oGYq1LNFaRFg7VcgRw4GcE83ULgnejTqKkkwkX",
+  "server_time": "2026-12-06T02:44:08.233Z",
+  "repo": "bundle:627dcf6ac11cf31379877420c8cfdb7aa8aba6c0",
+  "commit": "285023333c37e3016584bcc69d68e6381dc9b9ee",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
