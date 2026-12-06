@@ -1,0 +1,21 @@
+{
+  "wallet": 11359,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6K2YB-EWWAQ-8NCV2-QZP33",
+  "submission_id": "01a24bc5-2174-74be-bfda-9d29a8f2a4f7",
+  "title": "Civil Quadrant",
+  "payout_wallet": "5C85y8g9jze8LkBBXNg5y9amiRZBrAUPk6acadLiwnMA",
+  "server_time": "2026-12-06T14:32:20.073Z",
+  "repo": "bundle:597848b83f802eb4346d3bd8958a087eb239884c",
+  "commit": "02d0f0c940a504cdf26b5a9b18b1607e515eaded",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
