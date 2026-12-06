@@ -1,0 +1,21 @@
+{
+  "wallet": 12722,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9360V-BKVFH-RZENN-81ZBT",
+  "submission_id": "01a24a8c-65ed-736f-a1c8-ae22c741f057",
+  "title": "Polar Locus",
+  "payout_wallet": "4mPB8eFaXR2VJ6XGMVFKATUSrstjQYBVE49f1wFRMJ3m",
+  "server_time": "2026-12-06T08:50:44.833Z",
+  "repo": "bundle:ac9bfd54bee65487ed9786d16d53779bcf6494de",
+  "commit": "374e43e77f48bb542f043d4b75c1c4f0ee1687a0",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
