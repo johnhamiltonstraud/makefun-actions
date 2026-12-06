@@ -1,0 +1,21 @@
+{
+  "wallet": 13086,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6WYC6-32DVM-6AMB2-9VXCN",
+  "submission_id": "01a24a1d-79c0-70ef-a9a3-c75c07958b9b",
+  "title": "Lucid Lattice",
+  "payout_wallet": "7SHB5Hc63d4GgLQYyNWCPEWZ2HPcDxpw9yykFpV6VP12",
+  "server_time": "2026-12-06T06:49:35.396Z",
+  "repo": "bundle:a287a4b9e4197d1fca15370d9698d586c9568cd8",
+  "commit": "521f5c49825f8458218f3294623b1574930d7dc2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
