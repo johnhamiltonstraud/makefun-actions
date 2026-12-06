@@ -1,0 +1,21 @@
+{
+  "wallet": 12739,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TP08K-B14Y1-A92Y8-ESBS6",
+  "submission_id": "01a24a86-02ad-73a6-9247-274889a08d96",
+  "title": "Graceful Sphere",
+  "payout_wallet": "4kA5FzRKvpuFQtK16mzSHpysi2fLGKUKwtDLahqNXhcy",
+  "server_time": "2026-12-06T08:43:46.215Z",
+  "repo": "bundle:e437beb8c6cc690020efefd45736f47687f2e0f8",
+  "commit": "fa186ae74eaa921c38fe0c4e3bb9c9e342540059",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
