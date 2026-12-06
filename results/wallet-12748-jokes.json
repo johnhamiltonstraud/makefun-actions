@@ -1,0 +1,21 @@
+{
+  "wallet": 12748,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GFQNN-F5MG8-08Z89-EJAFM",
+  "submission_id": "01a24a7d-f7df-77d0-8a01-cc4e72dc720b",
+  "title": "Azure Lantern",
+  "payout_wallet": "DKpPjYAZFcjJfB4NCeuBsoq9woLwE6v3VE2cBCbd8kzU",
+  "server_time": "2026-12-06T08:34:59.147Z",
+  "repo": "bundle:81220f0999e8cdffa70c126c6061e2a4c31e8272",
+  "commit": "dd4dfb4db0079818403f55c41611c0db6614e707",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
