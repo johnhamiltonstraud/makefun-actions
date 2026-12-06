@@ -1,0 +1,21 @@
+{
+  "wallet": 12612,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HWYM3-Z7ZMP-QDDCQ-ME2KS",
+  "submission_id": "01a24ac5-6217-7324-8511-3fa6c23241a2",
+  "title": "Novel Atlas",
+  "payout_wallet": "dd4fU8gC6N5on9w8vyEqKxruouWhxL8xfCAzRBWxaTv",
+  "server_time": "2026-12-06T09:52:59.409Z",
+  "repo": "bundle:c7d2daa873373dbc78d3b82473879e57ec904a7d",
+  "commit": "b188f6744f9b4220c20341ded1dbf994b9ff581a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
