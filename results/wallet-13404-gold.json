@@ -1,0 +1,21 @@
+{
+  "wallet": 13404,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3ANTJ-RJBAJ-8YZK8-QES2J",
+  "submission_id": "01a2495b-cb4a-73f6-b7ec-fa37bcecff7d",
+  "title": "Elegant Delta",
+  "payout_wallet": "9kaxYVUPNUrRKztm8Dr1xP12GA2YKUWaqcwzVEuNNFZT",
+  "server_time": "2026-12-06T03:18:02.294Z",
+  "repo": "bundle:9b118bc8744aefba51da9e6617ed493bf177b345",
+  "commit": "71a1565ee220e8510dd51156a3d8e05507067136",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
