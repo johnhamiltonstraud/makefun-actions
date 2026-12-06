@@ -1,0 +1,21 @@
+{
+  "wallet": 8571,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9SPV0-BC0QY-14WPR-716J9",
+  "submission_id": "01a24bd5-7663-73c5-923d-dcd9d57f9b16",
+  "title": "Lucid Forge",
+  "payout_wallet": "EdxgwWKF6M3aJi4uEApRD31QnbJR8hw3NzpAWLPu1EmY",
+  "server_time": "2026-12-06T14:50:10.395Z",
+  "repo": "bundle:f403a27c603615ec7b88d5b2754f690cde3602f0",
+  "commit": "159d61bd55944325a6ae82b78cf9a1ff37e8745f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
