@@ -2,10 +2,20 @@
   "wallet": 13301,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:51Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-X5AZ4-KYHCK-9SFH6-RTJJQ",
+  "submission_id": "01a249d3-683b-7470-ad85-b3e811251072",
+  "title": "Prime Lever",
+  "payout_wallet": "9qRJJxbX51WyzLJ2yPAyjzbzosL13kazxMM5KnW8Shrx",
+  "server_time": "2026-12-06T05:28:41.268Z",
+  "repo": "bundle:0dc8b6b5511d8d721e6e9363cb8b5aa9282b1abd",
+  "commit": "e76c78900b9c1b7eab785129772894ce7a96da11",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
