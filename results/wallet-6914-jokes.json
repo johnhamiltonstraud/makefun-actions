@@ -1,0 +1,21 @@
+{
+  "wallet": 6914,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-93D7P-YBXPQ-HMW6R-JX1FN",
+  "submission_id": "01a248cc-2e08-76b5-8f09-b4447482a808",
+  "title": "Cosmic Gradient",
+  "payout_wallet": "DGJqbuXatZmS2bWCHmL3U6hUEuB2zR97oNqUeroE8uLX",
+  "server_time": "2026-12-06T00:41:10.397Z",
+  "repo": "bundle:15a5628a20272f32d97c737e2589cc1a66587ef8",
+  "commit": "4da23cd36621c10a79cf994af7fd1c67fd6e4767",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
