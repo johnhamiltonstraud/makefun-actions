@@ -1,0 +1,21 @@
+{
+  "wallet": 12665,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q6970-FGS2Q-VNFJA-Q0HA2",
+  "submission_id": "01a24b2c-98fe-7427-857b-c73c2798bf73",
+  "title": "Fervent Helix",
+  "payout_wallet": "8nJwEYHDRGM53RQ8PZLiMfMMFd8hb48EoA9PPFHye1ni",
+  "server_time": "2026-12-06T11:45:43.659Z",
+  "repo": "bundle:e2eb3639af28b59a88ad3d7d446db4e094cdb6af",
+  "commit": "a3b7161e3ba3783c8bb3dedbc03b99f91b4c2bc9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
