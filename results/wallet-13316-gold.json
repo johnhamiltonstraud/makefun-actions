@@ -2,10 +2,20 @@
   "wallet": 13316,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T04:36:50Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4BM5E-42J92-QAP0F-VQSH4",
+  "submission_id": "01a249d3-611b-773d-a615-2bdcbe569838",
+  "title": "Hale Matrix",
+  "payout_wallet": "E9Q9B5XcRmHSbhZztYUrCBAguEAgLqFUKoMRMZd1yNH5",
+  "server_time": "2026-12-06T05:28:39.443Z",
+  "repo": "bundle:bc116fa627900a24576eb0a7e0d8d9fbe9b1c3d0",
+  "commit": "0facf9e566388453710e483d07c440932bdb00fb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
