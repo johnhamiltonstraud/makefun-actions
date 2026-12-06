@@ -1,0 +1,21 @@
+{
+  "wallet": 12706,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6W8X6-JVJ2D-TMCR5-MCJ4X",
+  "submission_id": "01a24b28-73af-722b-970f-60c997af7fdc",
+  "title": "Native Corona",
+  "payout_wallet": "6GQVvFEK2pDcsJTSbKMG6BfXqRxfnKqA7YZP89DTE9wd",
+  "server_time": "2026-12-06T11:41:11.927Z",
+  "repo": "bundle:e4a0d81b8cc4fcb50031c3147ea0d80b620bd0ca",
+  "commit": "3226880b4367f91a7333da625112acd71682fad7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
