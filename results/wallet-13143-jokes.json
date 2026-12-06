@@ -1,0 +1,21 @@
+{
+  "wallet": 13143,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KQXGQ-HE8ZC-F133H-44BY9",
+  "submission_id": "01a24963-0ee1-751b-8a5c-c00fff5e04d6",
+  "title": "Mindful Parallax",
+  "payout_wallet": "HtW7k6fLTG5sBjfuN2BNgGaeAgfWhZsMTJK8SEPWk9aK",
+  "server_time": "2026-12-06T03:25:58.358Z",
+  "repo": "bundle:a1fdf7c6412917c7341b4257d0f4cb70c3cad9f7",
+  "commit": "0745d0887e9464aab479abe9ab9975ed752ecc17",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
