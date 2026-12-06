@@ -1,0 +1,21 @@
+{
+  "wallet": 13067,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NVWSG-H73T7-AZX6C-HJ8EY",
+  "submission_id": "01a24a52-212d-7757-afa8-cc802754a42b",
+  "title": "Prime Delta",
+  "payout_wallet": "B63v3T1mH4NX9AsLdBUa7uuW4mYLQC63m9UcrEtqp8Ck",
+  "server_time": "2026-12-06T07:47:06.144Z",
+  "repo": "bundle:f1dc2bffe49d58180df9baa218bbfa63b45194c1",
+  "commit": "e69f9217156d22ffdda68d5d78d452712ab1a304",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
