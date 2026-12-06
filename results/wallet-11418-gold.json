@@ -1,0 +1,21 @@
+{
+  "wallet": 11418,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EMX1T-WZF3G-8T8MJ-GFRVD",
+  "submission_id": "01a24b65-a262-74c8-941d-705ba5c76eb0",
+  "title": "Lucid Pulse",
+  "payout_wallet": "5SBuneV9VBXTBzmmhRCxVeBzjA7PV9bAhntFCEBgTqPN",
+  "server_time": "2026-12-06T12:48:01.615Z",
+  "repo": "bundle:58c419069ade95771dd7a6ef38a100aa7f9e3c5c",
+  "commit": "928f216dbb7650b550c604374041235605c1f9a2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
