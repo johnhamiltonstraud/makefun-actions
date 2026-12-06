@@ -1,0 +1,21 @@
+{
+  "wallet": 5897,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RM0WA-NKTC9-A96CN-YJZ78",
+  "submission_id": "01a24b4a-9d02-76e5-b35d-9eeb11bc8234",
+  "title": "Adept Ion",
+  "payout_wallet": "AqSjSS9wcWfQQUSUVG2MnYxYyRC2zrjE8MxDc9YEuih7",
+  "server_time": "2026-12-06T12:18:30.759Z",
+  "repo": "bundle:862c14bc1fa146c4b931fd1a0489d9de1661b4a6",
+  "commit": "64d7abe01ba941bf797baafb5f56fdc280f3ee79",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
