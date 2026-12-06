@@ -1,0 +1,21 @@
+{
+  "wallet": 12574,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BZMMC-JRSW5-HZ9NH-70068",
+  "submission_id": "01a24aec-329f-702a-87fe-36964416265d",
+  "title": "Immense Eclipse",
+  "payout_wallet": "Br1WZ3QSpss2KmdLhR5aemFNmE6xGb6cCmjx8NhjLPy6",
+  "server_time": "2026-12-06T10:35:23.141Z",
+  "repo": "bundle:649ced2810d1dca95cdaf6c9f56bdd590e7d8e93",
+  "commit": "3d18a8e0d5a26f07495333e056d9b59a4407db21",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
