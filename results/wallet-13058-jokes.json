@@ -1,0 +1,21 @@
+{
+  "wallet": 13058,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-HTMSM-ZAD7P-RZ1W3-4Q5PX",
+  "submission_id": "01a249d8-70a6-7533-8acb-8db3287b6816",
+  "title": "Cogent Photon",
+  "payout_wallet": "5Kxyx1V5S54sMLocxRwFXibSaDPYEokni1heEj84r5GW",
+  "server_time": "2026-12-06T05:34:11.106Z",
+  "repo": "bundle:038303722b30868399f8c41326d2b9fa74475945",
+  "commit": "2e1f17f0680780fc4623221385d8991b768a1cac",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
