@@ -1,0 +1,21 @@
+{
+  "wallet": 13906,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1JSY1-NSPXK-MYFSN-KBX9C",
+  "submission_id": "01a248b0-28ec-7601-805b-e6d8c8f751d9",
+  "title": "Lucid Filament",
+  "payout_wallet": "FsxGv6gBL3HKHSdeZHnmYsQvSvB1CmfQmrtq6YMQebfx",
+  "server_time": "2026-12-06T00:10:34.078Z",
+  "repo": "bundle:42ab4663049a6a051b693757b702c2eba67b279e",
+  "commit": "e7ffbf9488b5efe0749dde6aae4fe86d2ce75a59",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
