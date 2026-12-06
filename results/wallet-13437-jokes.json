@@ -1,0 +1,21 @@
+{
+  "wallet": 13437,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-JYK6K-BZ12S-3EDYC-93G9C",
+  "submission_id": "01a248f1-8923-713d-9716-ed4adf314629",
+  "title": "Onward Gradient",
+  "payout_wallet": "2x978Gyd9EWfQrKS6sJUkWNMkctA3L6bsE9zoKETx1Jq",
+  "server_time": "2026-12-06T01:21:58.550Z",
+  "repo": "bundle:ec93b3bceed7b665b613f125d52b22f3a15933fa",
+  "commit": "5bf739f69be4a6e84c2bc1b8780026abda44dd69",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
