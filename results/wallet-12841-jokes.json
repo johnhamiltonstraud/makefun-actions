@@ -1,0 +1,21 @@
+{
+  "wallet": 12841,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TTGJT-GEQN7-6A78Q-EC878",
+  "submission_id": "01a24a57-1ca1-757a-9490-2ec887eccae1",
+  "title": "Cosmic Relay",
+  "payout_wallet": "33sC2USVq37zKRgzJd21GWJWMkihoWdovoLhfDZYSyMD",
+  "server_time": "2026-12-06T07:52:32.660Z",
+  "repo": "bundle:2be093fb6f832cb28fb542337b3daca4bcbf04fb",
+  "commit": "6001c6cb69c61bc55b8410e3b407700fde410e46",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
