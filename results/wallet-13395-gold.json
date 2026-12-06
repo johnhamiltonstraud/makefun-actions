@@ -2,10 +2,20 @@
   "wallet": 13395,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w13395-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T03:23:31Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QTJXK-SH7P9-R5SGN-VAQAC",
+  "submission_id": "01a24965-771f-70ec-868a-fd7120dd4923",
+  "title": "Certain Delta",
+  "payout_wallet": "AVe93uvHQHd6ztS9dbTWAd7gRcteER37EZcFxGbHNKKP",
+  "server_time": "2026-12-06T03:28:36.114Z",
+  "repo": "bundle:6aa0a80f76241b925e5d208dacce1313ce356c8e",
+  "commit": "91e5da31382525da2ce276257e29f109a8009fa3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
