@@ -1,0 +1,21 @@
+{
+  "wallet": 12700,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-C5QKG-X262Y-9PHRY-3QRYR",
+  "submission_id": "01a24a9e-271b-7457-9ce5-3054952c02f4",
+  "title": "Neutral Lever",
+  "payout_wallet": "2QZriNFzC5HPPXQdmyGbJzHJcoE4CbYWPg5PjP6rWJRk",
+  "server_time": "2026-12-06T09:10:08.370Z",
+  "repo": "bundle:431deaaeb31ab4b207fc67f463a541713c0d0f23",
+  "commit": "7d5f2b38bb8419c338d77378470a12495ffc7bbb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
