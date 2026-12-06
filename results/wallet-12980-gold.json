@@ -2,10 +2,20 @@
   "wallet": 12980,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12980.json not in archive",
-  "lanes_tried": "",
-  "at": "2026-12-06T06:48:09Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4RZFR-Y8Q3T-QTY4P-W2WNS",
+  "submission_id": "01a24a25-4c5e-7174-bd76-6c16fed90709",
+  "title": "Graceful Relay",
+  "payout_wallet": "4Zv14hi9UJQMBqQ49GiPj6jjNX1xNifjrLH4FPtSdbNU",
+  "server_time": "2026-12-06T06:58:08.074Z",
+  "repo": "bundle:d64ece45326bbc6ade68863ff70898d351b1a3b3",
+  "commit": "b72025245aa7c9b2c024d08aa41322a6d046a5eb",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
