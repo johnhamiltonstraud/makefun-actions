@@ -1,0 +1,21 @@
+{
+  "wallet": 13292,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4NVQP-GPPBP-4AKY4-9KGDG",
+  "submission_id": "01a249e3-cbe7-77ef-b9d4-65fa7565f63c",
+  "title": "Lucid Magnet",
+  "payout_wallet": "4uP7rMaThEQsBFLc24dHSeFoZj21zM5zUyKg1RSzWVz8",
+  "server_time": "2026-12-06T05:46:35.357Z",
+  "repo": "bundle:9c986a09514f0fc8aadaf4f82c3f65b99aec1b49",
+  "commit": "320a53c96e5f7f8d539888f62b69b639386da1d1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
