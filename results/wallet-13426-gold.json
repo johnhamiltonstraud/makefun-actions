@@ -1,0 +1,21 @@
+{
+  "wallet": 13426,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VZVPM-P1FHQ-01SWP-FB5ZN",
+  "submission_id": "01a24949-d361-764a-9ada-bc71f132f4c9",
+  "title": "Civil Parallax",
+  "payout_wallet": "7dCehSaEeh93k6R6XUe8NAWNb2Z3kRid8y2fNRtZiWCu",
+  "server_time": "2026-12-06T02:58:24.668Z",
+  "repo": "bundle:dcba7f25d4cb41b64c20ecc7af7299f92ca2656a",
+  "commit": "0ac95d8abfc08b428c00df3d8a26c0515e0e5f40",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
