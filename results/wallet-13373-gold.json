@@ -1,0 +1,21 @@
+{
+  "wallet": 13373,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ECP0F-8HXT5-CZKA4-DQV8P",
+  "submission_id": "01a2496f-8235-731a-bc04-31a8cc0a5817",
+  "title": "Fleet Lens",
+  "payout_wallet": "5jVL7ErbHNyH9QLEmWBzWMYc7paV1SSpzRXd1F6m9LxG",
+  "server_time": "2026-12-06T03:39:34.317Z",
+  "repo": "bundle:262620e705416350ace3f84c111173ade4a7914e",
+  "commit": "47dc03e1d20b02591ca8be53975fcc4410e78db2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
