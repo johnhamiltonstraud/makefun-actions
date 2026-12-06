@@ -1,0 +1,21 @@
+{
+  "wallet": 12904,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RT15N-7YHMB-N3BJB-HKHVS",
+  "submission_id": "01a24a45-bfe9-758e-b7da-0150f56eb6f7",
+  "title": "Boreal Pinnacle",
+  "payout_wallet": "Ho7rqEBFJHq4jPhDTaDCPDyNKH7dhnTHrYQNXRyPUNBi",
+  "server_time": "2026-12-06T07:33:34.813Z",
+  "repo": "bundle:d359be9339a9789c1463cdbae7917c1f6ae9d2f8",
+  "commit": "b9b3a38caab568ecde1ab6447f347e68c0f27493",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
