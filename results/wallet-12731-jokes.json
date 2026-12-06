@@ -1,0 +1,21 @@
+{
+  "wallet": 12731,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-06FTS-8H1NS-FQ1PF-Q8P02",
+  "submission_id": "01a24a85-2c1a-74c1-93c4-995584d9fde6",
+  "title": "Modern Atlas",
+  "payout_wallet": "nZkXxKLASnp95tGcYZQ9LSAaNwiT979Rgb1dumKvCE2",
+  "server_time": "2026-12-06T08:42:51.283Z",
+  "repo": "bundle:2230d1b0f8c47c63f43b7553124e53f4ac0c7ed0",
+  "commit": "26fc8ab8e646add7bff068fa727d7204fd309940",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
