@@ -1,0 +1,21 @@
+{
+  "wallet": 12563,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GQDMA-ET463-2H0DS-BY3GB",
+  "submission_id": "01a24af7-4be9-7557-9c3e-493f7ed71b2c",
+  "title": "Modern Equinox",
+  "payout_wallet": "8qqG4w6q5chisdcCfbRhKXyRkmAP641WgMEBk86wVvvx",
+  "server_time": "2026-12-06T10:47:30.501Z",
+  "repo": "bundle:87ed64aa706f841f3278c0dcd3bf80e5e2644ce1",
+  "commit": "b537d1150929aa4b13efcc6aab609567655cc391",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
