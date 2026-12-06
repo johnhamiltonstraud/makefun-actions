@@ -1,0 +1,21 @@
+{
+  "wallet": 12997,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8NNWZ-1TMBQ-V86VG-WX4DT",
+  "submission_id": "01a24a14-b23f-7796-ae1c-5dc16d6fa14f",
+  "title": "Acute Delta",
+  "payout_wallet": "4AHqUdeNTMhCvqax2LU5K7dgHbABhaikdAehTHrctzHz",
+  "server_time": "2026-12-06T06:40:00.040Z",
+  "repo": "bundle:5e27660bf8a80940f78eff2b0a431510e1e3103a",
+  "commit": "56861e931756c39dfda5603f874dd3e05c318521",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
