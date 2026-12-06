@@ -1,0 +1,21 @@
+{
+  "wallet": 12687,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-7Q40B-ZHRTS-0E6HA-JC5F1",
+  "submission_id": "01a24aa2-d369-71d7-bfb8-a8beb5a7a91f",
+  "title": "Deft Matrix",
+  "payout_wallet": "37HHXUjSx12imaD2ivsmsJvWubkLfAjAjRX4pGndCJQo",
+  "server_time": "2026-12-06T09:15:14.659Z",
+  "repo": "bundle:74857073cca53f83fa2802bc76f2daabbc85fdcc",
+  "commit": "4a383ae740d15933c7809b5506f58bf725800c7e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
