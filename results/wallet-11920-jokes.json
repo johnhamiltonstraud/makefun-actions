@@ -1,0 +1,21 @@
+{
+  "wallet": 11920,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BSC2H-QK7P6-22BBW-KS2G9",
+  "submission_id": "01a24c04-893c-7748-b840-cd04cd7b446b",
+  "title": "Deft Nexus",
+  "payout_wallet": "9P5KUo1DgaBjAPdQhCVy4DtneDZwWTARqmqLXQCP15ar",
+  "server_time": "2026-12-06T15:41:35.394Z",
+  "repo": "bundle:b52926ee1b0dfc694e2e6712c01ef0ce9fee08f7",
+  "commit": "1998df9db275d413ae0dbd10c5f340cdcd79263e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
