@@ -1,0 +1,21 @@
+{
+  "wallet": 13154,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-5CRD6-NZNG3-KFV5B-E8V6Z",
+  "submission_id": "01a2494f-dc9a-70ad-9a86-2602722b0433",
+  "title": "Marine Eclipse",
+  "payout_wallet": "5goF58XHpvZHfuss3VUzxK5odD9fSjPN86i7TjrvHbwr",
+  "server_time": "2026-12-06T03:05:00.306Z",
+  "repo": "bundle:4cac3a2416a1e3268d0fcc0eb4f8c24d17ce2cb8",
+  "commit": "1d4fbe7cb6e2c349f320a6766e74bb8cff51472c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
