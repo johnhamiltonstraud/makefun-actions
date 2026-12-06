@@ -4,8 +4,8 @@
   "bounty": "jokes",
   "status": "not-submitted",
   "submitted": false,
-  "step": "decrypt",
-  "error": "keypair-wallet-12973.json not in archive",
+  "step": "prompt",
+  "error": "gen-wave5-prompt failed",
   "lanes_tried": "",
-  "at": "2026-12-06T06:48:22Z"
+  "at": "2026-12-06T06:51:59Z"
 }
