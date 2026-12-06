@@ -1,0 +1,21 @@
+{
+  "wallet": 12565,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CGYES-GYW07-3VBDZ-TXBQ4",
+  "submission_id": "01a24af4-81a6-7778-90c6-52f845abbe37",
+  "title": "Novel Lemma",
+  "payout_wallet": "DU5Vci8RzuUqDyWjjT4sWUrkZAr3PRbFoBUTjCngizTF",
+  "server_time": "2026-12-06T10:44:27.639Z",
+  "repo": "bundle:895e247b7a47aa3c510f108aec6f3eaec7f65ad0",
+  "commit": "62f368e6f915edea21e8e71f5e028d5cc864a442",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
