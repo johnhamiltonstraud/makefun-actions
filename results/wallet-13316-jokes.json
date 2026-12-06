@@ -1,0 +1,21 @@
+{
+  "wallet": 13316,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-9F3P6-CBB1R-K90A8-9PHA4",
+  "submission_id": "01a24918-c07e-767d-94fc-24ede44acfd5",
+  "title": "Civil Parallax",
+  "payout_wallet": "E9Q9B5XcRmHSbhZztYUrCBAguEAgLqFUKoMRMZd1yNH5",
+  "server_time": "2026-12-06T02:04:48.630Z",
+  "repo": "bundle:f267c647926fc18c486357889bdf2db2114d4001",
+  "commit": "1927e79d842f83f49f364dfb55857827c381ab8e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
