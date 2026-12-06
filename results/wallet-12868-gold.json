@@ -2,10 +2,20 @@
   "wallet": 12868,
   "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
   "bounty": "gold",
-  "status": "not-submitted",
-  "submitted": false,
-  "step": "submit",
-  "error": "finish step failed (see finish-w12868-gold.log artifact)",
-  "lanes_tried": "codex",
-  "at": "2026-12-06T07:51:06Z"
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZN9YB-EA145-0M8G8-R5ANX",
+  "submission_id": "01a24a59-de1a-7199-9bce-f7c6bc93650e",
+  "title": "Honest Plasma",
+  "payout_wallet": "6UdeLGuhNU1npBYNBS2CQh7DYd9oRoZhQTFFnFkfQWni",
+  "server_time": "2026-12-06T07:55:33.258Z",
+  "repo": "bundle:1680e8ce755baac2e246b54386381223bc8abe03",
+  "commit": "2a8d45c6d5fa6cc10e69e259efbb0bae74638092",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
 }
