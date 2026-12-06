@@ -1,0 +1,21 @@
+{
+  "wallet": 8426,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E6XRW-SPGZN-0KDTG-G6EXC",
+  "submission_id": "01a24c01-8c35-7256-b4c1-4e87fc21907e",
+  "title": "Latent Foundry",
+  "payout_wallet": "6VvTLQ6JXXUf3dTxMyhM7KhDaNgmFV1dnPieTfFTK7ds",
+  "server_time": "2026-12-06T15:38:19.555Z",
+  "repo": "bundle:c9216ca680b3631bb06a31413451d352a6497785",
+  "commit": "52717271e04d472076b997c79a2c31db40409980",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
