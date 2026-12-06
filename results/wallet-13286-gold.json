@@ -1,0 +1,21 @@
+{
+  "wallet": 13286,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-W20HR-GBRNK-WQW9X-BFYZF",
+  "submission_id": "01a249e7-e9b6-7103-a75e-6648ca500bcf",
+  "title": "Luminous Corona",
+  "payout_wallet": "AKZy3s12CvCefGLRqp72bYZMJjfsDx3Qat435ouTBM4b",
+  "server_time": "2026-12-06T05:51:05.133Z",
+  "repo": "bundle:a3be1224f9d97e1dac6d681ea2e5204a18e4940d",
+  "commit": "32c712597f711dc37011d7c45c3e5d613a9aae28",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
