@@ -1,0 +1,21 @@
+{
+  "wallet": 12566,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-NJ6QJ-TV22Y-796D2-XK5F3",
+  "submission_id": "01a24af4-7a01-73d5-95eb-b71fd84809ae",
+  "title": "Deft Filament",
+  "payout_wallet": "JCKn2RmdU5Qcfot2iNZX2UMK1yGkLL2MWGqwz54ffx65",
+  "server_time": "2026-12-06T10:44:25.718Z",
+  "repo": "bundle:039331af2ce52cd20f16d4b69bc993577abbfacb",
+  "commit": "8b9e72dffc8e11ebf221fd21df5b0da569f2e142",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
