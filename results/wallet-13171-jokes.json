@@ -1,0 +1,21 @@
+{
+  "wallet": 13171,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-SKJV2-CBRMJ-E0ZZN-HNJY5",
+  "submission_id": "01a2496a-73be-72ca-8fd3-394e46209bda",
+  "title": "Grand Flux",
+  "payout_wallet": "G1aEqLXy4N7tPW6idN4KK8u6fQkE8nGoufaZXHjfrBSm",
+  "server_time": "2026-12-06T03:34:02.931Z",
+  "repo": "bundle:74991ace1ec58f211f9cf3573adb0bcf8e08e63e",
+  "commit": "7c6875224690f1c75c8e432d72e32e221f47909e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
