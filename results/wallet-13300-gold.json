@@ -1,0 +1,21 @@
+{
+  "wallet": 13300,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-ZX4F8-J4AAY-8CPMB-TJ08W",
+  "submission_id": "01a249d4-1343-7369-82ed-187515254f42",
+  "title": "Luminous Crystal",
+  "payout_wallet": "2N9x84QJxs7ewaSGw8i8UiHbhxxh3hKikKUm7W35bKKW",
+  "server_time": "2026-12-06T05:29:25.055Z",
+  "repo": "bundle:37e7a32f8a4595bcdd6cfbb90f9c1e31579dc208",
+  "commit": "f5c5607c355406da25469b06d184205382275f1d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
