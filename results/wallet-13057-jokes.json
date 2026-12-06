@@ -1,0 +1,21 @@
+{
+  "wallet": 13057,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QC6Z5-AJTZK-AHJB2-MYQFH",
+  "submission_id": "01a249ea-6800-74fb-a1ca-8a581196eeeb",
+  "title": "Mindful Radius",
+  "payout_wallet": "3caiUJ7whLVcJsttrCUy9rMjFjR5p55zqJYSdhjMtAGL",
+  "server_time": "2026-12-06T05:53:48.540Z",
+  "repo": "bundle:f2ef460e8d82960fa0b57397b559176e0c1903bc",
+  "commit": "4f8d5b95233402850875e07916e350350d4749a7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
