@@ -1,0 +1,21 @@
+{
+  "wallet": 13068,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K5VF1-3QKBV-ZHQ5B-2KSZF",
+  "submission_id": "01a249d0-9e46-77d5-b6c3-313d8de41aae",
+  "title": "Cardinal Delta",
+  "payout_wallet": "BvZmbyaroPQVka75C1JSZ3qVRo7ws3KacgjGCih5BS7z",
+  "server_time": "2026-12-06T05:25:38.490Z",
+  "repo": "bundle:829ce4a2f2821292a7211159b6dfa448ac051c0e",
+  "commit": "9fa96a4811ecac597d4b2ec118147ffbdf553519",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
