@@ -4,8 +4,8 @@
   "bounty": "jokes",
   "status": "not-submitted",
   "submitted": false,
-  "step": "build",
-  "error": "codex lane failed (Xingchi error / no main.py / no rollout) \u2014 no HMS/DotAi fallback in this workflow; see build.log",
+  "step": "submit",
+  "error": "finish step failed (see finish-w13082-jokes.log artifact)",
   "lanes_tried": "codex",
-  "at": "2026-12-06T04:14:14Z"
+  "at": "2026-12-06T04:20:20Z"
 }
