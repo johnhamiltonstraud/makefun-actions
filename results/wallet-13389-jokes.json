@@ -1,0 +1,21 @@
+{
+  "wallet": 13389,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-132CM-ZJ1NH-66GBF-THGGT",
+  "submission_id": "01a248af-3240-7605-98bb-47b232a9a816",
+  "title": "Placid Resonator",
+  "payout_wallet": "BJR5xd75UnTADePHm9bh48ijXy6cgCYawrQGmooMNaLH",
+  "server_time": "2026-12-06T00:09:30.929Z",
+  "repo": "bundle:16e2265dd5fe1081ff2d4065d5cfdc5f2e1ddc16",
+  "commit": "946ec33c711d777cbefe5262d9a0dbe3ae4e5db1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
