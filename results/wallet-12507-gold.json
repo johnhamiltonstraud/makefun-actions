@@ -1,0 +1,21 @@
+{
+  "wallet": 12507,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J4706-S8E7E-21DSF-K32XM",
+  "submission_id": "01a24b4a-825f-7213-ac56-9b7a8fb12880",
+  "title": "Grand Pulse",
+  "payout_wallet": "FgSGZHaBpZuQPbCp7ds2MvmtCDwarxCbANuPYxPyxwEn",
+  "server_time": "2026-12-06T12:18:23.955Z",
+  "repo": "bundle:134179ec63d37e0aa3967b7be7690489ab2304bb",
+  "commit": "060152ecab53edf6f2dafe13a1f346a221c5e0c4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
