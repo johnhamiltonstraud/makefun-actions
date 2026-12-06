@@ -1,0 +1,21 @@
+{
+  "wallet": 12640,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-BXXWD-R8SWF-WW309-G9N87",
+  "submission_id": "01a24ac4-d975-72ac-b661-2fb6992bbeac",
+  "title": "Mindful Magnet",
+  "payout_wallet": "5UcM4yW6kjgF3Q24ePr5BdDAvy86pP3sJadkGPs8yZDw",
+  "server_time": "2026-12-06T09:52:24.423Z",
+  "repo": "bundle:c843d7058178d3174cc184cebdd1b89364106daa",
+  "commit": "964eefc4f28b01a5e9b312458e28e2f84e12f1b2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
