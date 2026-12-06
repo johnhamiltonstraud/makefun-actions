@@ -1,0 +1,21 @@
+{
+  "wallet": 13094,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-J6V5Z-JGRC5-V9N55-FJCG8",
+  "submission_id": "01a24a33-6dc0-70f1-bca9-459dbc9c11f7",
+  "title": "Frank Mirror",
+  "payout_wallet": "HSJ8BGefk5SdmgT9pA3WZPULJA55YUeH9MACSdYKuGJY",
+  "server_time": "2026-12-06T07:13:34.128Z",
+  "repo": "bundle:d6ef4bec82efcf123ab21470f4699d94f730f1b6",
+  "commit": "7407b3d0bd7fdcd3e7e0fe31669a0ca950440f09",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
