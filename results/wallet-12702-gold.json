@@ -1,0 +1,21 @@
+{
+  "wallet": 12702,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TMVWM-48MQ2-HJTFD-Z1YK6",
+  "submission_id": "01a24b1a-cfd7-7072-8489-2302e6aeac84",
+  "title": "Candid Kernel",
+  "payout_wallet": "AiHJ6hXYdEVZA8U2c2pMRjGZTMV3d3SBy6DYWzHnF8t1",
+  "server_time": "2026-12-06T11:26:18.061Z",
+  "repo": "bundle:0bec87199dda650ea20c0b2662eeaa63455b5166",
+  "commit": "14f08a29e8c403407752932908098f1c705e61a4",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
