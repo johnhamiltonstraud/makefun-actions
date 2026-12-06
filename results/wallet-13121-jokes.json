@@ -1,0 +1,21 @@
+{
+  "wallet": 13121,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TN399-M215W-W9XGX-SV8S6",
+  "submission_id": "01a2497a-c33e-774c-b207-ae8b38d1c8b8",
+  "title": "Boreal Delta",
+  "payout_wallet": "HV1crxuMNb1uv9L1nPyMVvcizHKAc9h5KbvjjUxwZwFt",
+  "server_time": "2026-12-06T03:51:51.853Z",
+  "repo": "bundle:0e3e379d004388d161dea0bb66b6e67fb55bd316",
+  "commit": "9059ea09712daee2b8f9a022e6804925b3f181d7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
