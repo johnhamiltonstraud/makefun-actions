@@ -1,0 +1,21 @@
+{
+  "wallet": 13613,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2B87K-7NKW4-CJ0EA-1MEZ1",
+  "submission_id": "01a24916-b5c5-737e-8674-0373fb8902f7",
+  "title": "Neutral Sonar",
+  "payout_wallet": "JAGTFBpyHidokQoDjZZkETNaFpxRZZ4VE6zEYhb7gQEL",
+  "server_time": "2026-12-06T02:02:34.805Z",
+  "repo": "bundle:b5f72edb3e9eed1b81e4b0a8c559bda71774912c",
+  "commit": "ce17e975761a7b49af4965887738185e8b3c7429",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
