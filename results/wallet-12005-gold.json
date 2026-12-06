@@ -1,0 +1,21 @@
+{
+  "wallet": 12005,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-6BRS9-FP0Z5-QQ5VN-RVB82",
+  "submission_id": "01a24b56-16d3-7386-a864-6b627997bcf2",
+  "title": "Placid Plinth",
+  "payout_wallet": "3fXck3GpX7KssQyhVCVoPZajBDK2vXnoUWGbCRK7Rc3B",
+  "server_time": "2026-12-06T12:31:02.860Z",
+  "repo": "bundle:414417bec9413e21da4670b8b8ca9544fd41c7a3",
+  "commit": "cee6038de60865d72dfa2857718b49eb70567cd1",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
