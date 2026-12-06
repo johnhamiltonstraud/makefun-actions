@@ -1,0 +1,21 @@
+{
+  "wallet": 8555,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-1EHP9-YD0TW-738AT-FMSEM",
+  "submission_id": "01a24bc9-5da6-763c-ace1-4c54f70ee12d",
+  "title": "Hopeful Ember",
+  "payout_wallet": "6VPFyd3MM9G4j5Fo5vwjtowWzUyEscPucMNtLavPPQKJ",
+  "server_time": "2026-12-06T14:36:57.633Z",
+  "repo": "bundle:b29e32f2ba27311c62fff8d0fcbd5f400531fd5a",
+  "commit": "d25f9445e9e48c70bebf2dbcae1b6cee1655a186",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
