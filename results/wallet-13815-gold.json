@@ -1,0 +1,21 @@
+{
+  "wallet": 13815,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GF5P1-R4EKB-QKTTF-4AQKR",
+  "submission_id": "01a248d2-8ae6-74c9-bc4d-462aefde0f9e",
+  "title": "Hale Eclipse",
+  "payout_wallet": "3iY616E1MzjUCqLwaafYAVduevGLfPWYRHAE24Di2X6C",
+  "server_time": "2026-12-06T00:48:07.292Z",
+  "repo": "bundle:fa136f70370920fbf158b6c3750546893fbeb557",
+  "commit": "f6b5bb67aa0f3817d0f54dc706c202ede519b7be",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
