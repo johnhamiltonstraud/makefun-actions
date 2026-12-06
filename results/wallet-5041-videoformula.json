@@ -1,0 +1,21 @@
+{
+  "wallet": 5041,
+  "competition": "u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804",
+  "bounty": "videoformula",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-VYHSW-XFJDG-QAV0H-DFGFH",
+  "submission_id": "01a24c5b-1e66-73e2-b157-886d77cf058c",
+  "title": "Ardent Vector",
+  "payout_wallet": "3BZwbyE95kMsYNMQ5JbmnCXhBqFZjnzgvp5VPFY65iaL",
+  "server_time": "2026-12-06T17:16:09.635Z",
+  "repo": "bundle:ee4465c4a73a418817e59b79286c35a20a0579b6",
+  "commit": "feb68258cff36aeb254cb88716002a3c31181e60",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "videoformula-kit-fresh-download-level-139"
+  }
+}
