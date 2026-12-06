@@ -1,0 +1,21 @@
+{
+  "wallet": 12729,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-R5TVH-PYPAB-GB4T8-ZKQHY",
+  "submission_id": "01a24a88-ba66-75ca-b23c-533754dc25d1",
+  "title": "Limber Flux",
+  "payout_wallet": "AhGsx8jmG9QBCJK7ayxqRiw4iq8XBoqYbXjJ6efQV1AM",
+  "server_time": "2026-12-06T08:46:44.318Z",
+  "repo": "bundle:baea8294c5efe7fa26ebc837e6649cf8ceec7857",
+  "commit": "ef90513eead1af9d2d64f9d6fe5aec8796e648bc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
