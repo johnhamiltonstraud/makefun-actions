@@ -1,0 +1,21 @@
+{
+  "wallet": 12774,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-TB1SQ-80N83-X4F0G-VJBEQ",
+  "submission_id": "01a24a6f-1335-72d9-82a4-58f130a95cc4",
+  "title": "Ample Gauge",
+  "payout_wallet": "8LpiQctG9SjKm3P2NHdppBuofu7jojekgypPAXxkaMVb",
+  "server_time": "2026-12-06T08:18:43.118Z",
+  "repo": "bundle:61d0dff810648e37870b1dd9fc7f9bd71200fd55",
+  "commit": "eb2f4174ce0a511293e7201953a8ad43c98b532d",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
