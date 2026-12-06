@@ -1,0 +1,21 @@
+{
+  "wallet": 13757,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-60AJ7-DAHAX-RDA5X-6R2TT",
+  "submission_id": "01a248e6-72c7-74f3-9e18-da199b5bb43d",
+  "title": "Frank Resonator",
+  "payout_wallet": "s6uLS13ToBGa4WHxZC899xH8rNawkc7qSHfgHLBptNo",
+  "server_time": "2026-12-06T01:09:51.926Z",
+  "repo": "bundle:e2da3c5b5434cc01b3fdc5face5aa08e7a7621a9",
+  "commit": "becaeb4309cca29e10122ae2766d1145ea358df2",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
