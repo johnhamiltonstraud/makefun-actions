@@ -1,0 +1,21 @@
+{
+  "wallet": 12677,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QGGC0-2CGD3-HPE6G-3BFSN",
+  "submission_id": "01a24aac-8301-7336-bc48-93a20588b3b3",
+  "title": "Fervent Magnet",
+  "payout_wallet": "J1DuM2L4ZpzTPXHSmiQEVkZ2S7qVrGKnkN2JQfrrXGDw",
+  "server_time": "2026-12-06T09:25:49.432Z",
+  "repo": "bundle:27dea756a517930e2561d801d3a7503508c97b26",
+  "commit": "3a79e25c9e5b42ed133ee4f476863c4851714f7e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
