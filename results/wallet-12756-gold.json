@@ -1,0 +1,21 @@
+{
+  "wallet": 12756,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-B4KNP-YA1EP-VJW4H-X3QQF",
+  "submission_id": "01a24afd-5eca-74f6-b2a6-8a8c429a16a9",
+  "title": "Polar Proton",
+  "payout_wallet": "9UCnTPXHRYR1ZzgjxAaDMBNKHDG1HLHkbdzRNN5iHDN",
+  "server_time": "2026-12-06T10:54:08.579Z",
+  "repo": "bundle:473d6b3f82b495bc8bc08c7e90b63d6dc4329543",
+  "commit": "578426769d518c628f83f9e8bcbafd0092648ba7",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
