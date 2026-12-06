@@ -1,0 +1,21 @@
+{
+  "wallet": 13458,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-CKWEW-D5YHJ-KGJXN-8MQ1A",
+  "submission_id": "01a24945-13cb-7135-99ed-090f9b6e4346",
+  "title": "Cogent Meridian",
+  "payout_wallet": "5PFS6dpPQFQkDjGSiTDyoTN8PWCHUMRMbzdCrn5L9rWH",
+  "server_time": "2026-12-06T02:53:13.537Z",
+  "repo": "bundle:ff5778e7182f086677b5d168972299848fadc8aa",
+  "commit": "bee8df73a3164bcd3574eb7453f39e714aeaf1cf",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
