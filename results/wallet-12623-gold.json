@@ -1,0 +1,21 @@
+{
+  "wallet": 12623,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FRYBE-HE3E6-21CTQ-QD69C",
+  "submission_id": "01a24ac5-2c7a-72db-8b88-e0b20895e2a3",
+  "title": "Frank Gauge",
+  "payout_wallet": "op8CSHNMQrogMbxLFB5JYLuCPY244SwWbVzxJgQ8TPA",
+  "server_time": "2026-12-06T09:52:45.683Z",
+  "repo": "bundle:e75d5855978101cf278f082bcbe30c2e38cf25ae",
+  "commit": "650a9180ed9901f088427b85e9c1d404ebc50e38",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
