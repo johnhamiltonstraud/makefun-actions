@@ -1,0 +1,21 @@
+{
+  "wallet": 12880,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V1BBB-1EQSC-KQNYT-A99ZB",
+  "submission_id": "01a24a45-5bab-70ae-a4a4-09813f17c797",
+  "title": "Cardinal Magnet",
+  "payout_wallet": "2Lr13mX4w48vD7pn8GNk3CUzpB937Gx1GVG4zE7Qm7Ct",
+  "server_time": "2026-12-06T07:33:09.154Z",
+  "repo": "bundle:27c3aba09185a0f2955a01fdb73db67edb5ceffa",
+  "commit": "fc2b9bed630b4976d7438cb671ff90f991161638",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
