@@ -1,0 +1,21 @@
+{
+  "wallet": 12602,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EYX36-EGRQ5-0GHFD-1A2FW",
+  "submission_id": "01a24ad8-1a36-76fb-a83d-3bed2c54fb87",
+  "title": "Incisive Lever",
+  "payout_wallet": "3drLKD6Q7dkdJRK6gPfVhS86r9SwFhkDYqXPiMcTg6UF",
+  "server_time": "2026-12-06T10:13:25.794Z",
+  "repo": "bundle:5fda675b361c34473af2b89494e8b71b273082fd",
+  "commit": "9f8fcb84fd687724c32862a9bc077df9a51dac92",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
