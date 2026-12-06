@@ -1,0 +1,21 @@
+{
+  "wallet": 12879,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-F9ZZ8-Y8163-1JQFF-7XD4F",
+  "submission_id": "01a24b57-be32-71ea-a0d7-47178b3cdfdd",
+  "title": "Open Nucleus",
+  "payout_wallet": "H2kaYocjrtGFhdvRGt6a5AD7UuqLXkw9hu95my5WbrRo",
+  "server_time": "2026-12-06T12:32:51.237Z",
+  "repo": "bundle:5398e87d40e67e454ea8e9753d2273036afd4978",
+  "commit": "bfe550e8ffb6b2d3223d46a75707d935d4214199",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
