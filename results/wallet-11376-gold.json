@@ -1,0 +1,21 @@
+{
+  "wallet": 11376,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-RBS4Q-SB8QB-66ZR3-JZFH6",
+  "submission_id": "01a24bc3-3f27-72f0-8da6-48d3fa677397",
+  "title": "Precise Helix",
+  "payout_wallet": "6XiKSPWJTWZZNwRtjqu1fhoosT6ADz1M8cK5iNhzGacn",
+  "server_time": "2026-12-06T14:30:16.609Z",
+  "repo": "bundle:a96c0bd155eec0baed9f52314cecb2cf70702b26",
+  "commit": "441f494983eeac3d154feb36b5478c79c3e11e4f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
