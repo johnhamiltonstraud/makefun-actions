@@ -1,0 +1,21 @@
+{
+  "wallet": 13051,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8EV12-NNNHJ-4GH74-XDW5K",
+  "submission_id": "01a249ec-f80f-71b0-a512-07edf33d020b",
+  "title": "Limber Helix",
+  "payout_wallet": "2bzjVzmHAHekeoMczCGfLNw7Xc84C8q3G5GaGa1kVzEz",
+  "server_time": "2026-12-06T05:56:36.484Z",
+  "repo": "bundle:79e8276d4cb835fadbbf6755a6d79a1f69bff4fa",
+  "commit": "5da9a56b0b430ca137dd2b9ec090e48c402f1c88",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
