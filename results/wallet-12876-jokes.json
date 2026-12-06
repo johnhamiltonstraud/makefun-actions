@@ -1,0 +1,21 @@
+{
+  "wallet": 12876,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8H4ZQ-5HDQ5-0AYVG-18NQQ",
+  "submission_id": "01a24a46-0831-7272-853b-d0ca812d9c8b",
+  "title": "Onward Glyph",
+  "payout_wallet": "AQ5NzaAapaqPxHd4vRr3uo77AtH2p7oZJuwfvzcVWEj5",
+  "server_time": "2026-12-06T07:33:53.270Z",
+  "repo": "bundle:e653c1ad4f64ecee0c4cdd3f164fe339666b5e95",
+  "commit": "f4e66deccf0b6cc63f65a58e00752a9150183617",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
