@@ -1,0 +1,21 @@
+{
+  "wallet": 12555,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4BFGX-SN7CF-YGAM0-XX3YS",
+  "submission_id": "01a24b08-9178-71e2-b3d4-765932dbdcc9",
+  "title": "Cardinal Lemma",
+  "payout_wallet": "4MFibk5uvuQu6EzXPwT2tAn4KPTDkZsmYvXJF1C68Qsw",
+  "server_time": "2026-12-06T11:06:22.440Z",
+  "repo": "bundle:b2886a533a57fa65d280aa30aa769a36d37849dc",
+  "commit": "f454803e79d6b59e63828dfc4404ce42559f455a",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
