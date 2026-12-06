@@ -1,0 +1,21 @@
+{
+  "wallet": 12328,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8EJA9-883JX-7XD53-DY5MF",
+  "submission_id": "01a24be8-c496-7172-8250-cf97f052b8f5",
+  "title": "Adept Pulse",
+  "payout_wallet": "FgK17Sig3LL2kMGfmRhuMGWUAYh66dpWhxNWJozQPKgW",
+  "server_time": "2026-12-06T15:11:15.585Z",
+  "repo": "bundle:dbcdec353b5ebe0aeaa382a24def0f4e6049697c",
+  "commit": "b741f7a7e3f06f61122db52e130098d01b6abef3",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
