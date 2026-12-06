@@ -1,0 +1,21 @@
+{
+  "wallet": 13336,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-QM8PT-GSWHW-KSM7V-RY039",
+  "submission_id": "01a24983-8116-7053-b87d-49d30a46860f",
+  "title": "Constant Sonar",
+  "payout_wallet": "EocZxH4AUXzqDpYmo6yCx2ys3JbcQ5ygADDEdg2Akg4X",
+  "server_time": "2026-12-06T04:01:24.749Z",
+  "repo": "bundle:5473817a256db627658d50a040a4fbb7bc8dd45a",
+  "commit": "b5ca29221b887f0970c6e305f93252e4fef9290c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
