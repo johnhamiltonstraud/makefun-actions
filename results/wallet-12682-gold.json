@@ -1,0 +1,21 @@
+{
+  "wallet": 12682,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-K3A05-X3BTE-5KQGW-ZCM2S",
+  "submission_id": "01a24aa2-ec76-76ac-8cfb-4838b27c3481",
+  "title": "Boreal Cipher",
+  "payout_wallet": "GBViv8ZmaF4HYou1JPTmSY7tVVdyArquWEDzEvB7BaC4",
+  "server_time": "2026-12-06T09:15:21.072Z",
+  "repo": "bundle:c9d0102fabd7f4e9cc86eb2860fe20746e31278a",
+  "commit": "e07b7aeb77bb4b51a1ebe53d1a7a0477f9b40cd9",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
