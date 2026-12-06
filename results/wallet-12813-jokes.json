@@ -1,0 +1,21 @@
+{
+  "wallet": 12813,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Z2K4K-TSVCZ-2MVK7-F27ZP",
+  "submission_id": "01a24c2e-f7a8-77fe-8470-f31bfb5b1fda",
+  "title": "Frank Quill",
+  "payout_wallet": "Fu4MCvcRcTbH7cNB7UvhU2qh87XsyLTjt941ML8hVS7Z",
+  "server_time": "2026-12-06T16:27:56.178Z",
+  "repo": "bundle:da8aac0735bb60ff537ca9b69aeaaa624390caf3",
+  "commit": "d384ed4d00e338c6e7b20f191401aab20f5b8317",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
