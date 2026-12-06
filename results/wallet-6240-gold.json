@@ -1,0 +1,21 @@
+{
+  "wallet": 6240,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-91ZT8-53KKG-GQWMQ-DA6W6",
+  "submission_id": "01a24ad7-908c-776b-afea-b9d342c6aea5",
+  "title": "Onward Photon",
+  "payout_wallet": "5Yq5VdLqnxcqCYYdsWjTRqxpMBNqJXVVqgnjMFReQMu1",
+  "server_time": "2026-12-06T10:12:50.945Z",
+  "repo": "bundle:ebf96fd4edb8f0988fc49ae3c192a8c5d173a11a",
+  "commit": "e1c2a906498bcabec2970261e6d6be8434750c98",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
