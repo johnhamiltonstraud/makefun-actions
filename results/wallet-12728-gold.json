@@ -1,0 +1,21 @@
+{
+  "wallet": 12728,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-THNY6-HZG2G-4B526-PPJHK",
+  "submission_id": "01a24a86-c9ca-73a3-a3a3-9b7843f4c188",
+  "title": "Fair Magnet",
+  "payout_wallet": "D2SaZrE69GFxfBRUgw641ipFNze77TAKwoWPVFju5L5S",
+  "server_time": "2026-12-06T08:44:37.187Z",
+  "repo": "bundle:d8d46da686dd427c0eed7bf811f4919b3d93d7ba",
+  "commit": "a10ed2e50f59910929527f6c7fe30e94cc644316",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
