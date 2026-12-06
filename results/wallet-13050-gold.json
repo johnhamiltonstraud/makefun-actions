@@ -1,0 +1,21 @@
+{
+  "wallet": 13050,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-8ESB3-T46BM-DMQ6E-TT2TK",
+  "submission_id": "01a24a72-7c05-7198-b393-b0c872598c6d",
+  "title": "Civil Equinox",
+  "payout_wallet": "EALeFqPtzPMuXqtVZQVVgzxLHtUCtwWueN5BtEuWAbu4",
+  "server_time": "2026-12-06T08:22:26.537Z",
+  "repo": "bundle:497f143528e9e2dfb8cd2e5423991d21171050fd",
+  "commit": "e32a64b8c2295943cdf38a3a409ecdb7dfad4a44",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
