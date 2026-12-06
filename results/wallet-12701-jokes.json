@@ -1,0 +1,21 @@
+{
+  "wallet": 12701,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-V61J0-3KN3G-218XP-P9N6H",
+  "submission_id": "01a24a9d-ed63-7243-ab40-6dfbc53a56cd",
+  "title": "Azure Kernel",
+  "payout_wallet": "F296SZqdsEmLCwwT7haPoeEyj8hZDWWMPYQjhsrtsTyu",
+  "server_time": "2026-12-06T09:09:53.565Z",
+  "repo": "bundle:57ced52170fd5e4df861942c56de5506b8d32af2",
+  "commit": "7d99ddf05cc0c2fd7d5f9078999424e8c60dcc1f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
