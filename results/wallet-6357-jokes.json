@@ -1,0 +1,11 @@
+{
+  "wallet": 6357,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "not-submitted",
+  "submitted": false,
+  "step": "init",
+  "error": "makefun init failed (see init-w6357.log artifact)",
+  "lanes_tried": "",
+  "at": "2026-12-06T12:30:11Z"
+}
