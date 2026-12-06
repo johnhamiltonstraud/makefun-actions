@@ -1,0 +1,21 @@
+{
+  "wallet": 12968,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-Q3C6G-3CH1H-MBMSS-K6THG",
+  "submission_id": "01a24aa8-dc47-7245-8d90-020c3321358e",
+  "title": "Cosmic Palette",
+  "payout_wallet": "EgkmJLFexmEaioUPYbk8FCrtjaKyx7Nh8mfM17R3wqZn",
+  "server_time": "2026-12-06T09:21:50.141Z",
+  "repo": "bundle:e57038294c0813dc4383dfd3463ea0e541d4172f",
+  "commit": "9eae59d94f7c9dcb87ef2df0c9d0b89796e5f956",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
