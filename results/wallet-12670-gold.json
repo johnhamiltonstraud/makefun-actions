@@ -1,0 +1,21 @@
+{
+  "wallet": 12670,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-EW8SP-RRR18-M41AB-5YHAM",
+  "submission_id": "01a24b2c-7dcd-765b-b866-e5da133aef49",
+  "title": "Neat Matrix",
+  "payout_wallet": "6Y6qefC9EuCJ2Ywediaq43fMpEptXPctuPsDfCDKv5Yt",
+  "server_time": "2026-12-06T11:45:36.707Z",
+  "repo": "bundle:4d7e4181926fab912c908504a1c1c07e99350074",
+  "commit": "fff50e84d249d1f780006e6674714e1333ddb5fe",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
