@@ -1,0 +1,21 @@
+{
+  "wallet": 12601,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2N95Z-ZXFG4-8Z9JH-QVAPP",
+  "submission_id": "01a24ad8-0e0e-74c1-8c1c-0f8ccab8602b",
+  "title": "Civil Kernel",
+  "payout_wallet": "8GXMQcUUr2xA8qAKD8XyLAYb1Pq4Vy5NKinPWmrgGdPc",
+  "server_time": "2026-12-06T10:13:22.178Z",
+  "repo": "bundle:ed102f1fb60f9c039635013a7dc67207bb3a26d7",
+  "commit": "f67f80b56089e7d28bbd8037e0214cdc9c78977f",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
