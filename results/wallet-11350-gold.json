@@ -1,0 +1,21 @@
+{
+  "wallet": 11350,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-3SSYY-3WQ70-PS5AS-6EJEC",
+  "submission_id": "01a24ba8-7ee1-7688-a651-c19d47b66e50",
+  "title": "Marine Relay",
+  "payout_wallet": "9JGY84AWsdRX9rtjrCuHujybTckTKtfYka4R5MEqNorP",
+  "server_time": "2026-12-06T14:01:03.450Z",
+  "repo": "bundle:b67269aa50caf0c86f12f247502cdb6350924878",
+  "commit": "8936237b5d563eeef35102393e02b17d161e108e",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
