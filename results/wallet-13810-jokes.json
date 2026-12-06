@@ -1,0 +1,21 @@
+{
+  "wallet": 13810,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-KECRZ-CBPTV-F2XY6-V2TRP",
+  "submission_id": "01a24c0d-6d3f-73f1-9ec8-e7967adc56f8",
+  "title": "Deft Relay",
+  "payout_wallet": "f27TDMWWXoiRhGMhNitxCWHFVsCo5P8JodrgydeN35Q",
+  "server_time": "2026-12-06T15:51:18.052Z",
+  "repo": "bundle:81a43b4e2d4d730720c8ac0a6e3e6dc69935154a",
+  "commit": "a6216f204dfd2ed4cc9b5ddb3aacafe07bf63530",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
