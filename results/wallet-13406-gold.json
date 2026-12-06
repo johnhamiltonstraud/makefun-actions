@@ -1,0 +1,21 @@
+{
+  "wallet": 13406,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-FJ29Q-ADQD2-J8GEJ-MDWA0",
+  "submission_id": "01a2495c-4d02-752b-ba9c-330247d619a0",
+  "title": "Merry Magnet",
+  "payout_wallet": "4LyxzvZLD8aoPwoQC8B8QyqmJFv3QvPeKPRr6cVMPHjn",
+  "server_time": "2026-12-06T03:18:35.496Z",
+  "repo": "bundle:abc910fd954c234192274ebfd904941a8f7e9650",
+  "commit": "ed332a117edcfcdf2f9cddeda724768f4ee512dc",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
