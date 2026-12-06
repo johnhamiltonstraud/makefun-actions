@@ -1,0 +1,21 @@
+{
+  "wallet": 12645,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-E2H05-30FEA-6ZRKV-1V35Y",
+  "submission_id": "01a24ab6-7f73-7005-8e08-c643290ea3a7",
+  "title": "Ardent Orbit",
+  "payout_wallet": "FDXEQVUKDuD6gjpeCNZTzK4FKJxYbBfGY5v8qs3q5QqW",
+  "server_time": "2026-12-06T09:36:43.884Z",
+  "repo": "bundle:465ad4445374918a528030adfe20738b9ea3b3b2",
+  "commit": "667ac2d126e298d66ec23ae0d5594659b62eaa38",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
