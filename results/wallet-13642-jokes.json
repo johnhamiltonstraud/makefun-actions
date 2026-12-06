@@ -1,0 +1,21 @@
+{
+  "wallet": 13642,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-4H999-RJ6TH-C0TXR-WVXTN",
+  "submission_id": "01a24c11-9327-7295-8a64-e94ea716b0b8",
+  "title": "Fair Delta",
+  "payout_wallet": "6BR4Dn8Jstr4hyd6qkXw5yY2YmiUPFPiAaTDvqinzin7",
+  "server_time": "2026-12-06T15:55:49.905Z",
+  "repo": "bundle:4d4a040a56a071692468bcfea2c39086331f2e94",
+  "commit": "7d5b6ba59bcd74b71538a0d049977beb527b3847",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
