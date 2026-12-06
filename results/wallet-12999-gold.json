@@ -1,0 +1,21 @@
+{
+  "wallet": 12999,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-2T17N-M3YWM-ABTAB-85ABH",
+  "submission_id": "01a24a92-d334-7256-ad2e-44d23a4d10ec",
+  "title": "Azure Radius",
+  "payout_wallet": "DNkhqfBEgvc6Y8Gr2FLGU3KvMqryPtM1bDEC1WD9apJs",
+  "server_time": "2026-12-06T08:57:46.030Z",
+  "repo": "bundle:8fa165db7226d36810f09027216ceccd843d6c42",
+  "commit": "46cf5a1f822f5a2e7bcb5781872764187c05ac91",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
