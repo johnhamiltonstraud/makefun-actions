@@ -1,0 +1,21 @@
+{
+  "wallet": 6737,
+  "competition": "u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee",
+  "bounty": "jokes",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-GARXZ-GVFWR-NGKDH-0AF2B",
+  "submission_id": "01a24c04-87fb-7537-bd9f-eba67af9f518",
+  "title": "Fresh Proton",
+  "payout_wallet": "65w2MWrDvJYrAKhjff9mgu9pgGAuPJR5iNvKi5ZGzZG1",
+  "server_time": "2026-12-06T15:41:35.071Z",
+  "repo": "bundle:825306e6820baa3cc3bad8aee8ddeb60a9972986",
+  "commit": "ed675674f19279664c2e351cfd16f94b6317608c",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "jokes-kit-fresh-download-level-127"
+  }
+}
