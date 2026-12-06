@@ -1,0 +1,21 @@
+{
+  "wallet": 12704,
+  "competition": "u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223",
+  "bounty": "gold",
+  "status": "server-verified",
+  "lane": "codex",
+  "lane_model": "xingchi/gpt-6.1-sol",
+  "handle": null,
+  "claim_code": "AF-T4ABZ-516KV-MG5EC-EYFQD",
+  "submission_id": "01a24b1a-a46b-7518-9bb1-cf7e22a114a8",
+  "title": "Immense Nexus",
+  "payout_wallet": "5DTsqBBisd6kDf1LVmH3PFtfYzpQ6moWwjn4ssQyUYVV",
+  "server_time": "2026-12-06T11:26:06.949Z",
+  "repo": "bundle:15504c06510a5a3b127e43adb9880054d7c31da9",
+  "commit": "51fe4465a9ec92bed170c111470d129963bdf773",
+  "bundle_sha256": null,
+  "run": {
+    "runner": "github-actions",
+    "kit": "gold-kit-fresh-download"
+  }
+}
